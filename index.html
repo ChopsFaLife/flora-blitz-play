@@ -8337,37 +8337,8 @@
     box.className = "fgs-box";
     box.id = "fgs-bouquet-studio";
 
-    var allFlowers = getRpgFlowers();
-    function normalizePreset(raw) {
-      if (!raw) return null;
-      if (Array.isArray(raw)) {
-        return raw.length > 0 ? { bouquet: raw.slice(), gear: null, corridor: null } : null;
-      }
-      if (raw && Array.isArray(raw.bouquet) && raw.bouquet.length > 0) return raw;
-      return null;
-    }
-    function shortGearLabel(slot, id) {
-      var found = GEAR_CATALOG[slot] && GEAR_CATALOG[slot].find(function (x) { return x.id === id; });
-      return found ? found.name.split(" ")[0] : "";
-    }
-    var presetsHtml = [0, 1, 2].map(function (idx) {
-      var saved = normalizePreset(gState.presets && gState.presets[idx]);
-      var loadLbl = "Empty #" + (idx + 1);
-      if (saved) {
-        var fPrev = saved.bouquet.slice(0, 2).map(function (fid) {
-          var fl = allFlowers.find(function (x) { return x.id === fid; });
-          return (fl ? fl.name : fid).slice(0, 3);
-        }).join("/");
-        var gPrev = saved.gear ? (" · " + shortGearLabel("pot", saved.gear.pot) + "/" + shortGearLabel("soil", saved.gear.soil)) : "";
-        loadLbl = "Load #" + (idx + 1) + " (" + fPrev + "+" + Math.max(0, saved.bouquet.length - 2) + gPrev + ")";
-      }
-      return '<div style="display:inline-flex;gap:3px;align-items:center;">' +
-        '<button class="fgs-btn ' + (saved ? 'active' : '') + '" data-fgs-load="' + idx + '">' + loadLbl + '</button>' +
-        '<button class="fgs-btn" data-fgs-save="' + idx + '" title="Save Flowers + Vessel + Substrate + Guild + Corridor">Save</button>' +
-        '</div>';
-    }).join("");
     var gearHtml = ["pot", "soil", "totem"].map(function (slot) {
-      var titleMap = { pot: "🪴 Vessel", soil: "🪨 Substrate", totem: "🐝 Pollinator Guild" };
+      var titleMap = { pot: "🪴 Planter Pot", soil: "🪨 Potting Soil", totem: "🐝 Garden Helpers" };
       var items = GEAR_CATALOG[slot].map(function (item) {
         var owned = gState.unlockedGear.indexOf(item.id) !== -1;
         var eq = gState.equippedGear[slot] === item.id;
@@ -8385,7 +8356,7 @@
 
     box.innerHTML =
       '<div class="fgs-title">' +
-      '  <span>✨ Bouquet Biophysics &amp; Studio</span>' +
+      '  <span>✨ Bouquet Studio</span>' +
       '  <div style="display:flex;gap:5px;align-items:center;"><span class="fgs-pill">' + syn.name + '</span><button class="fgs-btn" id="fgs-open-guide">? Science</button></div>' +
       '</div>' +
       '<div class="fgs-help">' + syn.desc + '</div>' +
@@ -8404,7 +8375,7 @@
       '</div>' +
       '<div class="fgs-stage" style="margin-top:4px;margin-bottom:8px;">' +
       '  <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:700;">' +
-      '    <span>🌤️ Conservatory Sunlight (DLI): ' + gState.dliPhotons + ' / ' + gState.dliGoal + ' mol</span>' +
+      '    <span>🌤️ Daily Sunlight: ' + gState.dliPhotons + ' / ' + gState.dliGoal + ' mol</span>' +
       '    <span style="color:#fde047;">🧪 Glucose: ' + gState.glucose + ' · 🍄 Spores: ' + gState.spores + '</span>' +
       '  </div>' +
       '  <div class="fgs-bar-bg"><div class="fgs-bar-par" style="width:' + dliPct + '%;"></div></div>' +
@@ -8415,14 +8386,13 @@
       '  <button class="fgs-btn primary" id="fgs-auto-boss">⚔️ Auto-Build: Bosses</button>' +
       '  <button class="fgs-btn primary" id="fgs-auto-ops">🌿 Auto-Build: Ops &amp; DLI</button>' +
       '</div>' +
-      '<div style="font-size:11px;font-weight:700;color:#fef08a;">Saved Full Loadouts <span style="font-weight:400;color:#cbd5e1;">(Flowers + Vessel + Substrate + Guild)</span></div>' +
-      '<div class="fgs-row">' + presetsHtml + '</div>' +
+
       gearHtml;
 
     var guideBtn = box.querySelector("#fgs-open-guide");
     if (guideBtn) guideBtn.onclick = openScienceGuide;
 
-    function applyFullLoadout(bouquetIds, gearObj, corridorId, toastMsg) {
+    function applyAutoLoadout(bouquetIds, gearObj, corridorId, toastMsg) {
       var cur = getRpgState();
       if (!cur) return;
       var validIds = getRpgFlowers().map(function (f) { return f.id; });
@@ -8469,7 +8439,7 @@
           soil: pickBestUnlocked("soil", ["soil_andisol", "soil_limestone", "soil_garden"]),
           totem: pickBestUnlocked("totem", ["totem_sphinx", "totem_bee", "totem_none"])
         };
-        applyFullLoadout(ranked, gearPick, "melittophily", "⚔️ Auto-Built Boss Loadout (Max Vigor & Hardiness)!");
+        applyAutoLoadout(ranked, gearPick, "melittophily", "Auto-Built Boss Loadout (Max Power & Toughness)!");
       };
     }
 
@@ -8486,42 +8456,9 @@
           soil: pickBestUnlocked("soil", ["soil_bark", "soil_andisol", "soil_garden"]),
           totem: pickBestUnlocked("totem", ["totem_bee", "totem_sphinx", "totem_none"])
         };
-        applyFullLoadout(ranked, gearPick, "sphingophily", "🌿 Auto-Built Ops & Sunlight Loadout (Max Tropism & Yield)!");
+        applyAutoLoadout(ranked, gearPick, "sphingophily", "Auto-Built Ops & Sunlight Loadout!");
       };
     }
-
-    box.querySelectorAll("[data-fgs-save]").forEach(function (btn) {
-      btn.onclick = function () {
-        var idx = Number(btn.getAttribute("data-fgs-save"));
-        var cur = getRpgState();
-        if (!cur || !Array.isArray(cur.bouquet) || cur.bouquet.length === 0) {
-          showMiniToast("Equip at least 1 flower first.");
-          return;
-        }
-        if (!Array.isArray(gState.presets)) gState.presets = [null, null, null];
-        var polSt = (window.FloraPollination && window.FloraPollination.getState) ? window.FloraPollination.getState() : null;
-        gState.presets[idx] = {
-          bouquet: cur.bouquet.slice(),
-          gear: Object.assign({}, gState.equippedGear),
-          corridor: polSt ? polSt.activeCorridor : "melittophily"
-        };
-        saveState();
-        showMiniToast("Saved Full Loadout #" + (idx + 1) + " (Flowers + Gear + Corridor)!");
-        refreshModalInjection(true);
-      };
-    });
-
-    box.querySelectorAll("[data-fgs-load]").forEach(function (btn) {
-      btn.onclick = function () {
-        var idx = Number(btn.getAttribute("data-fgs-load"));
-        var saved = normalizePreset(gState.presets && gState.presets[idx]);
-        if (!saved) {
-          showMiniToast("Loadout #" + (idx + 1) + " is empty. Click Save first.");
-          return;
-        }
-        applyFullLoadout(saved.bouquet, saved.gear, saved.corridor, "Loaded Full Loadout #" + (idx + 1) + "!");
-      };
-    });
     box.querySelectorAll("[data-fgs-gear]").forEach(function (btn) {
       btn.onclick = function () {
         var parts = btn.getAttribute("data-fgs-gear").split(":");
