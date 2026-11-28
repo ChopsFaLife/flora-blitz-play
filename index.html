@@ -480,134 +480,134 @@
     let saveData = StorageAdapter.load();
 
     /* =========================================================================
-     * 2. REAL FLOWER DATABASE (24 SPECIES ACROSS 4 PROGRESSIVE TIERS)
+     * 2. REAL FLOWER DATABASE (24 SPECIES ACROSS 4 PROGRESSIVE LEVELS)
      * ========================================================================= */
     const FLOWERS = [
-      // TIER 1 — Starter (High Contrast)
+      // LEVEL 1 — Starter (High Contrast)
       {
         id: 'sunflower', commonName: 'Sunflower', scientificName: 'Helianthus annuus',
-        family: 'Asteraceae', colorFamily: 'Yellow', tier: 1, accent: '#f8c528',
+        family: 'Asteraceae', colorFamily: 'Yellow', level: 1, accent: '#f8c528',
         funFact: 'Young sunflowers exhibit heliotropism, slowly tracking the sun from east to west each day before facing east permanently once mature.'
       },
       {
         id: 'red_rose', commonName: 'Red Rose', scientificName: 'Rosa chinensis',
-        family: 'Rosaceae', colorFamily: 'Red', tier: 1, accent: '#d92646',
+        family: 'Rosaceae', colorFamily: 'Red', level: 1, accent: '#d92646',
         funFact: 'Fossil evidence shows wild roses have been blooming on Earth for at least 35 million years, with over 300 known species.'
       },
       {
         id: 'bluebell', commonName: 'Bluebell', scientificName: 'Hyacinthoides non-scripta',
-        family: 'Asparagaceae', colorFamily: 'Blue', tier: 1, accent: '#3d6ef5',
+        family: 'Asparagaceae', colorFamily: 'Blue', level: 1, accent: '#3d6ef5',
         funFact: 'True English bluebells nod gracefully to one side of their stem and have strongly recurved tips with creamy-white pollen.'
       },
       {
         id: 'lavender', commonName: 'Lavender', scientificName: 'Lavandula angustifolia',
-        family: 'Lamiaceae', colorFamily: 'Purple', tier: 1, accent: '#9860e8',
+        family: 'Lamiaceae', colorFamily: 'Purple', level: 1, accent: '#9860e8',
         funFact: 'Lavender is actually a member of the mint family; its fragrant essential oils are stored in tiny star-shaped glands along the calyx.'
       },
       {
         id: 'oxeye_daisy', commonName: 'Oxeye Daisy', scientificName: 'Leucanthemum vulgare',
-        family: 'Asteraceae', colorFamily: 'White', tier: 1, accent: '#f3f6fa',
+        family: 'Asteraceae', colorFamily: 'White', level: 1, accent: '#f3f6fa',
         funFact: 'A daisy is not one single flower—it is a composite head made of dozens of tiny yellow disc florets surrounded by white ray florets.'
       },
       {
         id: 'cherry_blossom', commonName: 'Pink Cherry Blossom', scientificName: 'Prunus serrulata',
-        family: 'Rosaceae', colorFamily: 'Pink', tier: 1, accent: '#f9a8c4',
+        family: 'Rosaceae', colorFamily: 'Pink', level: 1, accent: '#f9a8c4',
         funFact: 'Each sakura petal features a delicate V-shaped notch at its tip, distinguishing cherry blossoms from plum and peach flowers.'
       },
 
-      // TIER 2 — Intermediate (Shared Color Families, Shape Distinction)
+      // LEVEL 2 — Intermediate (Shared Color Families, Shape Distinction)
       {
         id: 'marigold', commonName: 'Marigold', scientificName: 'Tagetes erecta',
-        family: 'Asteraceae', colorFamily: 'Orange', tier: 2, accent: '#ff7f1c',
+        family: 'Asteraceae', colorFamily: 'Orange', level: 2, accent: '#ff7f1c',
         funFact: 'Native to Mexico and Central America, marigolds emit natural root compounds that help protect nearby garden vegetables from pests.'
       },
       {
         id: 'daffodil', commonName: 'Daffodil', scientificName: 'Narcissus pseudonarcissus',
-        family: 'Amaryllidaceae', colorFamily: 'Yellow', tier: 2, accent: '#f7d842',
+        family: 'Amaryllidaceae', colorFamily: 'Yellow', level: 2, accent: '#f7d842',
         funFact: 'The iconic trumpet in the center of a daffodil is called a corona, framed by six star-like outer tepals.'
       },
       {
         id: 'red_tulip', commonName: 'Red Tulip', scientificName: 'Tulipa gesneriana',
-        family: 'Liliaceae', colorFamily: 'Red', tier: 2, accent: '#eb3d2e',
+        family: 'Liliaceae', colorFamily: 'Red', level: 2, accent: '#eb3d2e',
         funFact: 'Tulips continue to grow up to an inch taller even after being cut and placed in a vase, bending actively toward light.'
       },
       {
         id: 'corn_poppy', commonName: 'Corn Poppy', scientificName: 'Papaver rhoeas',
-        family: 'Papaveraceae', colorFamily: 'Red', tier: 2, accent: '#e8251e',
+        family: 'Papaveraceae', colorFamily: 'Red', level: 2, accent: '#e8251e',
         funFact: 'Corn poppy seeds can lie dormant in soil for over 80 years, bursting into scarlet bloom as soon as the earth is disturbed.'
       },
       {
         id: 'hydrangea', commonName: 'Hydrangea', scientificName: 'Hydrangea macrophylla',
-        family: 'Hydrangeaceae', colorFamily: 'Blue', tier: 2, accent: '#5db4f7',
+        family: 'Hydrangeaceae', colorFamily: 'Blue', level: 2, accent: '#5db4f7',
         funFact: 'Bigleaf hydrangeas act like living litmus paper: acidic soil yields sky-blue blooms, while alkaline soil turns them pink.'
       },
       {
         id: 'purple_iris', commonName: 'Purple Iris', scientificName: 'Iris germanica',
-        family: 'Iridaceae', colorFamily: 'Purple', tier: 2, accent: '#7e4ce0',
+        family: 'Iridaceae', colorFamily: 'Purple', level: 2, accent: '#7e4ce0',
         funFact: 'Bearded irises have three upright petals ("standards") and three drooping petals ("falls") topped with fuzzy golden caterpillar-like beards.'
       },
 
-      // TIER 3 — Advanced (Intricate Forms & Garden Favorites)
+      // LEVEL 3 — Advanced (Intricate Forms & Garden Favorites)
       {
         id: 'dahlia', commonName: 'Dahlia', scientificName: 'Dahlia pinnata',
-        family: 'Asteraceae', colorFamily: 'Magenta', tier: 3, accent: '#e03e8c',
+        family: 'Asteraceae', colorFamily: 'Magenta', level: 3, accent: '#e03e8c',
         funFact: 'Dahlias are octoploids—they have eight sets of chromosomes instead of two, allowing astonishing geometric petal diversity.'
       },
       {
         id: 'peony', commonName: 'Peony', scientificName: 'Paeonia lactiflora',
-        family: 'Paeoniaceae', colorFamily: 'Pink', tier: 3, accent: '#f78fb3',
+        family: 'Paeoniaceae', colorFamily: 'Pink', level: 3, accent: '#f78fb3',
         funFact: 'A single healthy peony shrub can thrive and bloom reliably in the same garden spot for more than 100 years.'
       },
       {
         id: 'hibiscus', commonName: 'Hibiscus', scientificName: 'Hibiscus rosa-sinensis',
-        family: 'Malvaceae', colorFamily: 'Coral', tier: 3, accent: '#f24b4b',
+        family: 'Malvaceae', colorFamily: 'Coral', level: 3, accent: '#f24b4b',
         funFact: 'Hibiscus stamens fuse together around the pistil into one dramatic protruding column tipped with bright golden pollen pads.'
       },
       {
         id: 'orchid', commonName: 'Phalaenopsis Orchid', scientificName: 'Phalaenopsis amabilis',
-        family: 'Orchidaceae', colorFamily: 'White/Magenta', tier: 3, accent: '#f2c2e8',
+        family: 'Orchidaceae', colorFamily: 'White/Magenta', level: 3, accent: '#f2c2e8',
         funFact: 'Known as the Moth Orchid, its scientific name comes from Greek "phalaina" (moth) because its wide lateral petals resemble wings in flight.'
       },
       {
         id: 'lily_valley', commonName: 'Lily of the Valley', scientificName: 'Convallaria majalis',
-        family: 'Asparagaceae', colorFamily: 'White', tier: 3, accent: '#eef7f2',
+        family: 'Asparagaceae', colorFamily: 'White', level: 3, accent: '#eef7f2',
         funFact: 'Despite its delicate sweet perfume and tiny porcelain bells, every part of Convallaria majalis contains potent cardiac glycosides.'
       },
       {
         id: 'forget_me_not', commonName: 'Forget-Me-Not', scientificName: 'Myosotis sylvatica',
-        family: 'Boraginaceae', colorFamily: 'Blue', tier: 3, accent: '#62c3ff',
+        family: 'Boraginaceae', colorFamily: 'Blue', level: 3, accent: '#62c3ff',
         funFact: 'Its bright yellow central ring acts as a nectar guide for pollinators and subtly fades to white once the tiny flower has been pollinated.'
       },
 
-      // TIER 4 — Master (Rare & Exotic Flora)
+      // LEVEL 4 — Master (Rare & Exotic Flora)
       {
         id: 'bird_paradise', commonName: 'Bird of Paradise', scientificName: 'Strelitzia reginae',
-        family: 'Strelitziaceae', colorFamily: 'Orange/Blue', tier: 4, accent: '#ff7b1c',
+        family: 'Strelitziaceae', colorFamily: 'Orange/Blue', level: 4, accent: '#ff7b1c',
         funFact: 'Its boat-shaped bract perches sunbirds; as a bird lands to drink nectar, the blue petals part to dust its feet with pollen.'
       },
       {
         id: 'king_protea', commonName: 'King Protea', scientificName: 'Protea cynaroides',
-        family: 'Proteaceae', colorFamily: 'Blush', tier: 4, accent: '#f48fa8',
+        family: 'Proteaceae', colorFamily: 'Blush', level: 4, accent: '#f48fa8',
         funFact: 'South Africa’s national flower has survived for over 300 million years and can resprout from underground buds even after wildfires.'
       },
       {
         id: 'bleeding_heart', commonName: 'Bleeding Heart', scientificName: 'Lamprocapnos spectabilis',
-        family: 'Papaveraceae', colorFamily: 'Pink', tier: 4, accent: '#f04f85',
+        family: 'Papaveraceae', colorFamily: 'Pink', level: 4, accent: '#f04f85',
         funFact: 'Each dangling heart-shaped locket is formed by two outer pink spurred petals cradling two white inner petals that form the "drop."'
       },
       {
         id: 'passionflower', commonName: 'Passionflower', scientificName: 'Passiflora caerulea',
-        family: 'Passifloraceae', colorFamily: 'Purple/White', tier: 4, accent: '#7568e8',
+        family: 'Passifloraceae', colorFamily: 'Purple/White', level: 4, accent: '#7568e8',
         funFact: 'Its hypnotic radial fringe—called a filamentous corona—provides a textured landing ring and scent beacon for carpenter bees.'
       },
       {
         id: 'calla_lily', commonName: 'Calla Lily', scientificName: 'Zantedeschia aethiopica',
-        family: 'Araceae', colorFamily: 'Ivory', tier: 4, accent: '#faf5e4',
+        family: 'Araceae', colorFamily: 'Ivory', level: 4, accent: '#faf5e4',
         funFact: 'Not a true lily at all—the graceful ivory funnel is actually a modified leaf (spathe) wrapped around a golden flower spike (spadix).'
       },
       {
         id: 'blue_lotus', commonName: 'Blue Lotus', scientificName: 'Nymphaea caerulea',
-        family: 'Nymphaeaceae', colorFamily: 'Azure', tier: 4, accent: '#42a5f5',
+        family: 'Nymphaeaceae', colorFamily: 'Azure', level: 4, accent: '#42a5f5',
         funFact: 'Revered in ancient Egypt as a symbol of rebirth, this water lily opens its star-shaped azure petals each morning and sinks at dusk.'
       }
     ];
@@ -618,8 +618,8 @@
     function getFlowerOfTheDay() {
       const now = new Date();
       const dayIndex = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
-      // Pick from Tier 1-2 or all discovered so players see it often; default Tier 1-2
-      const pool = FLOWERS.filter(f => f.tier <= 2);
+      // Pick from Level 1-2 or all discovered so players see it often; default Level 1-2
+      const pool = FLOWERS.filter(f => f.level <= 2);
       return pool[dayIndex % pool.length];
     }
     const FLOWER_OF_THE_DAY = getFlowerOfTheDay();
@@ -2054,7 +2054,7 @@
      * ========================================================================= */
     const JOURNEY_LEVELS = [
       {
-        id: 1, title: 'Morning Meadow', subtitle: 'Tier 1 Starter — High Contrast',
+        id: 1, title: 'Morning Meadow', subtitle: 'Level 1 Starter — High Contrast',
         moves: 20, pool: ['sunflower', 'red_rose', 'bluebell', 'lavender', 'oxeye_daisy'],
         goals: [{ type: 'flower', flowerId: 'sunflower', count: 12 }, { type: 'flower', flowerId: 'red_rose', count: 12 }],
         hazards: {}
@@ -2072,13 +2072,13 @@
         hazards: { thorns: [[2,2],[2,5],[5,2],[5,5],[3,3],[4,4]] }
       },
       {
-        id: 4, title: 'Golden Look-Alikes', subtitle: 'Tier 2 — Spot Marigold vs. Daffodil',
+        id: 4, title: 'Golden Look-Alikes', subtitle: 'Level 2 — Spot Marigold vs. Daffodil',
         moves: 24, pool: ['sunflower', 'marigold', 'daffodil', 'bluebell', 'red_rose', 'oxeye_daisy'],
         goals: [{ type: 'flower', flowerId: 'marigold', count: 16 }, { type: 'flower', flowerId: 'daffodil', count: 16 }],
         hazards: {}
       },
       {
-        id: 5, title: 'Scarlet Parlor', subtitle: 'Tier 2 — Rose vs. Tulip vs. Poppy',
+        id: 5, title: 'Scarlet Parlor', subtitle: 'Level 2 — Rose vs. Tulip vs. Poppy',
         moves: 25, pool: ['red_rose', 'red_tulip', 'corn_poppy', 'hydrangea', 'purple_iris', 'daffodil'],
         goals: [{ type: 'flower', flowerId: 'red_tulip', count: 16 }, { type: 'flower', flowerId: 'corn_poppy', count: 16 }],
         hazards: { thorns: [[3,2],[3,5],[4,2],[4,5]] }
@@ -2096,13 +2096,13 @@
         hazards: { soil: [[3,3],[3,4],[4,3],[4,4],[2,2],[2,5],[5,2],[5,5]] }
       },
       {
-        id: 8, title: 'Heirloom Garden', subtitle: 'Tier 3 — Intricate Garden Classics',
+        id: 8, title: 'Heirloom Garden', subtitle: 'Level 3 — Intricate Garden Classics',
         moves: 26, pool: ['dahlia', 'peony', 'hibiscus', 'orchid', 'lily_valley', 'forget_me_not'],
         goals: [{ type: 'flower', flowerId: 'dahlia', count: 16 }, { type: 'flower', flowerId: 'peony', count: 16 }],
         hazards: { thorns: [[1,3],[1,4],[6,3],[6,4]] }
       },
       {
-        id: 9, title: 'Glasshouse Chill', subtitle: 'Tier 3 — Orchids, Frost & Thorns',
+        id: 9, title: 'Glasshouse Chill', subtitle: 'Level 3 — Orchids, Frost & Thorns',
         moves: 28, pool: ['hibiscus', 'orchid', 'lily_valley', 'forget_me_not', 'dahlia', 'peony'],
         goals: [{ type: 'frost', count: 8 }, { type: 'thorn', count: 4 }, { type: 'flower', flowerId: 'orchid', count: 15 }],
         hazards: {
@@ -2111,13 +2111,13 @@
         }
       },
       {
-        id: 10, title: 'Exotic Conservatory', subtitle: 'Tier 4 — Rare & Exotic Flora',
+        id: 10, title: 'Exotic Conservatory', subtitle: 'Level 4 — Rare & Exotic Flora',
         moves: 27, pool: ['bird_paradise', 'king_protea', 'bleeding_heart', 'passionflower', 'calla_lily', 'blue_lotus'],
         goals: [{ type: 'flower', flowerId: 'bird_paradise', count: 16 }, { type: 'flower', flowerId: 'bleeding_heart', count: 16 }],
         hazards: { soil: [[3,2],[3,5],[4,2],[4,5]] }
       },
       {
-        id: 11, title: 'Sacred Waters', subtitle: 'Tier 4 — Passionflower & Blue Lotus',
+        id: 11, title: 'Sacred Waters', subtitle: 'Level 4 — Passionflower & Blue Lotus',
         moves: 28, pool: ['passionflower', 'blue_lotus', 'calla_lily', 'king_protea', 'bird_paradise', 'bleeding_heart'],
         goals: [{ type: 'soil', count: 6 }, { type: 'flower', flowerId: 'passionflower', count: 16 }, { type: 'flower', flowerId: 'blue_lotus', count: 16 }],
         hazards: {
@@ -2594,21 +2594,33 @@
         const specialSpawns = [];
         let primaryFlowerId = groups[0].flowerId;
 
-        for (const g of groups) {
-          g.cells.forEach(p => toClear.add(`${p.r},${p.c}`));
+        
+		for (const g of groups) {
+			g.cells.forEach(p => toClear.add(`${p.r},${p.c}`));
 
-          // Floating Botanical Name Banner at centroid of match
-          const avgC = g.cells.reduce((s, p) => s + p.c, 0) / g.cells.length;
-          const avgR = g.cells.reduce((s, p) => s + p.r, 0) / g.cells.length;
-          this.spawnFlowerBanner(g.flowerId, avgC + 0.5, avgR + 0.5);
+		// Record this actual match for the RPG and notify the match banner.
+		const matchedFlower = FLOWER_MAP[g.flowerId];
 
-          // Spawn special tile if 4 / 5 / L-T match
-          if (g.createSpecial) {
-            let spawn = g.cells.find(p => preferredSpawns.some(ps => ps.r === p.r && ps.c === p.c));
-            if (!spawn) spawn = g.cells[Math.floor(g.cells.length / 2)];
-            specialSpawns.push({ r: spawn.r, c: spawn.c, flowerId: g.flowerId, special: g.createSpecial });
-          }
-        }
+          // Aggregated once per completed clear inside executeClearSet().
+
+		// Spawn special tile if 4 / 5 / L-T match
+		if (g.createSpecial) {
+			let spawn = g.cells.find(p =>
+				preferredSpawns.some(ps => ps.r === p.r && ps.c === p.c)
+			);
+
+			if (!spawn) {
+				spawn = g.cells[Math.floor(g.cells.length / 2)];
+			}
+
+			specialSpawns.push({
+				r: spawn.r,
+				c: spawn.c,
+				flowerId: g.flowerId,
+				special: g.createSpecial
+			});
+		}
+	}
 
         // Play audio & optional speech
         if (specialSpawns.length > 0) SoundFX.playSpecialBurst();
@@ -2658,6 +2670,42 @@
               }
             }
           }
+        }
+
+        // FLORA_MATCH_SINGLE_BATCH_DISPATCH
+        window.__floraGameInstance = this;
+        {
+          const _fbSpeciesCounts = {};
+          for (const _fbKey of finalClear) {
+            const _fbParts = _fbKey.split(',');
+            const _fbR = Number(_fbParts[0]);
+            const _fbC = Number(_fbParts[1]);
+            const _fbCell = this.board[_fbR] && this.board[_fbR][_fbC];
+            if (_fbCell && _fbCell.flowerId) {
+              _fbSpeciesCounts[_fbCell.flowerId] = (_fbSpeciesCounts[_fbCell.flowerId] || 0) + 1;
+            }
+          }
+          const _fbMatchesBatch = Object.keys(_fbSpeciesCounts).map((fid) => {
+            const fl = FLOWER_MAP[fid];
+            return {
+              flowerId: fid,
+              flowerName: fl ? fl.commonName : fid,
+              latin: fl ? fl.scientificName : '',
+              count: _fbSpeciesCounts[fid]
+            };
+          });
+          const _fbLeadId = (_fbMatchesBatch[0] && _fbMatchesBatch[0].flowerId) || primaryFlowerId || 'sunflower';
+          const _fbLeadFlower = FLOWER_MAP[_fbLeadId];
+          const _fbTotalCount = _fbMatchesBatch.reduce((acc, m) => acc + (m.count || 0), 0) || finalClear.size || 3;
+          window.dispatchEvent(new CustomEvent('flora:match', {
+            detail: {
+              flowerId: _fbLeadId,
+              flowerName: _fbLeadFlower ? _fbLeadFlower.commonName : _fbLeadId,
+              latin: _fbLeadFlower ? _fbLeadFlower.scientificName : '',
+              count: _fbTotalCount,
+              matches: _fbMatchesBatch
+            }
+          }));
         }
 
         // Check adjacent Potted Soil blockers to shatter
@@ -2923,7 +2971,7 @@
       spawnFlowerBanner(flowerId, gx, gy) {
         const f = FLOWER_MAP[flowerId];
         if (!f) return;
-        const showSci = saveData.settings.scientificNames || f.tier === 4;
+        const showSci = saveData.settings.scientificNames || f.level === 4;
         this.banners.push({
           x: Math.max(1.4, Math.min(GRID - 1.4, gx)),
           y: Math.max(0.9, gy),
@@ -3520,15 +3568,15 @@
     }
 
     function getPoolForTierOption(maxTier) {
-      const pool = FLOWERS.filter(f => f.tier <= maxTier).map(f => f.id);
-      // For smooth Match-3 playability on an 8x8 board, Blitz/Zen/NameDrop use 6-7 active flowers from the chosen tier pool
+      const pool = FLOWERS.filter(f => f.level <= maxTier).map(f => f.id);
+      // For smooth Match-3 playability on an 8x8 board, Blitz/Zen/NameDrop use 6-7 active flowers from the chosen level pool
       if (pool.length <= 7) return pool;
-      // Include Flower of the Day if eligible, plus balanced mix prioritizing the selected tier
+      // Include Flower of the Day if eligible, plus balanced mix prioritizing the selected level
       const shuffled = [...pool].sort(() => Math.random() - 0.5);
       const selected = new Set();
-      if (maxTier >= FLOWER_OF_THE_DAY.tier) selected.add(FLOWER_OF_THE_DAY.id);
-      // Prioritize at least 4 from the highest unlocked tier so players see new flowers!
-      const topTier = FLOWERS.filter(f => f.tier === maxTier).sort(() => Math.random() - 0.5);
+      if (maxTier >= FLOWER_OF_THE_DAY.level) selected.add(FLOWER_OF_THE_DAY.id);
+      // Prioritize at least 4 from the highest unlocked level so players see new flowers!
+      const topTier = FLOWERS.filter(f => f.level === maxTier).sort(() => Math.random() - 0.5);
       for (const f of topTier) {
         if (selected.size < 5) selected.add(f.id);
       }
@@ -3638,11 +3686,11 @@
         zen: { name: 'Zen Garden', desc: 'No timer, no stress. Choose your botanical pool and unwind.', btnClass: 'btn-sky' }
       };
       const meta = titles[mode];
-      const tiers = [
-        { t: 1, label: 'Tier 1: Starter Meadow', sub: '6 high-contrast classics (Easy)' },
-        { t: 2, label: 'Tiers 1–2: Garden Look-Alikes', sub: '12 species — shared colors, distinct shapes' },
-        { t: 3, label: 'Tiers 1–3: Botanist’s Conservatory', sub: '18 intricate garden favorites' },
-        { t: 4, label: 'All 24 Species: Master Flora', sub: 'Includes rare & exotic Tier 4 blooms' }
+      const levels = [
+        { t: 1, label: 'Level 1: Starter Meadow', sub: '6 high-contrast classics (Easy)' },
+        { t: 2, label: 'Levels 1–2: Garden Look-Alikes', sub: '12 species — shared colors, distinct shapes' },
+        { t: 3, label: 'Levels 1–3: Botanist’s Conservatory', sub: '18 intricate garden favorites' },
+        { t: 4, label: 'All 24 Species: Master Flora', sub: 'Includes rare & exotic Level 4 blooms' }
       ];
 
       openModal(`
@@ -3660,8 +3708,8 @@
           </label>
         ` : ''}
         <div class="flex flex-col gap-2 garden-scroll pr-1">
-          ${tiers.map(opt => `
-            <button data-start-tier="${opt.t}" class="btn-game glass-panel hover:border-amber-300/60 rounded-2xl p-3 text-left flex items-center justify-between">
+          ${levels.map(opt => `
+            <button data-start-level="${opt.t}" class="btn-game glass-panel hover:border-amber-300/60 rounded-2xl p-3 text-left flex items-center justify-between">
               <div>
                 <div class="text-sm font-extrabold text-amber-50">${opt.label}</div>
                 <div class="text-[11px] text-emerald-200/75">${opt.sub}</div>
@@ -3672,9 +3720,9 @@
         </div>
       `);
 
-      document.querySelectorAll('[data-start-tier]').forEach(btn => {
+      document.querySelectorAll('[data-start-level]').forEach(btn => {
         btn.addEventListener('click', () => {
-          const maxTier = Number(btn.getAttribute('data-start-tier'));
+          const maxTier = Number(btn.getAttribute('data-start-level'));
           const ndSci = mode === 'namedrop' && $('nd-sci-check')?.checked;
           launchGame({ mode, pool: getPoolForTierOption(maxTier), maxTier, nameDropUseSci: ndSci });
         });
@@ -3720,7 +3768,7 @@
     /* ---------------- HERBARIUM FIELD GUIDE ---------------- */
     function openHerbariumModal(filterTier = 0) {
       const discoveredCount = Object.keys(saveData.discovered).length;
-      const list = filterTier === 0 ? FLOWERS : FLOWERS.filter(f => f.tier === filterTier);
+      const list = filterTier === 0 ? FLOWERS : FLOWERS.filter(f => f.level === filterTier);
 
       openModal(`
         <div class="flex items-center justify-between">
@@ -3745,7 +3793,7 @@
               <button ${found ? `data-flower-detail="${f.id}"` : ''} class="btn-game rounded-2xl p-2 flex flex-col items-center text-center border ${found ? 'bg-emerald-950/70 border-emerald-400/30 hover:border-amber-300/60' : 'bg-black/30 border-emerald-900/40 opacity-65'}">
                 <div class="w-14 h-14 flex items-center justify-center relative">
                   <img src="${BotanicalArt.dataUrls[f.id]}" alt="${found ? f.commonName : 'Undiscovered'}" class="w-13 h-13 object-contain ${found ? '' : 'brightness-0 opacity-35'}" />
-                  <span class="absolute top-0 right-0 text-[9px] font-extrabold px-1 rounded bg-black/60 text-amber-200">T${f.tier}</span>
+                  <span class="absolute top-0 right-0 text-[9px] font-extrabold px-1 rounded bg-black/60 text-amber-200">T${f.level}</span>
                 </div>
                 <div class="text-[11px] font-bold text-amber-50 leading-tight mt-1 line-clamp-1">${found ? f.commonName : '???'}</div>
                 <div class="text-[9px] text-emerald-300/75">${found ? `${count} matched` : 'Match to unlock'}</div>
@@ -3771,7 +3819,7 @@
       openModal(`
         <div class="flex items-center justify-between">
           <button id="btn-back-herb" class="btn-game px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-400/25 text-xs font-bold text-emerald-100">&lsaquo; Herbarium</button>
-          <span class="text-[11px] font-extrabold uppercase px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-200 border border-amber-300/35">Tier ${f.tier} &bull; ${f.family}</span>
+          <span class="text-[11px] font-extrabold uppercase px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-200 border border-amber-300/35">Tier ${f.level} &bull; ${f.family}</span>
         </div>
         <div class="flex flex-col items-center text-center pt-1">
           <div class="w-36 h-36 rounded-3xl bg-gradient-to-b from-emerald-900/70 to-emerald-950/90 border border-amber-300/30 flex items-center justify-center shadow-inner mb-3">
@@ -3858,6 +3906,12 @@
 
     /* ---------------- WIRE UP CONTROLS & INITIALIZE ---------------- */
     window._closeModal = closeModal;
+      window.FloraLaunchCampaignBoard = function () {
+        const pool = (typeof FLOWERS !== 'undefined' && Array.isArray(FLOWERS))
+          ? FLOWERS.slice(0, 6).map(function (f) { return f.id; })
+          : ['sunflower', 'red_rose', 'bluebell', 'lavender', 'white_daisy', 'pink_sakura'];
+        launchGame({ mode: 'zen', pool: pool });
+      };
     $('modal-backdrop').addEventListener('click', (e) => {
       if (e.target === $('modal-backdrop')) closeModal();
     });
@@ -4302,13 +4356,45 @@
     }
   }
 
-  function recordMatch(flowerId, count) {
-    const qty = Math.max(1, Number(count) || 3);
-    const targetId = getFlower(flowerId) ? flowerId : (state.bouquet[Math.floor(Math.random() * state.bouquet.length)] || "sunflower");
-    state.masteryXp[targetId] = (state.masteryXp[targetId] || 0) + qty * 5;
+  function resolveRpgFlower(flowerId) {
+    const id = String(flowerId || "").trim().toLowerCase();
+    const aliases = { corn_poppy: "red_poppy" };
+    return getFlower(aliases[id] || id) || null;
+  }
+
+  function formatFallbackName(flowerId) {
+    const clean = String(flowerId || "Blossom").trim();
+    return clean.replace(/_/g, " ").replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+  }
+
+  function recordMatchBatch(matches) {
+    const list = Array.isArray(matches) && matches.length > 0 ? matches : [];
+    if (!list.length) return;
+
+    let totalQty = 0;
+    const chargedIds = {};
+    let leadLabel = "";
+
+    list.forEach(function (entry) {
+      if (!entry) return;
+      const qty = Math.max(1, Number(entry.count) || 3);
+      totalQty += qty;
+      const fid = entry.flowerId || entry.flower || "";
+      const species = resolveRpgFlower(fid);
+      if (!leadLabel) {
+        leadLabel = entry.flowerName || (species ? species.name : formatFallbackName(fid));
+      }
+      if (species) {
+        state.masteryXp[species.id] = (state.masteryXp[species.id] || 0) + qty * 5;
+        chargeMana(species.id, qty);
+        chargedIds[species.id] = true;
+      }
+    });
+
+    if (totalQty <= 0) totalQty = 3;
     const dewBonus = state.relics.indexOf("copper_can") !== -1 ? 1.15 : 1.0;
-    state.dewdrops += Math.round(qty * 2 * dewBonus);
-    state.trophies += Math.max(1, Math.floor(qty / 2));
+    state.dewdrops += Math.round(totalQty * 2 * dewBonus);
+    state.trophies += Math.max(1, Math.floor(totalQty / 2));
     state.matchCounter = (state.matchCounter || 0) + 1;
 
     if (state.relics.indexOf("monarch_totem") !== -1 && state.matchCounter % 15 === 0) {
@@ -4317,21 +4403,20 @@
       showToast("🦋 Monarch Totem triggered! Free Pollen Bomb (+50 Dewdrops)");
     }
 
-    chargeMana(targetId, qty);
     state.bouquet.forEach(function (bid) {
-      if (bid !== targetId) chargeMana(bid, 1);
+      if (!chargedIds[bid]) chargeMana(bid, 1);
     });
 
     if (activeBoss && !activeBoss.won && activeBoss.turnsLeft > 0) {
       activeBoss.turnsLeft -= 1;
       activeBoss.turnCounter += 1;
-      const chip = activeBoss.hazards > 0 ? Math.round(qty * 3) : Math.round(qty * 5);
+      const chip = activeBoss.hazards > 0 ? Math.round(totalQty * 3) : Math.round(totalQty * 5);
       activeBoss.hp = Math.max(0, activeBoss.hp - chip);
       if (activeBoss.turnCounter % 2 === 0 && activeBoss.hp > 0) {
         activeBoss.hazards = Math.min(4, activeBoss.hazards + 1);
-        activeBoss.log = activeBoss.name + " puts " + activeBoss.hazard + " on the stack (" + activeBoss.hazards + " stacks)!";
+        activeBoss.log = activeBoss.name + " added " + activeBoss.hazard + " (" + activeBoss.hazards + " stacks)!";
       } else {
-        activeBoss.log = "Untap. Upkeep. Bloom. Matched " + qty + "x " + getFlower(targetId).name + " (" + chip + " dmg & +" + qty + " mana).";
+        activeBoss.log = "Cleared " + totalQty + "x " + (leadLabel || "Blossoms") + " for " + chip + " damage & mana.";
       }
       checkBossEnd();
     }
@@ -4339,6 +4424,10 @@
     saveState();
     renderHud();
     renderModalContent();
+  }
+
+  function recordMatch(flowerId, count) {
+    recordMatchBatch([{ flowerId: flowerId, count: Math.max(1, Number(count) || 3) }]);
   }
 
   function castSkill(flowerId) {
@@ -4541,41 +4630,28 @@
     renderModalContent();
   }
 
-  function startScoreAutoBridge() {
-    window.addEventListener("flora:match", function (e) {
+  
+	function startScoreAutoBridge() {
+		// The actual game engine is the authoritative match source.
+		window.addEventListener("flora:match", function (e) {
       const d = e && e.detail ? e.detail : {};
+      if (Array.isArray(d.matches) && d.matches.length > 0) {
+        recordMatchBatch(d.matches);
+        return;
+      }
       recordMatch(d.flowerId || d.flower, d.count || 3);
     });
 
-    setInterval(function () {
-      const candidates = document.querySelectorAll("[id*='score' i], [class*='score' i]");
-      for (let i = 0; i < candidates.length; i++) {
-        const txt = (candidates[i].textContent || "").replace(/,/g, "");
-        const m = txt.match(/\b(\d{2,})\b/);
-        if (m) {
-          const val = parseInt(m[1], 10);
-          if (val > lastObservedScore) {
-            const diff = val - lastObservedScore;
-            lastObservedScore = val;
-            if (diff >= 30) {
-              const pick = state.bouquet[Math.floor(Math.random() * state.bouquet.length)] || "sunflower";
-              recordMatch(pick, diff >= 200 ? 4 : 3);
-            }
-          } else if (val < lastObservedScore) {
-            lastObservedScore = val;
-          }
-          break;
-        }
-      }
-    }, 900);
+		// Keep the existing Operations screen refresh.
+		setInterval(function () {
+			const ov = document.getElementById("flora-rpg-overlay");
 
-    setInterval(function () {
-      const ov = document.getElementById("flora-rpg-overlay");
-      if (ov && ov.classList.contains("open") && activeTab === "ops") {
-        renderModalContent();
-      }
-    }, 1000);
-  }
+			if (ov && ov.classList.contains("open") && activeTab === "ops") {
+				renderModalContent();
+			}
+		}, 1000);
+	}
+
 
   function injectStyles() {
     if (document.getElementById("flora-rpg-styles")) return;
@@ -4732,7 +4808,7 @@
           '<div style="font-size:12px;color:#cbd5e1;">HP: ' + activeBoss.hp + ' / ' + activeBoss.maxHp + ' · Stack (' + activeBoss.hazard + '): <strong>' + activeBoss.hazards + '</strong></div>' +
           '<div style="font-size:12px;color:#86efac;margin-top:4px;">' + activeBoss.log + '</div>' +
           '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">' +
-          (!activeBoss.won && !activeBoss.lost ? '<button class="frpg-btn primary" id="frpg-boss-match">Match Board (+Mana & Chip)</button>' : '') +
+          ((!activeBoss.won && !activeBoss.lost ? '<button class="frpg-btn primary" id="frpg-boss-playboard">▶ Play on 8x8 Board</button>' : '')) +
           (hasLotus ? '<button class="frpg-btn lotus" id="frpg-cast-lotus">🪷 Tap, Sac: Midnight Lotus (+30 Mana)</button>' : '') +
           '<button class="frpg-btn" id="frpg-boss-exit">Back to Bosses</button>' +
           '</div></div><div class="frpg-grid">';
@@ -4760,7 +4836,7 @@
         });
       }
       body.innerHTML = html;
-      const bm = document.getElementById("frpg-boss-match");
+      const pb = document.getElementById("frpg-boss-playboard"); if (pb) pb.onclick = function () { const ov = document.getElementById("flora-rpg-overlay"); if (ov) ov.classList.remove("open"); if (window.FloraBossBoard && activeBoss) window.FloraBossBoard.start(activeBoss.id, activeBoss.name); }; const bm = document.getElementById("frpg-boss-match");
       if (bm) bm.onclick = function () {
         const pick = state.bouquet[Math.floor(Math.random() * state.bouquet.length)] || "sunflower";
         recordMatch(pick, 4);
@@ -4954,6 +5030,19 @@
   }
 
   window.FloraRPG = {
+    syncCurrencies: function () {
+      saveState();
+      const curr = document.getElementById("flora-rpg-curr");
+      if (curr) {
+        const vip = window.FloraStore && window.FloraStore.isFoundersPassActive && window.FloraStore.isFoundersPassActive();
+        curr.innerHTML =
+          '<span class="frpg-pill">💧 ' + (state.dewdrops || 0) + '</span>' +
+          '<span class="frpg-pill">🌱 ' + (state.goldenSeeds || 0) + '</span>' +
+          '<span class="frpg-pill">🏆 ' + (state.trophies || 0) + '</span>' +
+          '<button class="frpg-pill-btn" id="frpg-fnm-code">🃏 Code</button>' +
+          (vip ? '<span class="frpg-pill" style="border-color:#eab308;color:#fde047;">🌿 Perennial</span>' : '');
+      }
+    },
     getState: function () { return state; },
     getFlowers: function () { return FLOWERS; },
     recordMatch: recordMatch,
@@ -5224,7 +5313,7 @@
   const PASS_TIERS = [];
   for (let i = 1; i <= 30; i++) {
     PASS_TIERS.push({
-      tier: i,
+      level: i,
       petalsReq: i * 50,
       freeLabel: i % 5 === 0 ? "+15 Golden Seeds" : "+" + (40 + i * 5) + " Dewdrops",
       freeType: i % 5 === 0 ? "seeds" : "dew",
@@ -5333,22 +5422,22 @@
     if (!window.FloraRPG || window.FloraRPG._passHooked) return;
     window.FloraRPG._passHooked = true;
 
-    const origMatch = window.FloraRPG.recordMatch;
-    window.FloraRPG.recordMatch = function (flowerId, count) {
+    window.addEventListener("flora:match", function () {
       pState.dailyStats.matches = (pState.dailyStats.matches || 0) + 1;
       pState.petals += 5;
       pState.raidMatches = (pState.raidMatches || 0) + 1;
       savePassState();
-      return origMatch.apply(this, arguments);
-    };
+    });
 
     const origCast = window.FloraRPG.castSkill;
-    window.FloraRPG.castSkill = function (flowerId) {
-      pState.dailyStats.skills = (pState.dailyStats.skills || 0) + 1;
-      pState.petals += 10;
-      savePassState();
-      return origCast.apply(this, arguments);
-    };
+    if (typeof origCast === "function") {
+      window.FloraRPG.castSkill = function (flowerId) {
+        pState.dailyStats.skills = (pState.dailyStats.skills || 0) + 1;
+        pState.petals += 10;
+        savePassState();
+        return origCast.apply(this, arguments);
+      };
+    }
   }
 
   function renderCustomTab() {
@@ -5360,10 +5449,10 @@
     });
 
     if (customTab === "pass") {
-      const tier = Math.min(30, Math.floor(pState.petals / 50));
+      const level = Math.min(30, Math.floor(pState.petals / 50));
       const prem = isVipOrPremium();
       let html = '<div class="frpg-card" style="margin-bottom:10px;border-color:#eab308;background:#1e1b12;">' +
-        '<div style="display:flex;justify-content:space-between;align-items:center;"><strong style="color:#fde047;">🌸 Seasonal Bloom Pass (Tier ' + tier + '/30)</strong><span style="font-size:11px;color:#86efac;font-weight:700;">🌸 ' + pState.petals + ' Petals</span></div>' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;"><strong style="color:#fde047;">🌸 Seasonal Bloom Pass (Tier ' + level + '/30)</strong><span style="font-size:11px;color:#86efac;font-weight:700;">🌸 ' + pState.petals + ' Petals</span></div>' +
         '<div style="font-size:11px;color:#cbd5e1;">Earn Petals from every match, Bloom Skill, and Daily Contract. ' + (prem ? '<strong style="color:#fde047;">Premium Track Active!</strong>' : 'Unlock Premium in Shop or with the Perennial Pass.') + '</div>' +
         '</div>';
 
@@ -5378,16 +5467,16 @@
           '</div><button class="frpg-btn ' + (ready ? "primary" : "") + '" data-claim-dc="' + c.id + '" ' + (!ready ? "disabled" : "") + '>' + (claimed ? "Done ✅" : ready ? "Claim" : "Active") + '</button></div>';
       });
 
-      html += '<div style="font-weight:800;font-size:12px;color:#fde047;margin:10px 0 6px;">🏆 30-Tier Pass Track</div>';
+      html += '<div style="font-weight:800;font-size:12px;color:#fde047;margin:10px 0 6px;">🏆 30-Level Pass Track</div>';
       PASS_TIERS.slice(0, 12).forEach(function (t) {
         const unlocked = pState.petals >= t.petalsReq;
-        const fClaimed = pState.claimedFree.indexOf(t.tier) !== -1;
-        const pClaimed = pState.claimedPrem.indexOf(t.tier) !== -1;
+        const fClaimed = pState.claimedFree.indexOf(t.level) !== -1;
+        const pClaimed = pState.claimedPrem.indexOf(t.level) !== -1;
         html += '<div class="frpg-row" style="flex-direction:column;align-items:stretch;gap:6px;">' +
-          '<div style="display:flex;justify-content:space-between;font-size:12px;"><strong>Tier ' + t.tier + '</strong><span style="color:#94a3b8;">' + t.petalsReq + ' Petals</span></div>' +
+          '<div style="display:flex;justify-content:space-between;font-size:12px;"><strong>Tier ' + t.level + '</strong><span style="color:#94a3b8;">' + t.petalsReq + ' Petals</span></div>' +
           '<div style="display:flex;gap:6px;">' +
-          '<button class="frpg-btn ' + (unlocked && !fClaimed ? "primary" : "") + '" style="flex:1;margin:0;font-size:11px;" data-claim-free="' + t.tier + '" ' + (!unlocked || fClaimed ? "disabled" : "") + '>Free: ' + (fClaimed ? "Claimed ✅" : t.freeLabel) + '</button>' +
-          '<button class="frpg-btn ' + (unlocked && prem && !pClaimed ? "gold" : "") + '" style="flex:1;margin:0;font-size:11px;" data-claim-prem="' + t.tier + '" ' + (!unlocked || !prem || pClaimed ? "disabled" : "") + '>★ ' + (pClaimed ? "Claimed ✅" : (!prem ? "Locked: " : "") + t.premLabel) + '</button>' +
+          '<button class="frpg-btn ' + (unlocked && !fClaimed ? "primary" : "") + '" style="flex:1;margin:0;font-size:11px;" data-claim-free="' + t.level + '" ' + (!unlocked || fClaimed ? "disabled" : "") + '>Free: ' + (fClaimed ? "Claimed ✅" : t.freeLabel) + '</button>' +
+          '<button class="frpg-btn ' + (unlocked && prem && !pClaimed ? "gold" : "") + '" style="flex:1;margin:0;font-size:11px;" data-claim-prem="' + t.level + '" ' + (!unlocked || !prem || pClaimed ? "disabled" : "") + '>★ ' + (pClaimed ? "Claimed ✅" : (!prem ? "Locked: " : "") + t.premLabel) + '</button>' +
           '</div></div>';
       });
       body.innerHTML = html;
@@ -5448,7 +5537,7 @@
 
       html += '<div class="frpg-card" style="margin-bottom:12px;">' +
         '<div style="display:flex;justify-content:space-between;"><strong>🌸 Seasonal Bloom Pass (Premium)</strong><span style="color:#4ade80;font-weight:800;">$3.99</span></div>' +
-        '<div style="font-size:11px;color:#cbd5e1;">Unlocks all 30 Premium Track tiers immediately (included with Perennial Pass).</div>' +
+        '<div style="font-size:11px;color:#cbd5e1;">Unlocks all 30 Premium Track levels immediately (included with Perennial Pass).</div>' +
         '<button class="frpg-btn primary" id="shop-buy-pass" ' + (isVipOrPremium() ? "disabled" : "") + '>' + (isVipOrPremium() ? "Unlocked ✅" : "Unlock Premium Track") + '</button>' +
         '</div>';
 
@@ -5843,7 +5932,7 @@
       const st = window.FloraRPG ? window.FloraRPG.getState() : { dewdrops: 0 };
       let html = '<div class="frpg-card" style="margin-bottom:10px;border-color:#38bdf8;">' +
         '<div style="display:flex;justify-content:space-between;align-items:center;"><strong>🌍 Biome Expansion Packs</strong><span style="font-size:11px;color:#86efac;font-weight:700;">' + eState.unlockedBiomes.length + '/3 Unlocked</span></div>' +
-        '<div style="font-size:11px;color:#cbd5e1;">Unlock new biomes with free Dewdrops to add 6 Master-tier flowers directly into your Bouquet roster!</div>' +
+        '<div style="font-size:11px;color:#cbd5e1;">Unlock new biomes with free Dewdrops to add 6 Master-level flowers directly into your Bouquet roster!</div>' +
         '</div>';
 
       BIOMES.forEach(function (b) {
@@ -5871,7 +5960,7 @@
           '<div style="font-size:12px;color:#cbd5e1;">HP: ' + activeGauntlet.hp + ' / ' + activeGauntlet.maxHp + ' · Hazards: ' + activeGauntlet.hazards + '</div>' +
           '<div style="font-size:12px;color:#86efac;margin-top:4px;">' + activeGauntlet.log + '</div>' +
           '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;">' +
-          (!activeGauntlet.done ? '<button class="frpg-btn primary" id="fexp-g-strike">☀️ Bouquet Volley</button><button class="frpg-btn" id="fexp-g-cleanse">🛡️ Root Cleanse</button>' : '') +
+          (!activeGauntlet.done ? '<button class="frpg-btn primary" id="fexp-g-playboard">▶ Play on 8x8 Board</button>' : '') +
           '<button class="frpg-btn" id="fexp-g-exit">Back</button>' +
           '</div></div>';
       } else {
@@ -5919,7 +6008,7 @@
         };
       });
 
-      const gStrike = document.getElementById("fexp-g-strike");
+      const pbExp = document.getElementById("fexp-g-playboard"); if (pbExp) pbExp.onclick = function () { if (window.FloraBossBoard && activeGauntlet) window.FloraBossBoard.start(activeGauntlet.id, activeGauntlet.name); }; const gStrike = document.getElementById("fexp-g-strike");
       if (gStrike) {
         gStrike.onclick = function () {
           if (!activeGauntlet || activeGauntlet.done) return;
@@ -6324,24 +6413,24 @@
   function startAscensionTrial(bossId) {
     const b = ASCENSION_BOSSES.find(function (x) { return x.id === bossId; });
     if (!b) return;
-    const tier = Math.min(5, sState.ascensionLevels[bossId] || 1);
-    const mult = 1 + (tier - 1) * 0.45;
+    const level = Math.min(5, sState.ascensionLevels[bossId] || 1);
+    const mult = 1 + (level - 1) * 0.45;
     activeTrial = {
       id: b.id,
       name: b.name,
       img: b.img,
-      tier: tier,
+      level: level,
       hazard: b.hazard,
       hp: Math.round(b.baseHp * mult),
       maxHp: Math.round(b.baseHp * mult),
-      turns: 10 + tier,
-      hazards: tier,
+      turns: 10 + level,
+      hazards: level,
       dew: Math.round(b.baseDew * mult),
       seeds: Math.round(b.baseSeeds * mult),
       trophies: Math.round(b.baseTrophies * mult),
       won: false,
       lost: false,
-      log: "Ascension Tier " + tier + " begins! Clear hazards and unleash your Bouquet."
+      log: "Ascension Level " + level + " begins! Clear hazards and unleash your Bouquet."
     };
     renderSanctuary();
   }
@@ -6377,7 +6466,7 @@
       saveState();
       addCurrency(activeTrial.dew, activeTrial.seeds, activeTrial.trophies, 35);
       activeTrial.log = "🏆 ASCENSION CLEARED! +" + activeTrial.dew + " 💧, +" + activeTrial.seeds + " 🌱, +" + activeTrial.trophies + " 🏆, +35 🌸!";
-      toast("⭐ Ascension Tier " + activeTrial.tier + " Conquered!");
+      toast("⭐ Ascension Level " + activeTrial.level + " Conquered!");
     } else if (activeTrial.turns <= 0) {
       activeTrial.lost = true;
       activeTrial.log = "Out of turns! Power up your Bouquet and try again.";
@@ -6413,29 +6502,29 @@
       '<button class="frpg-btn ' + (chestReady ? "gold" : "") + '" id="sanc-claim-chest" ' + (!chestReady ? "disabled" : "") + '>' + (chestReady ? "Open Master Botanist Chest!" : "Earn " + Math.max(0, nextChestAt - ctx.trophies) + " more Trophies") + '</button>' +
       '</div>';
 
-    html += '<div style="font-weight:800;font-size:12px;color:#fb923c;margin-bottom:6px;">⚔️ Boss Ascension Trials (Tier I → V)</div>';
+    html += '<div style="font-weight:800;font-size:12px;color:#fb923c;margin-bottom:6px;">⚔️ Boss Ascension Trials (Level I → V)</div>';
     if (activeTrial) {
       const pct = Math.round((activeTrial.hp / activeTrial.maxHp) * 100);
       html += '<div class="frpg-card" style="margin-bottom:10px;border-color:#f97316;">' +
         '<div class="frpg-boss-hero">' +
         '  <img class="frpg-boss-img" src="' + activeTrial.img + '" alt="' + activeTrial.name + '" onerror="this.style.display=\'none\'" />' +
-        '  <div style="flex:1;"><strong>' + activeTrial.name + ' (Tier ' + activeTrial.tier + ')</strong><div style="font-size:11px;color:#fbbf24;">Turns Left: ' + activeTrial.turns + ' · ' + activeTrial.hazard + ': ' + activeTrial.hazards + '</div></div>' +
+        '  <div style="flex:1;"><strong>' + activeTrial.name + ' (Tier ' + activeTrial.level + ')</strong><div style="font-size:11px;color:#fbbf24;">Turns Left: ' + activeTrial.turns + ' · ' + activeTrial.hazard + ': ' + activeTrial.hazards + '</div></div>' +
         '</div>' +
         '<div class="frpg-hpbar"><div class="frpg-hpfill" style="width:' + pct + '%;"></div></div>' +
         '<div style="font-size:11px;color:#cbd5e1;">HP: ' + activeTrial.hp + ' / ' + activeTrial.maxHp + '</div>' +
         '<div style="font-size:11px;color:#86efac;margin-top:4px;">' + activeTrial.log + '</div>' +
         '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;">' +
-        (!activeTrial.won && !activeTrial.lost ? '<button class="frpg-btn primary" id="sanc-trial-attack">☀️ Bouquet Volley</button><button class="frpg-btn" id="sanc-trial-cleanse">🛡️ Root Cleanse</button>' : '') +
+        (!activeTrial.won && !activeTrial.lost ? '<button class="frpg-btn primary" id="sanc-trial-playboard">▶ Play on 8x8 Board</button>' : '') +
         '<button class="frpg-btn" id="sanc-trial-exit">Back</button>' +
         '</div></div>';
     } else {
       ASCENSION_BOSSES.forEach(function (b) {
-        const tier = Math.min(5, sState.ascensionLevels[b.id] || 1);
+        const level = Math.min(5, sState.ascensionLevels[b.id] || 1);
         html += '<div class="frpg-row">' +
           '<img class="frpg-boss-img" style="width:48px;height:48px;" src="' + b.img + '" alt="' + b.name + '" onerror="this.style.display=\'none\'" />' +
-          '<div style="flex:1;"><div style="font-weight:800;font-size:12px;">' + b.name + ' · Tier ' + tier + '/5</div>' +
+          '<div style="flex:1;"><div style="font-weight:800;font-size:12px;">' + b.name + ' · Tier ' + level + '/5</div>' +
           '<div style="font-size:11px;color:#94a3b8;">Hazard: ' + b.hazard + ' · Scaling Seed & Petal Rewards</div></div>' +
-          '<button class="frpg-btn primary" data-start-asc="' + b.id + '">Trial T' + tier + '</button></div>';
+          '<button class="frpg-btn primary" data-start-asc="' + b.id + '">Trial T' + level + '</button></div>';
       });
     }
 
@@ -6472,7 +6561,7 @@
       toast("🎁 Master Botanist Chest opened! (+250 💧, +25 🌱, +60 🌸)");
       renderSanctuary();
     };
-    const atk = document.getElementById("sanc-trial-attack");
+    const pbS = document.getElementById("sanc-trial-playboard"); if (pbS) pbS.onclick = function () { if (window.FloraBossBoard && activeTrial) window.FloraBossBoard.start(activeTrial.id, activeTrial.name); }; const atk = document.getElementById("sanc-trial-attack");
     if (atk) atk.onclick = function () { trialAction("attack"); };
     const cln = document.getElementById("sanc-trial-cleanse");
     if (cln) cln.onclick = function () { trialAction("cleanse"); };
@@ -6531,5 +6620,2917 @@
   }
 })();
 </script>
+  <script>
+(function () {
+  var hideTimer = null;
+  var activeList = [];
+
+  var FLOWER_ALIASES = {
+    corn_poppy: "red_poppy"
+  };
+
+  function injectBannerStyles() {
+    if (document.getElementById("flora-match-banner-styles")) return;
+    var style = document.createElement("style");
+    style.id = "flora-match-banner-styles";
+    style.textContent = [
+      "#flora-top-match-zone{",
+      "  position:fixed;",
+      "  left:50%;",
+      "  transform:translateX(-50%);",
+      "  z-index:9985;",
+      "  width:calc(100% - 28px);",
+      "  max-width:404px;",
+      "  display:flex;",
+      "  align-items:center;",
+      "  justify-content:center;",
+      "  flex-wrap:wrap;",
+      "  gap:6px;",
+      "  pointer-events:none;",
+      "  font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;",
+      "}",
+      ".fmb-pill{",
+      "  display:inline-flex;",
+      "  align-items:center;",
+      "  justify-content:center;",
+      "  gap:6px;",
+      "  padding:6px 16px;",
+      "  border-radius:18px;",
+      "  background:linear-gradient(180deg,rgba(254,249,195,0.24) 0%,rgba(250,204,21,0.16) 55%,rgba(161,98,7,0.26) 100%);",
+      "  border:1.5px solid rgba(253,224,71,0.72);",
+      "  box-shadow:",
+      "    inset 0 1px 0 rgba(255,255,255,0.38),",
+      "    inset 0 -2px 4px rgba(120,53,15,0.35),",
+      "    0 4px 14px rgba(250,204,21,0.20);",
+      "  backdrop-filter:blur(6px);",
+      "  color:#fef9c3;",
+      "  font-size:13px;",
+      "  font-weight:800;",
+      "  letter-spacing:0.3px;",
+      "  line-height:1.15;",
+      "  text-shadow:0 1px 2px rgba(0,0,0,0.55);",
+      "  transition:none !important;",
+      "  animation:none !important;",
+      "}",
+      ".fmb-sub{",
+      "  font-size:11px;",
+      "  font-weight:600;",
+      "  font-style:italic;",
+      "  color:rgba(254,240,138,0.90);",
+      "}",
+      "@media (orientation: landscape) and (max-height: 600px){",
+      "  #flora-top-match-zone{max-width:480px;gap:4px;}",
+      "  .fmb-pill{padding:4px 12px;border-radius:14px;font-size:11px;}",
+      "}"
+    ].join("\n");
+    document.head.appendChild(style);
+  }
+
+  function positionAboveBoard() {
+    var zone = document.getElementById("flora-top-match-zone");
+    if (!zone) return;
+
+    var board = document.getElementById("board-frame");
+    if (board && board.getBoundingClientRect) {
+      var rect = board.getBoundingClientRect();
+      if (rect.width > 120 && rect.height > 120 && rect.top > 48) {
+        var topPos = Math.max(44, Math.round(rect.top - zone.offsetHeight - 8));
+        zone.style.top = topPos + "px";
+        zone.style.width = Math.min(window.innerWidth - 20, Math.round(rect.width)) + "px";
+        return;
+      }
+    }
+    zone.style.top = "156px";
+  }
+
+  function ensureZone() {
+    injectBannerStyles();
+    var zone = document.getElementById("flora-top-match-zone");
+    if (!zone) {
+      zone = document.createElement("div");
+      zone.id = "flora-top-match-zone";
+      zone.style.display = "none";
+      document.body.appendChild(zone);
+      window.addEventListener("resize", positionAboveBoard);
+      window.addEventListener("scroll", positionAboveBoard, { passive: true });
+    }
+    return zone;
+  }
+
+  function formatLabel(rawName) {
+    var clean = String(rawName || "").trim();
+    if (!clean) return "";
+    return clean.replace(/_/g, " ").replace(/\b\w/g, function (ch) { return ch.toUpperCase(); });
+  }
+
+  function resolveMeta(rawId, fallbackName, fallbackLatin) {
+    var id = String(rawId || "").trim().toLowerCase();
+    var mappedId = FLOWER_ALIASES[id] || id;
+    var flowers = (window.FloraRPG && typeof window.FloraRPG.getFlowers === "function")
+      ? window.FloraRPG.getFlowers()
+      : [];
+    var found = flowers.find(function (f) { return f.id === mappedId || f.id === id; });
+    return {
+      name: fallbackName || (found ? found.name : formatLabel(rawId)),
+      latin: fallbackLatin || (found && found.latin ? found.latin : "")
+    };
+  }
+
+  function renderEntries(entries) {
+    if (!entries || !entries.length) return;
+    var zone = ensureZone();
+
+    for (var i = 0; i < entries.length; i++) {
+      var item = entries[i];
+      if (!item || !item.name) continue;
+      activeList = activeList.filter(function (x) { return x.name !== item.name; });
+      activeList.push({ name: item.name, sub: item.sub || "" });
+    }
+
+    if (activeList.length > 3) {
+      activeList = activeList.slice(activeList.length - 3);
+    }
+
+    zone.innerHTML = activeList.map(function (item) {
+      return '<div class="fmb-pill"><span>' + item.name + '</span>' +
+        (item.sub ? '<span class="fmb-sub">' + item.sub + '</span>' : '') +
+        '</div>';
+    }).join("");
+
+    zone.style.display = "flex";
+    positionAboveBoard();
+
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(function () {
+      activeList = [];
+      zone.style.display = "none";
+      zone.innerHTML = "";
+    }, 650);
+  }
+
+  function showMatchedFlower(nameOrId, subtitle) {
+    var meta = resolveMeta(nameOrId, null, subtitle || "");
+    if (!meta.name) return;
+    renderEntries([{ name: meta.name, sub: meta.latin }]);
+  }
+
+  window.addEventListener("flora:match", function (e) {
+    var d = e && e.detail ? e.detail : {};
+    if (Array.isArray(d.matches) && d.matches.length > 0) {
+      var batch = [];
+      for (var i = 0; i < d.matches.length; i++) {
+        var m = d.matches[i] || {};
+        var raw = m.flowerName || m.flowerId || m.id || m.flower;
+        var meta = resolveMeta(raw, m.flowerName || m.name, m.latin || "");
+        if (meta.name) {
+          batch.push({ name: meta.name, sub: meta.latin });
+        }
+      }
+      renderEntries(batch);
+      return;
+    }
+
+    var singleRaw = d.flowerName || d.flowerId || d.flower;
+    if (singleRaw) {
+      var singleMeta = resolveMeta(singleRaw, d.flowerName || "", d.latin || "");
+      if (singleMeta.name) {
+        renderEntries([{ name: singleMeta.name, sub: singleMeta.latin }]);
+      }
+    }
+  });
+
+  window.FloraMatchBanner = {
+    show: showMatchedFlower
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", ensureZone);
+  } else {
+    ensureZone();
+  }
+})();
+</script>
+  <script>
+(function () {
+  var STORAGE_KEY = "flora_blitz_clades_v1";
+
+  var ALIASES = {
+    corn_poppy: "red_poppy",
+    white_daisy: "daisy",
+    red_rose: "rose"
+  };
+
+  // Authentic taxonomic families, morphology notes, and voucher thresholds
+  var VOUCHER_CATALOG = [
+    { id: "sunflower", name: "Sunflower", latin: "Helianthus annuus", family: "Asteraceae", goal: 35, costDew: 120, costSeeds: 5, morphology: "Capitulum head of up to 2,000 ray & disc florets arranged in Fibonacci parastichies." },
+    { id: "marigold", name: "Marigold", latin: "Tagetes erecta", family: "Asteraceae", goal: 35, costDew: 120, costSeeds: 5, morphology: "Composite head rich in alpha-terthienyl root exudates that deter soil nematodes." },
+    { id: "chamomile", name: "Chamomile", latin: "Matricaria chamomilla", family: "Asteraceae", goal: 35, costDew: 120, costSeeds: 5, morphology: "Hollow conical receptacle ringed by white ligulate ray florets and yellow disc florets." },
+    { id: "daisy", name: "White Daisy", latin: "Bellis perennis", family: "Asteraceae", goal: 35, costDew: 120, costSeeds: 5, morphology: "Exhibits nyctinasty—closing its composite petals at dusk and reopening in morning light." },
+    { id: "thistle", name: "Spear Thistle", latin: "Cirsium vulgare", family: "Asteraceae", goal: 40, costDew: 140, costSeeds: 6, morphology: "Spiny involucral bracts protect dense purple tubular florets favored by bumblebees." },
+    { id: "edelweiss", name: "Edelweiss", latin: "Leontopodium nivale", family: "Asteraceae", goal: 45, costDew: 180, costSeeds: 8, morphology: "Hollow photonic hairs on white woollen bracts absorb harmful high-altitude UV radiation." },
+    { id: "desert_marigold", name: "Desert Marigold", latin: "Baileya multiradiata", family: "Asteraceae", goal: 45, costDew: 180, costSeeds: 8, morphology: "Dense silvery trichomes reflect desert glare and cut leaf transpiration loss." },
+    { id: "red_poppy", name: "Red Poppy", latin: "Papaver rhoeas", family: "Papaveraceae", goal: 35, costDew: 120, costSeeds: 5, morphology: "Four crumpled scarlet petals surround a poricidal capsule that shakes out seeds in wind." },
+    { id: "bleeding_heart", name: "Bleeding Heart", latin: "Lamprocapnos spectabilis", family: "Papaveraceae", goal: 45, costDew: 180, costSeeds: 8, morphology: "Pendulous racemes with two spurred outer petals; produces defensive isoquinoline alkaloids." },
+    { id: "lavender", name: "Lavender", latin: "Lavandula angustifolia", family: "Lamiaceae", goal: 35, costDew: 120, costSeeds: 5, morphology: "Square mint-family stems and bilabiate violet corollas lined with linalool oil glands." },
+    { id: "bluebell", name: "Bluebell", latin: "Hyacinthoides non-scripta", family: "Asparagaceae", goal: 35, costDew: 120, costSeeds: 5, morphology: "Nodding one-sided raceme with six reflexed tepals and creamy-white pollen anthers." },
+    { id: "hibiscus", name: "Hibiscus", latin: "Hibiscus rosa-sinensis", family: "Malvaceae", goal: 35, costDew: 130, costSeeds: 5, morphology: "Signature staminal column fuses dozens of stamens around a five-lobed velvety stigma." },
+    { id: "jasmine", name: "Jasmine", latin: "Jasminum officinale", family: "Oleaceae", goal: 35, costDew: 130, costSeeds: 5, morphology: "Salverform white corolla tube releases volatile benzyl acetate fragrance after dusk." },
+    { id: "ghost_orchid", name: "Ghost Orchid", latin: "Dendrophylax lindenii", family: "Orchidaceae", goal: 45, costDew: 190, costSeeds: 10, morphology: "Leafless epiphyte; green velamen-coated roots photosynthesize while a long spur feeds sphinx moths." },
+    { id: "rose", name: "Red Rose", latin: "Rosa rubiginosa", family: "Rosaceae", goal: 35, costDew: 130, costSeeds: 5, morphology: "Hypanthium cup ripens into a vitamin-C-rich rosehip; epidermal prickles deter browsing." },
+    { id: "alpine_gentian", name: "Alpine Gentian", latin: "Gentiana acaulis", family: "Gentianaceae", goal: 45, costDew: 180, costSeeds: 8, morphology: "Trumpet-shaped azure corolla closes rapidly during cold cloud cover to protect pollen." },
+    { id: "saguaro_blossom", name: "Saguaro Blossom", latin: "Carnegiea gigantea", family: "Cactaceae", goal: 45, costDew: 180, costSeeds: 8, morphology: "Nocturnal waxy white funnel with 3,000+ stamens pollinated by lesser long-nosed bats." },
+    { id: "bird_of_paradise", name: "Bird of Paradise", latin: "Strelitzia reginae", family: "Strelitziaceae", goal: 50, costDew: 210, costSeeds: 12, morphology: "Boat-shaped spathe bract houses orange sepals and a blue perch petal for sunbirds." }
+  ];
+
+  function defaultState() {
+    return {
+      speciesCounts: {},
+      pressedVouchers: {}
+    };
+  }
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      var parsed = JSON.parse(raw) || {};
+      return Object.assign(defaultState(), parsed);
+    } catch (e) {
+      return defaultState();
+    }
+  }
+
+  var cState = loadState();
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(cState)); } catch (e) {}
+  }
+
+  function normalizeId(rawId) {
+    var clean = String(rawId || "").trim().toLowerCase();
+    return ALIASES[clean] || clean;
+  }
+
+  function getCatalogEntry(id) {
+    var nid = normalizeId(id);
+    return VOUCHER_CATALOG.find(function (v) { return v.id === nid; }) || null;
+  }
+
+  function recordSpeciesMatches(detail) {
+    if (!detail) return;
+    if (Array.isArray(detail.matches) && detail.matches.length > 0) {
+      detail.matches.forEach(function (m) {
+        if (!m) return;
+        var nid = normalizeId(m.flowerId || m.flower);
+        if (!nid) return;
+        var qty = Math.max(1, Number(m.count) || 3);
+        cState.speciesCounts[nid] = (cState.speciesCounts[nid] || 0) + qty;
+      });
+    } else if (detail.flowerId || detail.flower) {
+      var sid = normalizeId(detail.flowerId || detail.flower);
+      var sqty = Math.max(1, Number(detail.count) || 3);
+      cState.speciesCounts[sid] = (cState.speciesCounts[sid] || 0) + sqty;
+    }
+    saveState();
+  }
+
+  function getActiveCladeSummary(bouquetIds) {
+    var ids = Array.isArray(bouquetIds) ? bouquetIds : [];
+    var famCounts = {};
+    ids.forEach(function (id) {
+      var entry = getCatalogEntry(id);
+      if (entry && entry.family) {
+        famCounts[entry.family] = (famCounts[entry.family] || 0) + 1;
+      }
+    });
+
+    var distinctFamilies = Object.keys(famCounts).length;
+    var dmgBonus = 0;
+    var turgorBonus = 0;
+    var parBonus = 0;
+    var opBonus = 0;
+    var labels = [];
+    var notes = [];
+
+    if ((famCounts.Asteraceae || 0) >= 3) {
+      dmgBonus += 0.25;
+      parBonus += 0.15;
+      labels.push("Asteraceae (3+)");
+      notes.push("Composite Capitulum: +25% Vigor & +15% Sunlight PAR.");
+    } else if ((famCounts.Asteraceae || 0) >= 2) {
+      dmgBonus += 0.15;
+      labels.push("Asteraceae (2)");
+      notes.push("Composite Capitulum: +15% Vigor damage.");
+    }
+
+    if ((famCounts.Papaveraceae || 0) >= 2) {
+      turgorBonus += 0.20;
+      labels.push("Papaveraceae (2)");
+      notes.push("Alkaloid Sap Defense: +20% Turgor resilience.");
+    }
+
+    if (ids.length >= 5 && distinctFamilies >= 5) {
+      dmgBonus += 0.12;
+      turgorBonus += 0.12;
+      opBonus += 0.12;
+      labels.push("Polyculture (5 Families)");
+      notes.push("Ecological Polyculture: +12% Vigor, +12% Turgor & +12% Op Yield.");
+    }
+
+    var pressedCount = Object.keys(cState.pressedVouchers || {}).length;
+    if (pressedCount > 0) {
+      parBonus += pressedCount * 0.02;
+      dmgBonus += pressedCount * 0.02;
+    }
+
+    return {
+      labels: labels,
+      badge: labels.length > 0 ? labels.join(" · ") : "No Clade Active",
+      desc: notes.length > 0
+        ? notes.join(" ")
+        : "Equip 2+ flowers from the same family (e.g. Asteraceae) OR 5 distinct families for Polyculture Resilience.",
+      pressedCount: pressedCount,
+      dmgBonus: dmgBonus,
+      turgorBonus: turgorBonus,
+      parBonus: parBonus,
+      opBonus: opBonus
+    };
+  }
+
+  function pressVoucher(speciesId, onUpdated) {
+    var entry = getCatalogEntry(speciesId);
+    if (!entry || cState.pressedVouchers[entry.id]) return;
+
+    var collected = cState.speciesCounts[entry.id] || 0;
+    if (collected < entry.goal) {
+      alert("Collect " + entry.goal + " " + entry.name + " blossoms on the board first (" + collected + "/" + entry.goal + ").");
+      return;
+    }
+
+    var rpg = (window.FloraRPG && typeof window.FloraRPG.getState === "function") ? window.FloraRPG.getState() : null;
+    if (!rpg) return;
+    var seeds = typeof rpg.goldenSeeds === "number" ? rpg.goldenSeeds : (rpg.seeds || 0);
+    if ((rpg.dewdrops || 0) < entry.costDew || seeds < entry.costSeeds) {
+      alert("Need " + entry.costDew + " Dewdrops and " + entry.costSeeds + " Golden Seeds to press this voucher.");
+      return;
+    }
+
+    rpg.dewdrops -= entry.costDew;
+    if (typeof rpg.goldenSeeds === "number") rpg.goldenSeeds -= entry.costSeeds;
+    else rpg.seeds -= entry.costSeeds;
+    rpg.trophies = (rpg.trophies || 0) + 25;
+    try { localStorage.setItem("flora_blitz_rpg_v1", JSON.stringify(rpg)); } catch (e) {}
+    if (window.FloraRPG && typeof window.FloraRPG.syncCurrencies === "function") window.FloraRPG.syncCurrencies();
+
+    cState.pressedVouchers[entry.id] = { pressedAt: Date.now(), family: entry.family };
+    saveState();
+
+    if (typeof onUpdated === "function") onUpdated(entry);
+  }
+
+  function buildVoucherCabinetCard(onUpdated) {
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-voucher-cabinet";
+
+    var pressedTotal = Object.keys(cState.pressedVouchers || {}).length;
+    var rowsHtml = VOUCHER_CATALOG.map(function (v) {
+      var pressed = !!cState.pressedVouchers[v.id];
+      var count = Math.min(v.goal, cState.speciesCounts[v.id] || 0);
+      var pct = Math.round((count / v.goal) * 100);
+      var ready = !pressed && count >= v.goal;
+
+      var actionHtml = pressed
+        ? '<span class="fgs-pill">🏛️ Pressed (+2% Vigor/PAR)</span>'
+        : (ready
+          ? '<button class="fgs-btn gold" data-fcl-press="' + v.id + '">Press (' + v.costDew + '💧 ' + v.costSeeds + '🌱)</button>'
+          : '<span class="fgs-pill">' + count + '/' + v.goal + '</span>');
+
+      return '<div class="fgs-stage">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">' +
+        '  <strong style="font-size:12px;">' + v.name + ' <span style="color:#86efac;font-weight:600;">(' + v.family + ')</span></strong>' +
+        '  ' + actionHtml +
+        '</div>' +
+        '<div style="font-size:10px;color:#94a3b8;font-style:italic;">' + v.latin + '</div>' +
+        '<div style="font-size:11px;color:#cbd5e1;margin-top:2px;">' + v.morphology + '</div>' +
+        (!pressed ? '<div class="fgs-bar-bg"><div class="fgs-bar-fill" style="width:' + pct + '%;"></div></div>' : '') +
+        '</div>';
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title"><span>🏛️ Pressed Herbarium Voucher Cabinet</span><span class="fgs-pill">' + pressedTotal + '/' + VOUCHER_CATALOG.length + ' Pressed</span></div>' +
+      '<div class="fgs-help">Match species on the live 8x8 board to collect field specimens, then press permanent museum Vouchers. Each pressed Voucher permanently grants <strong>+2% Vigor &amp; +2% Sunlight (PAR)</strong> across every mode.</div>' +
+      rowsHtml;
+
+    box.querySelectorAll("[data-fcl-press]").forEach(function (btn) {
+      btn.onclick = function () {
+        pressVoucher(btn.getAttribute("data-fcl-press"), onUpdated);
+      };
+    });
+
+    return box;
+  }
+
+  window.FloraClades = {
+    VOUCHER_CATALOG: VOUCHER_CATALOG,
+    recordSpeciesMatches: recordSpeciesMatches,
+    getActiveCladeSummary: getActiveCladeSummary,
+    buildVoucherCabinetCard: buildVoucherCabinetCard,
+    getState: function () { return cState; }
+  };
+})();
+</script>
+  <script>
+(function () {
+  var STORAGE_KEY = "flora_blitz_myco_v1";
+
+  var NODES = [
+    {
+      id: "hyphal_water",
+      name: "Hyphal Water Transport",
+      latin: "Glomeromycota · Arbuscules",
+      maxRank: 5,
+      baseSpores: 6,
+      baseGlucose: 1,
+      baseDew: 160,
+      science: "Microscopic fungal hyphae expand root water-absorption surface area up to 100x.",
+      effectText: function (r) { return "+" + (r * 6) + "% Turgor Defense & +" + (r * 4) + "% Osmosis Heal"; }
+    },
+    {
+      id: "phosphorus_exchange",
+      name: "Carbon-Phosphorus Exchange",
+      latin: "Symbiotic ATP Synthesis",
+      maxRank: 5,
+      baseSpores: 8,
+      baseGlucose: 1,
+      baseDew: 200,
+      science: "Plants trade photosynthetic sugars for immobile soil phosphorus needed for ATP energy.",
+      effectText: function (r) { return "+" + (r * 7) + "% Vigor Campaign Damage"; }
+    },
+    {
+      id: "distress_signaling",
+      name: "Chemical Distress Signaling",
+      latin: "Inter-Plant Hyphal Warning",
+      maxRank: 5,
+      baseSpores: 10,
+      baseGlucose: 2,
+      baseDew: 240,
+      science: "Attacked roots transmit chemical warnings through fungal threads so neighbors prime defenses.",
+      effectText: function (r) { return (r * 12) + "% chance to absorb a Boss hazard & gain +12% Sunlight"; }
+    },
+    {
+      id: "cmn_sharing",
+      name: "Common Mycorrhizal Network",
+      latin: "Subterranean Nutrient Sharing",
+      maxRank: 5,
+      baseSpores: 12,
+      baseGlucose: 2,
+      baseDew: 280,
+      science: "Links multiple species underground, redistributing carbon and minerals across the guild.",
+      effectText: function (r) { return "+" + (r * 10) + "% Horticultural Op Yield & +" + (r * 8) + "% DLI Photons"; }
+    }
+  ];
+
+  function defaultState() {
+    return {
+      ranks: {
+        hyphal_water: 0,
+        phosphorus_exchange: 0,
+        distress_signaling: 0,
+        cmn_sharing: 0
+      }
+    };
+  }
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      var parsed = JSON.parse(raw) || {};
+      var merged = defaultState();
+      if (parsed.ranks) {
+        Object.keys(merged.ranks).forEach(function (k) {
+          merged.ranks[k] = Math.max(0, Math.min(5, Number(parsed.ranks[k]) || 0));
+        });
+      }
+      return merged;
+    } catch (e) {
+      return defaultState();
+    }
+  }
+
+  var mState = loadState();
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(mState)); } catch (e) {}
+  }
+
+  function getNodeCost(node, currentRank) {
+    var mult = currentRank + 1;
+    return {
+      spores: node.baseSpores * mult,
+      glucose: node.baseGlucose + Math.floor(currentRank / 2),
+      dew: node.baseDew * mult
+    };
+  }
+
+  function getModifiers() {
+    var r = mState.ranks || {};
+    var hw = r.hyphal_water || 0;
+    var pe = r.phosphorus_exchange || 0;
+    var ds = r.distress_signaling || 0;
+    var cmn = r.cmn_sharing || 0;
+    var totalRanks = hw + pe + ds + cmn;
+    return {
+      totalRanks: totalRanks,
+      turgorDefBonus: hw * 0.06,
+      osmosisHealBonus: hw * 4,
+      vigorDmgBonus: pe * 0.07,
+      hazardInterceptChance: ds * 0.12,
+      opYieldBonus: cmn * 0.10,
+      dliBonus: cmn * 0.08
+    };
+  }
+
+  function upgradeNode(nodeId, onUpdated) {
+    var node = NODES.find(function (n) { return n.id === nodeId; });
+    if (!node) return;
+    var cur = mState.ranks[node.id] || 0;
+    if (cur >= node.maxRank) return;
+
+    var cost = getNodeCost(node, cur);
+    var gState = (window.FloraGardenSuite && typeof window.FloraGardenSuite.getState === "function")
+      ? window.FloraGardenSuite.getState()
+      : null;
+    var rpg = (window.FloraRPG && typeof window.FloraRPG.getState === "function")
+      ? window.FloraRPG.getState()
+      : null;
+
+    if (!gState || !rpg) return;
+
+    if ((gState.spores || 0) < cost.spores || (gState.glucose || 0) < cost.glucose || (rpg.dewdrops || 0) < cost.dew) {
+      if (typeof onUpdated === "function") {
+        onUpdated(null, "Need " + cost.spores + " 🍄, " + cost.glucose + " 🧪 & " + cost.dew + " 💧 to upgrade " + node.name + ".");
+      }
+      return;
+    }
+
+    gState.spores -= cost.spores;
+    gState.glucose -= cost.glucose;
+    rpg.dewdrops -= cost.dew;
+    mState.ranks[node.id] = cur + 1;
+
+    saveState();
+    try { localStorage.setItem("flora_blitz_garden_suite_v1", JSON.stringify(gState)); } catch (e) {}
+    try { localStorage.setItem("flora_blitz_rpg_v1", JSON.stringify(rpg)); } catch (e) {}
+    if (window.FloraRPG && typeof window.FloraRPG.syncCurrencies === "function") window.FloraRPG.syncCurrencies();
+
+    if (typeof onUpdated === "function") {
+      onUpdated(node, "🍄 Upgraded " + node.name + " to Rank " + mState.ranks[node.id] + "/" + node.maxRank + "!");
+    }
+  }
+
+  function buildNetworkCard(onUpdated) {
+    var gState = (window.FloraGardenSuite && typeof window.FloraGardenSuite.getState === "function")
+      ? window.FloraGardenSuite.getState()
+      : { spores: 0, glucose: 0 };
+    var mods = getModifiers();
+
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-myco-network";
+
+    var nodesHtml = NODES.map(function (n) {
+      var cur = mState.ranks[n.id] || 0;
+      var maxed = cur >= n.maxRank;
+      var cost = getNodeCost(n, cur);
+      var btnHtml = maxed
+        ? '<span class="fgs-pill">✓ MAX RANK</span>'
+        : '<button class="fgs-btn gold" data-fmy-up="' + n.id + '">Upgrade (' + cost.spores + '🍄 ' + cost.glucose + '🧪 ' + cost.dew + '💧)</button>';
+
+      return '<div class="fgs-stage">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">' +
+        '  <strong style="font-size:12px;">🍄 ' + n.name + ' <span style="color:#86efac;">(Lv ' + cur + '/' + n.maxRank + ')</span></strong>' +
+        '  ' + btnHtml +
+        '</div>' +
+        '<div style="font-size:10px;color:#94a3b8;font-style:italic;">' + n.latin + ' — ' + n.science + '</div>' +
+        '<div style="font-size:11px;color:#fde047;margin-top:2px;">Active: ' + n.effectText(cur) + '</div>' +
+        '</div>';
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title"><span>🕸️ Mycorrhizal Network ("Wood Wide Web")</span><span class="fgs-pill">Rank ' + mods.totalRanks + '/20 · 🍄 ' + (gState.spores || 0) + ' · 🧪 ' + (gState.glucose || 0) + '</span></div>' +
+      '<div class="fgs-help">Invest <strong>Mycorrhizal Spores</strong> (from Ops &amp; Bosses) and <strong>Stored Glucose</strong> (from DLI Sunlight) into permanent subterranean root-fungal upgrades.</div>' +
+      nodesHtml;
+
+    box.querySelectorAll("[data-fmy-up]").forEach(function (btn) {
+      btn.onclick = function () {
+        upgradeNode(btn.getAttribute("data-fmy-up"), onUpdated);
+      };
+    });
+
+    return box;
+  }
+
+  window.FloraMycorrhiza = {
+    NODES: NODES,
+    getModifiers: getModifiers,
+    buildNetworkCard: buildNetworkCard,
+    getState: function () { return mState; }
+  };
+})();
+</script>
+  <script>
+(function () {
+  var STORAGE_KEY = "flora_blitz_pollination_v1";
+
+  var SYNDROMES = [
+    {
+      id: "melittophily",
+      name: "Melittophily (Native Bees)",
+      icon: "🐝",
+      costDew: 0,
+      costSeeds: 0,
+      minSpecies: 2,
+      species: ["sunflower", "lavender", "marigold", "chamomile", "thistle", "daisy", "bluebell", "alpine_gentian", "desert_marigold", "rose", "edelweiss"],
+      science: "Yellow, blue, and violet petals display UV nectar guides evolved for bees (Bombus & Apis).",
+      bonusText: "+15% Vigor & +15% Sunlight (PAR) with 2+ bee-pollinated flowers equipped.",
+      bonus: { dmg: 0.15, par: 0.15, turgor: 0, op: 0, dli: 0, turns: 0 }
+    },
+    {
+      id: "sphingophily",
+      name: "Sphingophily (Sphinx Moths)",
+      icon: "🦋",
+      costDew: 320,
+      costSeeds: 10,
+      minSpecies: 1,
+      species: ["ghost_orchid", "jasmine"],
+      science: "Pale white, long-spurred blossoms release nocturnal volatiles for hovering sphinx moths.",
+      bonusText: "+25% Horticultural Op Yield & +20% DLI Photons with Ghost Orchid or Jasmine equipped.",
+      bonus: { dmg: 0, par: 0, turgor: 0, op: 0.25, dli: 0.20, turns: 0 }
+    },
+    {
+      id: "ornithophily",
+      name: "Ornithophily (Sunbirds)",
+      icon: "🐦",
+      costDew: 420,
+      costSeeds: 14,
+      minSpecies: 1,
+      species: ["hibiscus", "bird_of_paradise", "red_poppy", "bleeding_heart"],
+      science: "Bright crimson/orange tubular flowers with abundant dilute nectar attract nectarivorous birds.",
+      bonusText: "+25% Vigor Boss Damage with 1+ bird-pollinated species equipped.",
+      bonus: { dmg: 0.25, par: 0, turgor: 0, op: 0, dli: 0, turns: 0 }
+    },
+    {
+      id: "chiropterophily",
+      name: "Chiropterophily (Nectar Bats)",
+      icon: "🦇",
+      costDew: 520,
+      costSeeds: 18,
+      minSpecies: 1,
+      species: ["saguaro_blossom"],
+      science: "Sturdy, musky nocturnal desert funnels open after dusk for lesser long-nosed bats.",
+      bonusText: "+25% Turgor Defense & +1 Campaign Turn with Saguaro Blossom equipped.",
+      bonus: { dmg: 0, par: 0, turgor: 0.25, op: 0, dli: 0, turns: 1 }
+    }
+  ];
+
+  var CULTIVARS = [
+    {
+      id: "cv_velvet_queen",
+      name: "Helianthus 'Velvet Queen'",
+      parent: "Sunflower (F1 Anthocyanin Selection)",
+      durationSec: 14400,
+      costSeeds: 12,
+      costGlucose: 2,
+      costSpores: 6,
+      science: "Bred for recessive anthocyanin petal pigmentation—deep burgundy rays with high solar absorption.",
+      traitText: "Permanent +12% Vigor & +10% Sunlight (PAR)",
+      bonus: { dmg: 0.12, par: 0.10, turgor: 0, op: 0, turns: 0 }
+    },
+    {
+      id: "cv_hidcote",
+      name: "Lavandula 'Hidcote'",
+      parent: "English Lavender (Cold-Hardy Selection)",
+      durationSec: 21600,
+      costSeeds: 16,
+      costGlucose: 2,
+      costSpores: 10,
+      science: "Compact woody cultivar prized by Kew Gardens for intense violet spikes and USDA Zone 5 frost hardiness.",
+      traitText: "Permanent +18% Turgor Defense",
+      bonus: { dmg: 0, par: 0, turgor: 0.18, op: 0, turns: 0 }
+    },
+    {
+      id: "cv_mother_pearl",
+      name: "Papaver 'Mother of Pearl'",
+      parent: "Field Poppy (Shirley Strain Hybrid)",
+      durationSec: 28800,
+      costSeeds: 20,
+      costGlucose: 3,
+      costSpores: 14,
+      science: "Selected by Cedric Morris for smoky pastel petal alleles lacking the dark basal blotch.",
+      traitText: "Permanent +18% Horticultural Op Yield",
+      bonus: { dmg: 0, par: 0, turgor: 0, op: 0.18, turns: 0 }
+    },
+    {
+      id: "cv_apothecary",
+      name: "Rosa gallica 'Officinalis'",
+      parent: "Apothecary's Rose (Heirloom Medieval Cultivar)",
+      durationSec: 43200,
+      costSeeds: 28,
+      costGlucose: 4,
+      costSpores: 20,
+      science: "Cultivated since the 13th century for aromatic semi-double petals that retain fragrance even when dried.",
+      traitText: "Permanent +1 Campaign Turn & +10% Vigor",
+      bonus: { dmg: 0.10, par: 0, turgor: 0, op: 0, turns: 1 }
+    }
+  ];
+
+  function defaultState() {
+    return {
+      unlockedCorridors: ["melittophily"],
+      activeCorridor: "melittophily",
+      breeding: null,
+      unlockedCultivars: []
+    };
+  }
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      return Object.assign(defaultState(), JSON.parse(raw) || {});
+    } catch (e) { return defaultState(); }
+  }
+
+  var pState = loadState();
+  function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(pState)); } catch (e) {} }
+
+  function getActiveModifiers(bouquetIds) {
+    var ids = Array.isArray(bouquetIds) ? bouquetIds : [];
+    var total = { dmg: 0, par: 0, turgor: 0, op: 0, dli: 0, turns: 0, corridorActive: false, corridorName: "" };
+
+    var cor = SYNDROMES.find(function (s) { return s.id === pState.activeCorridor; }) || SYNDROMES[0];
+    if (cor) {
+      total.corridorName = cor.icon + " " + cor.name;
+      var matched = ids.filter(function (fid) { return cor.species.indexOf(fid) !== -1; }).length;
+      if (matched >= cor.minSpecies) {
+        total.corridorActive = true;
+        total.dmg += cor.bonus.dmg;
+        total.par += cor.bonus.par;
+        total.turgor += cor.bonus.turgor;
+        total.op += cor.bonus.op;
+        total.dli += cor.bonus.dli;
+        total.turns += cor.bonus.turns;
+      }
+    }
+
+    (pState.unlockedCultivars || []).forEach(function (cid) {
+      var cv = CULTIVARS.find(function (c) { return c.id === cid; });
+      if (!cv) return;
+      total.dmg += cv.bonus.dmg;
+      total.par += cv.bonus.par;
+      total.turgor += cv.bonus.turgor;
+      total.op += cv.bonus.op;
+      total.turns += cv.bonus.turns;
+    });
+
+    return total;
+  }
+
+  function selectOrUnlockCorridor(corId, onUpdated) {
+    var cor = SYNDROMES.find(function (s) { return s.id === corId; });
+    if (!cor) return;
+    if (pState.unlockedCorridors.indexOf(cor.id) === -1) {
+      var rpg = (window.FloraRPG && window.FloraRPG.getState) ? window.FloraRPG.getState() : null;
+      if (!rpg) return;
+      var seeds = typeof rpg.goldenSeeds === "number" ? rpg.goldenSeeds : (rpg.seeds || 0);
+      if ((rpg.dewdrops || 0) < cor.costDew || seeds < cor.costSeeds) {
+        if (typeof onUpdated === "function") onUpdated("Need " + cor.costDew + " 💧 & " + cor.costSeeds + " 🌱 to build " + cor.name + ".");
+        return;
+      }
+      rpg.dewdrops -= cor.costDew;
+      if (typeof rpg.goldenSeeds === "number") rpg.goldenSeeds -= cor.costSeeds;
+      else rpg.seeds -= cor.costSeeds;
+      try { localStorage.setItem("flora_blitz_rpg_v1", JSON.stringify(rpg)); } catch (e) {}
+    if (window.FloraRPG && typeof window.FloraRPG.syncCurrencies === "function") window.FloraRPG.syncCurrencies();
+      pState.unlockedCorridors.push(cor.id);
+    }
+    pState.activeCorridor = cor.id;
+    saveState();
+    if (typeof onUpdated === "function") onUpdated(cor.icon + " Active Pollinator Corridor: " + cor.name + "!");
+  }
+
+  function startCultivarBreeding(cvId, onUpdated) {
+    if (pState.breeding) {
+      if (typeof onUpdated === "function") onUpdated("Chamber busy! Finish or claim your current cultivar first.");
+      return;
+    }
+    var cv = CULTIVARS.find(function (c) { return c.id === cvId; });
+    if (!cv || pState.unlockedCultivars.indexOf(cv.id) !== -1) return;
+
+    var rpg = (window.FloraRPG && window.FloraRPG.getState) ? window.FloraRPG.getState() : null;
+    var gState = (window.FloraGardenSuite && window.FloraGardenSuite.getState) ? window.FloraGardenSuite.getState() : null;
+    if (!rpg || !gState) return;
+    var seeds = typeof rpg.goldenSeeds === "number" ? rpg.goldenSeeds : (rpg.seeds || 0);
+
+    if (seeds < cv.costSeeds || (gState.glucose || 0) < cv.costGlucose || (gState.spores || 0) < cv.costSpores) {
+      if (typeof onUpdated === "function") {
+        onUpdated("Need " + cv.costSeeds + " 🌱, " + cv.costGlucose + " 🧪 & " + cv.costSpores + " 🍄 to breed " + cv.name + ".");
+      }
+      return;
+    }
+
+    if (typeof rpg.goldenSeeds === "number") rpg.goldenSeeds -= cv.costSeeds;
+    else rpg.seeds -= cv.costSeeds;
+    gState.glucose -= cv.costGlucose;
+    gState.spores -= cv.costSpores;
+
+    pState.breeding = { id: cv.id, endAt: Date.now() + cv.durationSec * 1000 };
+    saveState();
+    try { localStorage.setItem("flora_blitz_rpg_v1", JSON.stringify(rpg)); } catch (e) {}
+    if (window.FloraRPG && typeof window.FloraRPG.syncCurrencies === "function") window.FloraRPG.syncCurrencies();
+    try { localStorage.setItem("flora_blitz_garden_suite_v1", JSON.stringify(gState)); } catch (e) {}
+
+    if (typeof onUpdated === "function") onUpdated("🧬 Cross-pollination started for " + cv.name + "!");
+  }
+
+  function claimCultivar(onUpdated) {
+    if (!pState.breeding) return;
+    if (Date.now() < pState.breeding.endAt) return;
+    var cv = CULTIVARS.find(function (c) { return c.id === pState.breeding.id; });
+    if (cv && pState.unlockedCultivars.indexOf(cv.id) === -1) {
+      pState.unlockedCultivars.push(cv.id);
+    }
+    pState.breeding = null;
+    saveState();
+    if (typeof onUpdated === "function") onUpdated("🏅 Vaulted Heirloom Cultivar: " + (cv ? cv.name : "Cultivar") + "!");
+  }
+
+  function buildCorridorCard(bouquetIds, onUpdated) {
+    var mods = getActiveModifiers(bouquetIds);
+    var curCor = SYNDROMES.find(function (s) { return s.id === pState.activeCorridor; }) || SYNDROMES[0];
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-pollinator-corridor";
+
+    var btnsHtml = SYNDROMES.map(function (s) {
+      var owned = pState.unlockedCorridors.indexOf(s.id) !== -1;
+      var active = pState.activeCorridor === s.id;
+      var cls = active ? "fgs-btn active" : (owned ? "fgs-btn" : "fgs-btn gold");
+      var lbl = active ? ("✓ " + s.icon + " " + s.name.split(" ")[0]) : (owned ? (s.icon + " " + s.name.split(" ")[0]) : (s.icon + " " + s.name.split(" ")[0] + " (" + s.costDew + "💧 " + s.costSeeds + "🌱)"));
+      return '<button class="' + cls + '" data-fpl-cor="' + s.id + '" title="' + s.bonusText + '">' + lbl + '</button>';
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title"><span>🦋 Pollinator Syndrome Corridor</span><span class="fgs-pill">' + (mods.corridorActive ? '✓ Mutualism Active' : 'Match Bouquet Species') + '</span></div>' +
+      '<div class="fgs-help"><strong>' + curCor.icon + ' ' + curCor.name + ':</strong> ' + curCor.science + '<br/><span style="color:#fde047;">' + curCor.bonusText + '</span></div>' +
+      '<div class="fgs-row">' + btnsHtml + '</div>';
+
+    box.querySelectorAll("[data-fpl-cor]").forEach(function (btn) {
+      btn.onclick = function () { selectOrUnlockCorridor(btn.getAttribute("data-fpl-cor"), onUpdated); };
+    });
+    return box;
+  }
+
+  function buildSeedVaultCard(onUpdated) {
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-seed-vault";
+    var now = Date.now();
+
+    var rowsHtml = CULTIVARS.map(function (cv) {
+      var owned = pState.unlockedCultivars.indexOf(cv.id) !== -1;
+      var isBreeding = pState.breeding && pState.breeding.id === cv.id;
+      var actionHtml = "";
+
+      if (owned) {
+        actionHtml = '<span class="fgs-pill">🏛️ Vaulted</span>';
+      } else if (isBreeding) {
+        var rem = Math.max(0, Math.ceil((pState.breeding.endAt - now) / 1000));
+        if (rem <= 0) {
+          actionHtml = '<button class="fgs-btn gold" data-fpl-claim="1">🎁 Harvest Cultivar</button>';
+        } else {
+          var hrs = Math.floor(rem / 3600);
+          var mins = Math.floor((rem % 3600) / 60);
+          actionHtml = '<span class="fgs-pill">⏳ ' + hrs + 'h ' + mins + 'm</span>';
+        }
+      } else {
+        actionHtml = '<button class="fgs-btn primary" data-fpl-breed="' + cv.id + '">Breed (' + cv.costSeeds + '🌱 ' + cv.costGlucose + '🧪 ' + cv.costSpores + '🍄)</button>';
+      }
+
+      return '<div class="fgs-stage">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">' +
+        '  <strong style="font-size:12px;">🧬 ' + cv.name + '</strong>' +
+        '  ' + actionHtml +
+        '</div>' +
+        '<div style="font-size:10px;color:#94a3b8;font-style:italic;">' + cv.parent + ' — ' + cv.science + '</div>' +
+        '<div style="font-size:11px;color:#fde047;margin-top:2px;">' + cv.traitText + '</div>' +
+        '</div>';
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title"><span>🏛️ Seed Vault &amp; Mendelian Cultivars</span><span class="fgs-pill">' + (pState.unlockedCultivars || []).length + '/' + CULTIVARS.length + ' Vaulted</span></div>' +
+      '<div class="fgs-help">Cross-pollinate authentic heirloom cultivars over real time using <strong>Seeds, Glucose &amp; Spores</strong> for permanent conservatory traits.</div>' +
+      rowsHtml;
+
+    box.querySelectorAll("[data-fpl-breed]").forEach(function (btn) {
+      btn.onclick = function () { startCultivarBreeding(btn.getAttribute("data-fpl-breed"), onUpdated); };
+    });
+    box.querySelectorAll("[data-fpl-claim]").forEach(function (btn) {
+      btn.onclick = function () { claimCultivar(onUpdated); };
+    });
+    return box;
+  }
+
+  function setCorridorSilent(corId) {
+    if (pState.unlockedCorridors.indexOf(corId) !== -1) {
+      pState.activeCorridor = corId;
+      saveState();
+      return true;
+    }
+    return false;
+  }
+
+  window.FloraPollination = {
+    setCorridorSilent: setCorridorSilent,
+    SYNDROMES: SYNDROMES,
+    CULTIVARS: CULTIVARS,
+    getActiveModifiers: getActiveModifiers,
+    buildCorridorCard: buildCorridorCard,
+    buildSeedVaultCard: buildSeedVaultCard,
+    getState: function () { return pState; }
+  };
+})();
+</script>
+  <script>
+(function () {
+  var STORAGE_KEY = "flora_blitz_garden_suite_v1";
+  var activeStage = null;
+  var postLevelSummary = null;
+  var highlightedStageId = null;
+  var bodyObserver = null;
+
+  // Real physiological stats per species: Vigor (metabolic output), Hardiness (lignin/cuticle), Tropism (light/stimulus agility)
+  var SPECIES_PHYSICS = {
+    sunflower:        { vigor: 6, hardiness: 3, tropism: 5, family: "Asteraceae" },
+    red_poppy:        { vigor: 5, hardiness: 2, tropism: 5, family: "Papaveraceae" },
+    hibiscus:         { vigor: 6, hardiness: 3, tropism: 4, family: "Malvaceae" },
+    marigold:         { vigor: 5, hardiness: 4, tropism: 4, family: "Asteraceae" },
+    lavender:         { vigor: 3, hardiness: 6, tropism: 4, family: "Lamiaceae" },
+    bluebell:         { vigor: 3, hardiness: 5, tropism: 4, family: "Asparagaceae" },
+    thistle:          { vigor: 4, hardiness: 7, tropism: 3, family: "Asteraceae" },
+    daisy:            { vigor: 3, hardiness: 5, tropism: 5, family: "Asteraceae" },
+    chamomile:        { vigor: 3, hardiness: 4, tropism: 6, family: "Asteraceae" },
+    jasmine:          { vigor: 4, hardiness: 3, tropism: 6, family: "Oleaceae" },
+    ghost_orchid:     { vigor: 4, hardiness: 2, tropism: 7, family: "Orchidaceae" },
+    rose:             { vigor: 5, hardiness: 5, tropism: 4, family: "Rosaceae" },
+    edelweiss:        { vigor: 3, hardiness: 8, tropism: 4, family: "Asteraceae" },
+    alpine_gentian:   { vigor: 6, hardiness: 6, tropism: 5, family: "Gentianaceae" },
+    saguaro_blossom:  { vigor: 5, hardiness: 7, tropism: 5, family: "Cactaceae" },
+    desert_marigold:  { vigor: 6, hardiness: 6, tropism: 4, family: "Asteraceae" },
+    bird_of_paradise: { vigor: 7, hardiness: 4, tropism: 6, family: "Strelitziaceae" },
+    bleeding_heart:   { vigor: 4, hardiness: 5, tropism: 5, family: "Papaveraceae" }
+  };
+
+  // Scientifically accurate pots, substrates, and ecological pollinator aids
+  var GEAR_CATALOG = {
+    pot: [
+      { id: "pot_clay", name: "Terracotta Clay", costDew: 0, costSeeds: 0, desc: "Breathable unglazed clay (+5% Vigor damage)." },
+      { id: "pot_stoneware", name: "Glazed Stoneware", costDew: 450, costSeeds: 10, desc: "Retains moisture well (+12% Turgor defense, +10% Vigor)." },
+      { id: "pot_porcelain", name: "Heirloom Porcelain", costDew: 1100, costSeeds: 30, desc: "Museum vessel (+20% Vigor damage & +15% Op yield)." }
+    ],
+    soil: [
+      { id: "soil_garden", name: "Garden Loam", costDew: 0, costSeeds: 0, desc: "Balanced silt/sand/clay (+1 Campaign turn)." },
+      { id: "soil_limestone", name: "Calcareous Limestone", costDew: 420, costSeeds: 12, desc: "Alkaline drainage loved by Lavender; blocks 1st hazard." },
+      { id: "soil_andisol", name: "Volcanic Andisol", costDew: 950, costSeeds: 25, desc: "Mineral-rich volcanic ash (+2 turns & +15% Sunlight PAR)." },
+      { id: "soil_bark", name: "Cypress Bark Mount", costDew: 1350, costSeeds: 40, desc: "Epiphytic orchid mount (+25% Tropism & +20% Op yield)." }
+    ],
+    totem: [
+      { id: "totem_none", name: "Meadow Airflow", costDew: 0, costSeeds: 0, desc: "Natural pollination (+5% Op Dewdrops)." },
+      { id: "totem_bee", name: "Bombus Nest Box", costDew: 550, costSeeds: 15, desc: "Native bumblebee guild (+30% Op yield & +10% PAR)." },
+      { id: "totem_sphinx", name: "Sphinx Moth Corridor", costDew: 1250, costSeeds: 35, desc: "Night pollinator habitat (+20% Vigor & +25% Op Spores)." }
+    ]
+  };
+
+  // Multi-chapter ecological campaign (takes days/weeks to 3-star and unlock Chapter 2)
+  var CAMPAIGN_CHAPTERS = [
+    {
+      id: "ch_1", title: "Chapter 1: Temperate Meadow", reqStars: 0,
+      stages: [
+        { id: "c1_s1", num: 1, name: "Vernal Emergence", kind: "harvest", goal: 24, turns: 12, rewardDew: 70, rewardSeeds: 3, rewardTrophies: 12, blurb: "Harvest 24 blossoms on the live 8x8 board." },
+        { id: "c1_s2", num: 2, name: "Morning Dew Survey", kind: "harvest", goal: 36, turns: 13, rewardDew: 85, rewardSeeds: 4, rewardTrophies: 15, blurb: "Gather 36 blossoms; cascades build Sunlight (PAR) faster." },
+        { id: "c1_s3", num: 3, name: "Aphid Colony (Pest)", kind: "boss", maxHp: 220, turns: 14, hazard: "Sap-Sucking Aphids", hazardEvery: 4, turgorHit: 14, rewardDew: 120, rewardSeeds: 6, rewardTrophies: 22, blurb: "Aphids drain Turgor (Health). Hardiness reduces Turgor loss." },
+        { id: "c1_s4", num: 4, name: "Pollen Dispersal", kind: "harvest", goal: 48, turns: 14, rewardDew: 110, rewardSeeds: 5, rewardTrophies: 18, blurb: "Collect 48 blossoms using specials and cascades." },
+        { id: "c1_s5", num: 5, name: "Radiation Frost (Mini-Boss)", kind: "boss", maxHp: 320, turns: 15, hazard: "Cell Ice Crystals", hazardEvery: 3, turgorHit: 18, rewardDew: 165, rewardSeeds: 10, rewardTrophies: 30, blurb: "Clear-night frost drops Turgor fast. Tap Root Drink/Cleanse to recover." },
+        { id: "c1_s6", num: 6, name: "Summer Solstice Peak", kind: "harvest", goal: 62, turns: 15, rewardDew: 140, rewardSeeds: 7, rewardTrophies: 24, blurb: "Trigger Sun Burst at 100% Sunlight to crush big targets." },
+        { id: "c1_s7", num: 7, name: "Powdery Mildew (Pest)", kind: "boss", maxHp: 440, turns: 16, hazard: "Leaf Shade", hazardEvery: 3, turgorHit: 16, rewardDew: 210, rewardSeeds: 12, rewardTrophies: 36, blurb: "Mildew coats leaves and slows Sunlight (PAR) capture until cleansed." },
+        { id: "c1_s8", num: 8, name: "Meadow Seed Set", kind: "harvest", goal: 78, turns: 16, rewardDew: 185, rewardSeeds: 10, rewardTrophies: 30, blurb: "A true endurance harvest—upgrade Substrates & Bouquet Synergies." },
+        { id: "c1_s9", num: 9, name: "Late-Season Drought", kind: "boss", maxHp: 560, turns: 17, hazard: "Stomatal Closure", hazardEvery: 2, turgorHit: 20, rewardDew: 260, rewardSeeds: 16, rewardTrophies: 45, blurb: "Severe water deficit! Bring high-Hardiness Root flowers." },
+        { id: "c1_s10", num: 10, name: "Invasive Kudzu Canopy (Keystone)", kind: "boss", maxHp: 740, turns: 18, hazard: "Canopy Smother", hazardEvery: 2, turgorHit: 22, rewardDew: 380, rewardSeeds: 25, rewardTrophies: 70, blurb: "Chapter 1 Keystone Boss. Pre-charge Sunlight with Stored Glucose!" }
+      ]
+    },
+    {
+      id: "ch_2", title: "Chapter 2: Limestone & Frost Ridge", reqStars: 18,
+      stages: [
+        { id: "c2_s1", num: 11, name: "Alkaline Scree Slope", kind: "harvest", goal: 90, turns: 16, rewardDew: 240, rewardSeeds: 14, rewardTrophies: 40, blurb: "Thin mountain soils reward high-Tropism cascades." },
+        { id: "c2_s2", num: 12, name: "Timberline Gale (Boss)", kind: "boss", maxHp: 880, turns: 17, hazard: "Desiccating Wind", hazardEvery: 2, turgorHit: 24, rewardDew: 360, rewardSeeds: 22, rewardTrophies: 65, blurb: "Dry alpine gusts strip leaf moisture—stack Hardiness & Root defense." },
+        { id: "c2_s3", num: 13, name: "Glacial Freeze-Thaw (Boss)", kind: "boss", maxHp: 1100, turns: 18, hazard: "Permafrost Lock", hazardEvery: 2, turgorHit: 26, rewardDew: 480, rewardSeeds: 32, rewardTrophies: 90, blurb: "Endgame alpine endurance test. Rewards heavy Spores & Seeds." }
+      ]
+    }
+  ];
+
+  // Real horticultural cycles (15m / 2h / 6h / 12h) with Ranks 1-10 & Mycorrhizal Spore drops
+  var SMART_OPS = [
+    {
+      id: "sop_cuttings", name: "Softwood Cuttings", role: "solar", durationSec: 900, baseDew: 85, baseSpores: 2,
+      blurb: "15 min · Vegetative propagation in bright indirect light.",
+      vignette: "Callus tissue formed cleanly along the nodes—healthy new roots established."
+    },
+    {
+      id: "sop_myco", name: "Mycorrhizal Inoculation", role: "root", durationSec: 7200, baseDew: 220, baseSpores: 8,
+      blurb: "2 hrs · Pairs roots with beneficial arbuscular fungi for phosphorus exchange.",
+      vignette: "Hyphal threads linked your root zone, harvesting rich Mycorrhizal Spores."
+    },
+    {
+      id: "sop_strat", name: "Cold Stratification Vault", role: "root", durationSec: 21600, baseDew: 480, baseSpores: 18,
+      blurb: "6 hrs · Simulates winter chill required to break temperate seed dormancy.",
+      vignette: "Dormant alpine and poppy embryos broke dormancy cleanly after cold cycling."
+    },
+    {
+      id: "sop_nocturnal", name: "Nocturnal Pollinator Survey", role: "nectar", durationSec: 43200, baseDew: 850, baseSpores: 32,
+      blurb: "12 hrs · Tracks night-blooming fragrance and sphinx moth visits.",
+      vignette: "Giant sphinx moths visited your pale blossoms under moonlight—major haul!"
+    }
+  ];
+
+  // Multi-day scientific monographs (higher real targets, permanent botanical passives)
+  var DOSSIER_TASKS = [
+    { id: "dos_tulip", title: "The Tulip Mania Monograph", target: 90, passive: "+10% Vigor Damage", rewardDew: 180, rewardSeeds: 12, note: "Tulip petal 'breaking' was caused by an aphid-borne potyvirus." },
+    { id: "dos_orchid", title: "Ghost Orchid Epiphyte Study", target: 130, passive: "+1 Campaign Turn", rewardDew: 240, rewardSeeds: 16, note: "Dendrophylax lindenii lacks leaves; its flat green roots photosynthesize." },
+    { id: "dos_sunflower", title: "Helianthus Capitulum Study", target: 175, passive: "+15% Sunlight (PAR) Gain", rewardDew: 310, rewardSeeds: 20, note: "Immature buds track the sun; open heads face east to warm morning bees." },
+    { id: "dos_lavender", title: "Calcareous Lavender Ecology", target: 220, passive: "Cleanse restores +12% extra Turgor", rewardDew: 380, rewardSeeds: 25, note: "Lavandula thrives in dry, alkaline limestone soils and repels herbivores." },
+    { id: "dos_poppy", title: "Papaver Seedbank Dormancy", target: 280, passive: "+15% All Smart Op Yields", rewardDew: 460, rewardSeeds: 32, note: "Field poppy seeds survive 80+ years dormant until soil disturbance exposes light." }
+  ];
+
+  function defaultState() {
+    return {
+      presets: [null, null, null],
+      unlockedGear: ["pot_clay", "soil_garden", "totem_none"],
+      equippedGear: { pot: "pot_clay", soil: "soil_garden", totem: "totem_none" },
+      stageStars: {},
+      smartOps: {},
+      opRanks: { sop_cuttings: 1, sop_myco: 1, sop_strat: 1, sop_nocturnal: 1 },
+      lastOpReport: "",
+      pinnedDossier: "dos_tulip",
+      dossierMatches: {},
+      dossierCompleted: {},
+      dliPhotons: 0,
+      dliGoal: 60,
+      glucose: 1,
+      spores: 0,
+      seenIntro: false
+    };
+  }
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      var parsed = JSON.parse(raw) || {};
+      var merged = Object.assign(defaultState(), parsed);
+      if (!merged.stageStars) merged.stageStars = {};
+      if (!merged.opRanks) merged.opRanks = defaultState().opRanks;
+      if (typeof merged.glucose !== "number") merged.glucose = 1;
+      if (typeof merged.spores !== "number") merged.spores = 0;
+      if (typeof merged.dliPhotons !== "number") merged.dliPhotons = 0;
+      if (typeof merged.dliGoal !== "number" || merged.dliGoal < 40) merged.dliGoal = 60;
+      return merged;
+    } catch (e) {
+      return defaultState();
+    }
+  }
+
+  var gState = loadState();
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(gState)); } catch (e) {}
+  }
+
+  function getRpgState() {
+    return (window.FloraRPG && typeof window.FloraRPG.getState === "function") ? window.FloraRPG.getState() : null;
+  }
+
+  function getRpgFlowers() {
+    return (window.FloraRPG && typeof window.FloraRPG.getFlowers === "function") ? window.FloraRPG.getFlowers() : [];
+  }
+
+  function getTotalStars() {
+    var total = 0;
+    Object.keys(gState.stageStars || {}).forEach(function (k) {
+      total += Number(gState.stageStars[k]) || 0;
+    });
+    return total;
+  }
+
+  function awardRpgCurrency(dew, seeds, trophies) {
+    var st = getRpgState();
+    if (!st) return;
+    st.dewdrops = Math.max(0, (st.dewdrops || 0) + (dew || 0));
+    if (typeof st.goldenSeeds === "number") {
+      st.goldenSeeds = Math.max(0, st.goldenSeeds + (seeds || 0));
+    } else {
+      st.seeds = Math.max(0, (st.seeds || 0) + (seeds || 0));
+    }
+    st.trophies = Math.max(0, (st.trophies || 0) + (trophies || 0));
+    try { localStorage.setItem("flora_blitz_rpg_v1", JSON.stringify(st)); } catch (e) {}
+    if (window.FloraRPG && typeof window.FloraRPG.syncCurrencies === "function") window.FloraRPG.syncCurrencies();
+  }
+
+  function getPlayerSeeds() {
+    var st = getRpgState();
+    if (!st) return 0;
+    return typeof st.goldenSeeds === "number" ? st.goldenSeeds : (st.seeds || 0);
+  }
+
+  function getBouquetPhysics() {
+    var st = getRpgState();
+    var bouquet = (st && Array.isArray(st.bouquet)) ? st.bouquet : [];
+    var vigor = 0;
+    var hardiness = 0;
+    var tropism = 0;
+    bouquet.forEach(function (id) {
+      var p = SPECIES_PHYSICS[id] || { vigor: 4, hardiness: 4, tropism: 4 };
+      vigor += p.vigor;
+      hardiness += p.hardiness;
+      tropism += p.tropism;
+    });
+    return {
+      count: bouquet.length,
+      vigor: vigor || 15,
+      hardiness: hardiness || 15,
+      tropism: tropism || 15
+    };
+  }
+
+  function getActiveSynergy() {
+    var st = getRpgState();
+    var flowers = getRpgFlowers();
+    var bouquet = (st && Array.isArray(st.bouquet)) ? st.bouquet : [];
+    var counts = { solar: 0, root: 0, nectar: 0 };
+    bouquet.forEach(function (id) {
+      var f = flowers.find(function (x) { return x.id === id; });
+      var r = f && f.role ? String(f.role).toLowerCase() : "";
+      if (counts[r] !== undefined) counts[r] += 1;
+    });
+
+    if (bouquet.length < 5) {
+      return { name: "Growing (" + bouquet.length + "/5)", desc: "Equip 5 flowers to unlock a Bouquet Synergy.", dmgMult: 1.0, opMult: 1.0, extraTurns: 0 };
+    }
+    if (counts.solar >= 3) {
+      return { name: "Heliophile Trio", desc: "3+ Solar: +28% Vigor damage & faster Sunlight (PAR).", dmgMult: 1.28, opMult: 1.0, extraTurns: 0 };
+    }
+    if (counts.root >= 3) {
+      return { name: "Lignin Bastion", desc: "3+ Root: +15% Vigor, +2 turns & strong Turgor resilience.", dmgMult: 1.15, opMult: 1.0, extraTurns: 2 };
+    }
+    if (counts.nectar >= 3) {
+      return { name: "Mutualist Guild", desc: "3+ Nectar: +3 turns & +20% Op yield.", dmgMult: 1.05, opMult: 1.20, extraTurns: 3 };
+    }
+    if (counts.solar >= 1 && counts.root >= 1 && counts.nectar >= 1) {
+      return { name: "Balanced Ecosystem", desc: "All 3 roles: +18% Vigor, +1 turn & +15% Op yield.", dmgMult: 1.18, opMult: 1.15, extraTurns: 1 };
+    }
+    return { name: "Cozy Arrangement", desc: "5 flowers active: +10% Vigor damage.", dmgMult: 1.10, opMult: 1.0, extraTurns: 0 };
+  }
+
+  function getGearModifiers() {
+    var dmg = 1.0, op = 1.0, par = 1.0, turgorDef = 1.0, turns = 0, autoBlock = false;
+    var eq = gState.equippedGear || {};
+    if (eq.pot === "pot_clay") dmg += 0.05;
+    if (eq.pot === "pot_stoneware") { dmg += 0.10; turgorDef += 0.12; }
+    if (eq.pot === "pot_porcelain") { dmg += 0.20; op += 0.15; }
+
+    if (eq.soil === "soil_garden") turns += 1;
+    if (eq.soil === "soil_limestone") autoBlock = true;
+    if (eq.soil === "soil_andisol") { turns += 2; par += 0.15; }
+    if (eq.soil === "soil_bark") { par += 0.20; op += 0.20; }
+
+    if (eq.totem === "totem_none") op += 0.05;
+    if (eq.totem === "totem_bee") { op += 0.30; par += 0.10; }
+    if (eq.totem === "totem_sphinx") { dmg += 0.20; op += 0.25; }
+
+    if (gState.dossierCompleted.dos_tulip) dmg += 0.10;
+    if (gState.dossierCompleted.dos_orchid) turns += 1;
+    if (gState.dossierCompleted.dos_sunflower) par += 0.15;
+    if (gState.dossierCompleted.dos_poppy) op += 0.15;
+
+    if (window.FloraClades && typeof window.FloraClades.getActiveCladeSummary === "function") {
+      var stCl = getRpgState();
+      var cladeBonus = window.FloraClades.getActiveCladeSummary(stCl && stCl.bouquet ? stCl.bouquet : []);
+      dmg += cladeBonus.dmgBonus;
+      turgorDef += cladeBonus.turgorBonus;
+      par += cladeBonus.parBonus;
+      op += cladeBonus.opBonus;
+    }
+    var osmosisBonus = 0, dliMult = 1.0, hazardIntercept = 0;
+    if (window.FloraMycorrhiza && typeof window.FloraMycorrhiza.getModifiers === "function") {
+      var mm = window.FloraMycorrhiza.getModifiers();
+      dmg += mm.vigorDmgBonus;
+      turgorDef += mm.turgorDefBonus;
+      op += mm.opYieldBonus;
+      osmosisBonus += mm.osmosisHealBonus;
+      dliMult += mm.dliBonus;
+      hazardIntercept = mm.hazardInterceptChance;
+    }
+    if (window.FloraPollination && typeof window.FloraPollination.getActiveModifiers === "function") {
+      var stPol = getRpgState();
+      var pm = window.FloraPollination.getActiveModifiers(stPol && stPol.bouquet ? stPol.bouquet : []);
+      dmg += pm.dmg;
+      par += pm.par;
+      turgorDef += pm.turgor;
+      op += pm.op;
+      dliMult += pm.dli;
+      turns += pm.turns;
+    }
+    return { dmgMult: dmg, opMult: op, parMult: par, turgorDef: turgorDef, extraTurns: turns, autoBlock: autoBlock, osmosisBonus: osmosisBonus, dliMult: dliMult, hazardIntercept: hazardIntercept };
+  }
+
+  function injectStyles() {
+    if (document.getElementById("flora-garden-suite-styles")) return;
+    var s = document.createElement("style");
+    s.id = "flora-garden-suite-styles";
+    s.textContent = [
+      ".fgs-box{background:rgba(15,35,28,0.93);border:1px solid rgba(134,239,172,0.35);border-radius:14px;padding:10px 12px;margin-bottom:10px;color:#ecfdf5;font-family:system-ui,-apple-system,sans-serif;}",
+      ".fgs-title{font-size:13px;font-weight:800;color:#fef08a;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;}",
+      ".fgs-help{font-size:11px;color:#cbd5e1;margin:4px 0 8px;line-height:1.38;}",
+      ".fgs-pill{display:inline-flex;align-items:center;gap:4px;background:rgba(22,101,52,0.48);border:1px solid rgba(134,239,172,0.42);border-radius:999px;padding:3px 9px;font-size:11px;font-weight:700;color:#bbf7d0;}",
+      ".fgs-stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 8px;}",
+      ".fgs-stat{background:rgba(15,23,42,0.72);border:1px solid #334155;border-radius:10px;padding:6px;text-align:center;}",
+      ".fgs-stat-val{font-size:14px;font-weight:800;color:#fef08a;}",
+      ".fgs-stat-lbl{font-size:10px;color:#94a3b8;font-weight:700;}",
+      ".fgs-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;}",
+      ".fgs-btn{background:#1e293b;color:#f8fafc;border:1px solid #475569;border-radius:8px;padding:5px 9px;font-size:11px;font-weight:700;cursor:pointer;}",
+      ".fgs-btn.primary{background:linear-gradient(135deg,#16a34a,#15803d);border-color:#86efac;color:#fff;}",
+      ".fgs-btn.gold{background:linear-gradient(135deg,#eab308,#ca8a04);border-color:#fef08a;color:#0f172a;}",
+      ".fgs-btn.active{background:#14532d;border-color:#4ade80;color:#dcfce7;}",
+      ".fgs-btn:disabled{opacity:0.45;cursor:not-allowed;}",
+      ".fgs-stage{background:rgba(15,23,42,0.70);border:1px solid #334155;border-radius:10px;padding:8px 10px;margin-top:6px;}",
+      ".fgs-bar-bg{height:8px;background:#0f172a;border-radius:999px;overflow:hidden;margin:4px 0;}",
+      ".fgs-bar-fill{height:100%;background:linear-gradient(90deg,#22c55e,#eab308);transition:width 0.2s;}",
+      ".fgs-bar-turgor{height:100%;background:linear-gradient(90deg,#0ea5e9,#2dd4bf);transition:width 0.2s;}",
+      ".fgs-bar-par{height:100%;background:linear-gradient(90deg,#f59e0b,#fef08a);transition:width 0.2s;}",
+      "#fgs-live-strip{position:fixed;left:50%;transform:translateX(-50%);z-index:9988;width:calc(100% - 24px);max-width:420px;background:rgba(15,28,22,0.96);border:1.5px solid rgba(253,224,71,0.78);border-radius:14px;padding:8px 10px;color:#fef9c3;box-shadow:0 8px 24px rgba(0,0,0,0.55);font-family:system-ui,-apple-system,sans-serif;display:none;}",
+      "#fgs-live-strip.open{display:block;}",
+      ".fgs-strip-top{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;font-weight:800;}",
+      ".fgs-strip-pools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px;}",
+      ".fgs-pool-lbl{font-size:10px;font-weight:700;display:flex;justify-content:space-between;color:#e2e8f0;}",
+      ".fgs-report{background:rgba(254,249,195,0.12);border-left:3px solid #facc15;padding:6px 8px;border-radius:6px;font-size:11px;color:#fef08a;margin-bottom:8px;}",
+      "#fgs-guide-modal{position:fixed;inset:0;z-index:10090;background:rgba(2,6,23,0.82);display:none;align-items:center;justify-content:center;padding:14px;font-family:system-ui,-apple-system,sans-serif;}",
+      "#fgs-guide-modal.open{display:flex;}",
+      ".fgs-guide-card{width:100%;max-width:440px;max-height:84vh;overflow-y:auto;background:#0f172a;border:1.5px solid #86efac;border-radius:16px;padding:14px;color:#f8fafc;box-shadow:0 20px 50px rgba(0,0,0,0.6);}",
+      ".fgs-guide-item{background:#1e293b;border:1px solid #334155;border-radius:10px;padding:8px 10px;margin-top:8px;font-size:12px;line-height:1.4;}"
+    ].join("\n");
+    document.head.appendChild(s);
+  }
+
+  function showMiniToast(msg) {
+    var id = "fgs-toast";
+    var el = document.getElementById(id);
+    if (!el) {
+      el = document.createElement("div");
+      el.id = id;
+      el.style.cssText = "position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:10080;background:rgba(15,35,28,0.96);color:#fef9c3;border:1.5px solid #facc15;border-radius:12px;padding:8px 14px;font:700 12px system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,0.5);pointer-events:none;max-width:90vw;text-align:center;";
+      document.body.appendChild(el);
+    }
+    el.textContent = msg;
+    el.style.display = "block";
+    clearTimeout(el._t);
+    el._t = setTimeout(function () { el.style.display = "none"; }, 2800);
+  }
+
+  function openScienceGuide() {
+    injectStyles();
+    var modal = document.getElementById("fgs-guide-modal");
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.id = "fgs-guide-modal";
+      modal.innerHTML =
+        '<div class="fgs-guide-card">' +
+        '  <div style="display:flex;justify-content:space-between;align-items:center;">' +
+        '    <strong style="color:#fef08a;font-size:15px;">🔬 Professor Rowan\'s Field Science Guide</strong>' +
+        '    <button class="fgs-btn" id="fgs-guide-close">✕</button>' +
+        '  </div>' +
+        '  <div class="fgs-guide-item"><strong>💧 Turgor Pressure (Bouquet Health):</strong> Plants stay upright using internal water pressure against cell walls. Frost, drought, and pests drain Turgor. Below 50% your Bouquet <em>Wilts</em> (-20% damage); at 0% you retreat. Use <strong>Root Drink / Cleanse</strong> to rehydrate.</div>' +
+        '  <div class="fgs-guide-item"><strong>☀️ Sunlight (PAR) &amp; Photosynthesis:</strong> Every match captures Photosynthetically Active Radiation (400–700 nm). At 100%, your Bouquet enters a 3-turn <strong>Sun Burst (+25% damage)</strong>.</div>' +
+        '  <div class="fgs-guide-item"><strong>🌤️ Daily Light Integral (DLI) &amp; Glucose:</strong> Every match in <em>any</em> mode (Blitz, Zen, Campaign) banks photons into your greenhouse. Filling your DLI crafts <strong>Stored Glucose</strong>, which can pre-charge 50% Sunlight on tough bosses.</div>' +
+        '  <div class="fgs-guide-item"><strong>🌿 Vigor / Hardiness / Tropism:</strong> <em>Vigor</em> = metabolic power (Boss damage). <em>Hardiness</em> = lignin &amp; cuticle armor (reduces Turgor loss). <em>Tropism</em> = light-tracking speed (faster PAR &amp; cascade bonuses).</div>' +
+        '  <button class="fgs-btn primary" id="fgs-guide-ok" style="width:100%;margin-top:10px;">Got It — Back to the Garden</button>' +
+        '</div>';
+      document.body.appendChild(modal);
+      modal.onclick = function (e) { if (e.target === modal) modal.classList.remove("open"); };
+      document.getElementById("fgs-guide-close").onclick = function () { modal.classList.remove("open"); };
+      document.getElementById("fgs-guide-ok").onclick = function () { modal.classList.remove("open"); };
+    }
+    gState.seenIntro = true;
+    saveState();
+    modal.classList.add("open");
+  }
+
+  function positionLiveStrip() {
+    var strip = document.getElementById("fgs-live-strip");
+    if (!strip || !strip.classList.contains("open")) return;
+    var board = document.getElementById("board-frame");
+    if (board && board.getBoundingClientRect) {
+      var r = board.getBoundingClientRect();
+      if (r.top > 92) {
+        strip.style.top = Math.max(8, Math.round(r.top - strip.offsetHeight - 8)) + "px";
+        return;
+      }
+    }
+    strip.style.top = "8px";
+  }
+  function setTipIgnored(tipId, ignored) {
+    if (!gState.ignoredTips || typeof gState.ignoredTips !== "object") {
+      gState.ignoredTips = {};
+    }
+    if (ignored) {
+      gState.ignoredTips[tipId] = true;
+    } else {
+      delete gState.ignoredTips[tipId];
+    }
+    saveState();
+  }
+
+  function renderIgnoreTipBlock(tipId, headingText, bodyText) {
+    if (!gState.ignoredTips || typeof gState.ignoredTips !== "object") {
+      gState.ignoredTips = {};
+    }
+    if (gState.ignoredTips[tipId]) return "";
+    return '<div class="fgs-tip-box" data-fgs-tip="' + tipId + '">' +
+      '  <h5 class="fgs-h5">💡 ' + headingText + '</h5>' +
+      '  <p class="fgs-tip-copy">' + bodyText + '</p>' +
+      '  <label class="fgs-check-row"><input type="checkbox" data-fgs-ignore-tip="' + tipId + '" /> Ignore this tip</label>' +
+      '</div>';
+  }
+
+  function getNextStageDef(currentStageId) {
+    var chapters = (typeof CAMPAIGN_CHAPTERS !== "undefined" && Array.isArray(CAMPAIGN_CHAPTERS)) ? CAMPAIGN_CHAPTERS : [];
+    var flat = [];
+    for (var i = 0; i < chapters.length; i++) {
+      var list = (chapters[i] && chapters[i].stages) || [];
+      for (var j = 0; j < list.length; j++) {
+        flat.push(list[j]);
+      }
+    }
+    for (var k = 0; k < flat.length; k++) {
+      if (flat[k].id === currentStageId) {
+        return flat[k + 1] || null;
+      }
+    }
+    return flat[0] || null;
+  }
+
+  function recordPostLevel(won, reasonText, rewardsText) {
+    if (!activeStage) return;
+    var nextDef = getNextStageDef(activeStage.id);
+    postLevelSummary = {
+      stageId: activeStage.id,
+      num: activeStage.num,
+      name: activeStage.name,
+      won: !!won,
+      reason: reasonText || (won ? "Level cleared!" : "Level ended."),
+      rewards: rewardsText || "",
+      nextStageId: nextDef ? nextDef.id : null,
+      nextStageNum: nextDef ? nextDef.num : null,
+      nextStageName: nextDef ? nextDef.name : null
+    };
+  }
+
+
+  function renderLiveStrip() {
+    injectStyles();
+    var strip = document.getElementById("fgs-live-strip");
+    if (!strip) {
+      strip = document.createElement("div");
+      strip.id = "fgs-live-strip";
+      document.body.appendChild(strip);
+      window.addEventListener("resize", positionLiveStrip);
+    }
+    if (!activeStage) {
+      strip.classList.remove("open");
+      return;
+    }
+
+    var pct = activeStage.kind === "harvest"
+      ? Math.min(100, Math.round((activeStage.progress / activeStage.goal) * 100))
+      : Math.max(0, Math.round((activeStage.hp / activeStage.maxHp) * 100));
+
+    var statusText = activeStage.kind === "harvest"
+      ? ("Harvest: " + activeStage.progress + " / " + activeStage.goal)
+      : ("Boss HP: " + activeStage.hp + " / " + activeStage.maxHp);
+
+    var wiltedTag = activeStage.turgor < 50 ? ' <span style="color:#fca5a5;">(WILTED)</span>' : '';
+    var surgeTag = activeStage.surgeTurns > 0 ? (' <span style="color:#fde047;">⚡SURGE ' + activeStage.surgeTurns + 't</span>') : '';
+    var hazText = activeStage.hazards > 0
+      ? ('<span style="color:#fca5a5;">⚠ ' + activeStage.hazard + ' x' + activeStage.hazards + '</span>')
+      : '<span style="color:#86efac;">✓ Clear</span>';
+
+    strip.innerHTML =
+      '<div class="fgs-strip-top">' +
+      '  <span>🌿 Stage ' + activeStage.num + ': ' + activeStage.name + '</span>' +
+      '  <div style="display:flex;gap:4px;">' +
+      '    <button class="fgs-btn" id="fgs-strip-help" style="padding:2px 6px;">?</button>' +
+      '    <button class="fgs-btn" id="fgs-exit-stage" style="padding:2px 7px;">✕</button>' +
+      '  </div>' +
+      '</div>' +
+      '<div class="fgs-bar-bg"><div class="fgs-bar-fill" style="width:' + pct + '%;"></div></div>' +
+      '<div class="fgs-pool-lbl"><span>' + statusText + ' · Turns: <strong>' + activeStage.turnsLeft + '</strong></span><span>' + hazText + '</span></div>' +
+      '<div class="fgs-strip-pools">' +
+      '  <div><div class="fgs-pool-lbl"><span>💧 Turgor' + wiltedTag + '</span><span>' + activeStage.turgor + '%</span></div><div class="fgs-bar-bg"><div class="fgs-bar-turgor" style="width:' + activeStage.turgor + '%;"></div></div></div>' +
+      '  <div><div class="fgs-pool-lbl"><span>☀️ Sunlight' + surgeTag + '</span><span>' + activeStage.sunlight + '%</span></div><div class="fgs-bar-bg"><div class="fgs-bar-par" style="width:' + activeStage.sunlight + '%;"></div></div></div>' +
+      '</div>' +
+      ((activeStage.hazards > 0 || activeStage.turgor < 85)
+        ? '<div class="fgs-row" style="margin-top:4px;"><button class="fgs-btn primary" id="fgs-cleanse-btn" style="flex:1;">🛡️ Root Root Drink &amp; Cleanse (' + (activeStage.cleanseReady ? 'READY' : 'Charge: ' + activeStage.cleanseCharge + '/2') + ')</button></div>'
+        : '');
+
+    strip.classList.add("open");
+    positionLiveStrip();
+
+    var helpBtn = document.getElementById("fgs-strip-help");
+    if (helpBtn) helpBtn.onclick = openScienceGuide;
+    strip.querySelectorAll("[data-fgs-cast]").forEach(function (btn) {
+      btn.onclick = function () {
+        if (window.FloraSkills && typeof window.FloraSkills.castFromStrip === "function") {
+          window.FloraSkills.castFromStrip(btn.getAttribute("data-fgs-cast"));
+        }
+      };
+    });
+    var exitBtn = document.getElementById("fgs-exit-stage");
+    if (exitBtn) exitBtn.onclick = function () { activeStage = null; renderLiveStrip(); };
+    var clBtn = document.getElementById("fgs-cleanse-btn");
+    if (clBtn) {
+      clBtn.disabled = !activeStage.cleanseReady;
+      clBtn.onclick = function () {
+        if (!activeStage || !activeStage.cleanseReady) return;
+        activeStage.cleanseReady = false;
+        activeStage.cleanseCharge = 0;
+        activeStage.hazards = Math.max(0, activeStage.hazards - 1);
+        var heal = (gState.dossierCompleted.dos_lavender ? 32 : 20) + (getGearModifiers().osmosisBonus || 0);
+        activeStage.turgor = Math.min(100, activeStage.turgor + heal);
+        showMiniToast("💧 Root Root Drink restored +" + heal + "% Turgor & cleansed 1 hazard!");
+        renderLiveStrip();
+      };
+    }
+  }
+
+  function findStageDef(stageId) {
+    for (var i = 0; i < CAMPAIGN_CHAPTERS.length; i++) {
+      var found = CAMPAIGN_CHAPTERS[i].stages.find(function (s) { return s.id === stageId; });
+      if (found) return found;
+    }
+    return null;
+  }
+
+  function startLiveStage(stageId, useGlucose) {
+    var def = findStageDef(stageId);
+    if (!def) return;
+    if (useGlucose) {
+      if ((gState.glucose || 0) < 1) {
+        showMiniToast("Need 1 Stored Glucose (fill your DLI bar by matching in any mode).");
+        return;
+      }
+      gState.glucose -= 1;
+      saveState();
+    }
+
+    var syn = getActiveSynergy();
+    var gear = getGearModifiers();
+    activeStage = {
+      id: def.id,
+      num: def.num,
+      name: def.name,
+      kind: def.kind,
+      goal: def.goal || 0,
+      progress: 0,
+      maxHp: def.maxHp || 0,
+      hp: def.maxHp || 0,
+      turnsLeft: def.turns + syn.extraTurns + gear.extraTurns,
+      movesTaken: 0,
+      hazard: def.hazard || "",
+      hazardEvery: def.hazardEvery || 0,
+      turgorHit: def.turgorHit || 12,
+      hazards: 0,
+      turgor: 100,
+      sunlight: useGlucose ? 50 : 0,
+      surgeTurns: 0,
+      cleanseCharge: 2,
+      cleanseReady: true,
+      blockLeft: gear.autoBlock ? 1 : 0,
+      rewardDew: def.rewardDew,
+      rewardSeeds: def.rewardSeeds,
+      rewardTrophies: def.rewardTrophies
+    };
+
+    var ov = document.getElementById("flora-rpg-overlay");
+    if (ov) ov.classList.remove("open");
+    renderLiveStrip();
+    showMiniToast("🌿 Stage " + def.num + " started!" + (useGlucose ? " (☀️ 50% Glucose Boost)" : ""));
+  }
+  function finishStageVictory() {
+    if (!activeStage) return;
+    var stars = 1;
+    if (activeStage.turgor >= 75 && activeStage.turnsLeft >= 4) stars = 3;
+    else if (activeStage.turgor >= 50 && activeStage.turnsLeft >= 2) stars = 2;
+
+    var prev = gState.stageStars[activeStage.id] || 0;
+    if (stars > prev) gState.stageStars[activeStage.id] = stars;
+    var bonusSpores = activeStage.kind === "boss" ? (3 + stars) : 1;
+    gState.spores = (gState.spores || 0) + bonusSpores;
+    saveState();
+
+    awardRpgCurrency(activeStage.rewardDew, activeStage.rewardSeeds, activeStage.rewardTrophies);
+    var rewardSummary = "+" + activeStage.rewardDew + " Dewdrops · +" + activeStage.rewardSeeds + " Seeds · +" + bonusSpores + " Spores";
+    showMiniToast("🏆 Level " + activeStage.num + " Cleared (" + stars + "★)! " + rewardSummary);
+    recordPostLevel(true, "Cleared with " + stars + " star(s)!", rewardSummary);
+    activeStage = null;
+    if (typeof renderLiveStrip === "function") renderLiveStrip();
+    if (typeof refreshModalInjection === "function") refreshModalInjection(true);
+  }
+
+
+  function applySkillEffect(eff) {
+    if (!eff) return;
+    if (!activeStage) {
+      if (eff.boardTiles > 0) {
+        showMiniToast("✨ " + eff.skillName + " altered " + eff.boardTiles + " board tiles!");
+      }
+      return;
+    }
+    var notes = [];
+    if (eff.extraTurns > 0) {
+      activeStage.turnsLeft += eff.extraTurns;
+      notes.push("+" + eff.extraTurns + " turns");
+    }
+    if (eff.cleanse > 0 && activeStage.hazards > 0) {
+      var cleared = Math.min(activeStage.hazards, eff.cleanse);
+      activeStage.hazards = Math.max(0, activeStage.hazards - cleared);
+      notes.push("cleansed " + cleared + " hazard(s)");
+    }
+    if (eff.shieldTurns > 0) {
+      activeStage.blockLeft = (activeStage.blockLeft || 0) + eff.shieldTurns;
+      notes.push("Cuticle Shield +" + eff.shieldTurns);
+    }
+    if (eff.turgorHeal > 0) {
+      activeStage.turgor = Math.min(100, activeStage.turgor + eff.turgorHeal);
+      notes.push("+" + eff.turgorHeal + "% Turgor");
+    }
+    if (eff.sunlightGain > 0) {
+      activeStage.sunlight = Math.min(100, activeStage.sunlight + eff.sunlightGain);
+      if (activeStage.sunlight >= 100) {
+        activeStage.sunlight = 0;
+        activeStage.surgeTurns = Math.max(activeStage.surgeTurns || 0, 3);
+        notes.push("Sun Burst!");
+      }
+    }
+    if (eff.vigorSurge) {
+      activeStage.surgeTurns = Math.max(activeStage.surgeTurns || 0, 3);
+      notes.push("Vigor Surge!");
+    }
+    if (eff.damage > 0 && activeStage.kind === "boss") {
+      var phys = getBouquetPhysics();
+      var gear = getGearModifiers();
+      var syn = getActiveSynergy();
+      var totalDmg = Math.round(eff.damage * (1 + phys.vigor * 0.025) * syn.dmgMult * gear.dmgMult);
+      activeStage.hp = Math.max(0, activeStage.hp - totalDmg);
+      notes.push(totalDmg + " dmg");
+      if (activeStage.hp <= 0) {
+        finishStageVictory();
+        return;
+      }
+    }
+    if (eff.boardTiles > 0) {
+      notes.push(eff.boardTiles + " tiles");
+    }
+    showMiniToast("⚡ " + eff.skillName + (notes.length ? ": " + notes.join(" · ") : "!"));
+    renderLiveStrip();
+  }
+
+  function onBoardMatch(detail) {
+    var qty = Math.max(1, Number(detail && detail.count) || 3);
+    var phys = getBouquetPhysics();
+    var gear = getGearModifiers();
+
+    if (window.FloraClades && typeof window.FloraClades.recordSpeciesMatches === "function") {
+      window.FloraClades.recordSpeciesMatches(detail);
+    }
+
+    // 1. Always bank Daily Light Integral (DLI) photons in ANY mode (Blitz, Zen, Campaign)
+    var dliGain = Math.max(2, Math.round(qty * (1 + phys.tropism * 0.015) * gear.parMult * (gear.dliMult || 1.0)));
+    gState.dliPhotons = (gState.dliPhotons || 0) + dliGain;
+    if (gState.dliPhotons >= gState.dliGoal) {
+      gState.dliPhotons = gState.dliPhotons - gState.dliGoal;
+      gState.glucose = (gState.glucose || 0) + 1;
+      gState.dliGoal = Math.min(200, gState.dliGoal + 10);
+      showMiniToast("☀️ Daily Light Integral reached! Synthesized +1 Stored Glucose.");
+    }
+    saveState();
+
+    // 2. Update Live Campaign Stage (Turgor + Sunlight PAR + Vigor Damage)
+    if (activeStage) {
+      activeStage.movesTaken += 1;
+      activeStage.turnsLeft -= 1;
+      if (!activeStage.cleanseReady) {
+        activeStage.cleanseCharge += 1;
+        if (activeStage.cleanseCharge >= 2) activeStage.cleanseReady = true;
+      }
+
+      var shadeMult = (activeStage.hazard === "Leaf Shade" && activeStage.hazards > 0) ? 0.65 : 1.0;
+      var parGain = Math.round(qty * 5 * (1 + phys.tropism * 0.02) * gear.parMult * shadeMult);
+      if (activeStage.surgeTurns > 0) {
+        activeStage.surgeTurns -= 1;
+      } else {
+        activeStage.sunlight = Math.min(100, activeStage.sunlight + parGain);
+        if (activeStage.sunlight >= 100) {
+          activeStage.sunlight = 0;
+          activeStage.surgeTurns = 3;
+          showMiniToast("☀️ Sun Burst! +25% Vigor for 3 turns!");
+        }
+      }
+
+      if (activeStage.kind === "harvest") {
+        activeStage.progress += qty;
+        if (activeStage.progress >= activeStage.goal) {
+          finishStageVictory();
+        } else if (activeStage.turnsLeft <= 0) {
+          showMiniToast("🍂 Out of turns on Stage " + activeStage.num + " — tweak your Bouquet & retry!");
+          activeStage = null;
+          renderLiveStrip();
+        } else {
+          renderLiveStrip();
+        }
+      } else {
+        var syn = getActiveSynergy();
+        var wiltMult = activeStage.turgor < 50 ? 0.80 : 1.0;
+        var surgeMult = activeStage.surgeTurns > 0 ? 1.25 : 1.0;
+        var vigorScale = 1 + (phys.vigor * 0.025);
+        var dmg = Math.max(10, Math.round(qty * 9 * vigorScale * syn.dmgMult * gear.dmgMult * wiltMult * surgeMult));
+        activeStage.hp = Math.max(0, activeStage.hp - dmg);
+
+        if (activeStage.hp <= 0) {
+          finishStageVictory();
+        } else {
+          if (activeStage.hazardEvery > 0 && activeStage.movesTaken % activeStage.hazardEvery === 0) {
+            if (activeStage.blockLeft > 0) {
+              activeStage.blockLeft -= 1;
+              showMiniToast("🛡️ Calcareous Limestone blocked " + activeStage.hazard + "!");
+            } else if ((gear.hazardIntercept || 0) > 0 && Math.random() < gear.hazardIntercept) {
+              activeStage.sunlight = Math.min(100, activeStage.sunlight + 12);
+              showMiniToast("🕸️ Mycorrhizal Distress Signal absorbed " + activeStage.hazard + " (+12% Sunlight)!");
+            } else {
+              activeStage.hazards = Math.min(3, activeStage.hazards + 1);
+            }
+          }
+          if (activeStage.hazards > 0) {
+            var hardinessMit = Math.min(0.50, phys.hardiness * 0.015) + (gear.turgorDef - 1);
+            var loss = Math.max(4, Math.round(activeStage.turgorHit * activeStage.hazards * (1 - hardinessMit) * 0.65));
+            activeStage.turgor = Math.max(0, activeStage.turgor - loss);
+          }
+
+          if (activeStage.turgor <= 0) {
+            showMiniToast("🥀 Turgor collapsed (Wilting Collapse)! Bring higher Hardiness or cleanse earlier.");
+            activeStage = null;
+            renderLiveStrip();
+          } else if (activeStage.turnsLeft <= 0) {
+            showMiniToast("🍂 " + activeStage.name + " endured! Pre-charge Sunlight with Glucose or upgrade Gear.");
+            activeStage = null;
+            renderLiveStrip();
+          } else {
+            renderLiveStrip();
+          }
+        }
+      }
+    }
+
+    // 3. Update Pinned Dossier Monograph
+    if (gState.pinnedDossier && !gState.dossierCompleted[gState.pinnedDossier]) {
+      var task = DOSSIER_TASKS.find(function (t) { return t.id === gState.pinnedDossier; });
+      if (task) {
+        gState.dossierMatches[task.id] = (gState.dossierMatches[task.id] || 0) + qty;
+        if (gState.dossierMatches[task.id] >= task.target) {
+          gState.dossierCompleted[task.id] = true;
+          awardRpgCurrency(task.rewardDew, task.rewardSeeds, 30);
+          showMiniToast("📖 Monograph Complete: " + task.title + " (" + task.passive + ")");
+        }
+        saveState();
+      }
+    }
+  }
+
+  function buildBouquetStudioCard() {
+    var syn = getActiveSynergy();
+    var phys = getBouquetPhysics();
+    var st = getRpgState();
+    var dew = st ? (st.dewdrops || 0) : 0;
+    var seeds = getPlayerSeeds();
+    var dliPct = Math.min(100, Math.round((gState.dliPhotons / gState.dliGoal) * 100));
+
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-bouquet-studio";
+
+    var allFlowers = getRpgFlowers();
+    function normalizePreset(raw) {
+      if (!raw) return null;
+      if (Array.isArray(raw)) {
+        return raw.length > 0 ? { bouquet: raw.slice(), gear: null, corridor: null } : null;
+      }
+      if (raw && Array.isArray(raw.bouquet) && raw.bouquet.length > 0) return raw;
+      return null;
+    }
+    function shortGearLabel(slot, id) {
+      var found = GEAR_CATALOG[slot] && GEAR_CATALOG[slot].find(function (x) { return x.id === id; });
+      return found ? found.name.split(" ")[0] : "";
+    }
+    var presetsHtml = [0, 1, 2].map(function (idx) {
+      var saved = normalizePreset(gState.presets && gState.presets[idx]);
+      var loadLbl = "Empty #" + (idx + 1);
+      if (saved) {
+        var fPrev = saved.bouquet.slice(0, 2).map(function (fid) {
+          var fl = allFlowers.find(function (x) { return x.id === fid; });
+          return (fl ? fl.name : fid).slice(0, 3);
+        }).join("/");
+        var gPrev = saved.gear ? (" · " + shortGearLabel("pot", saved.gear.pot) + "/" + shortGearLabel("soil", saved.gear.soil)) : "";
+        loadLbl = "Load #" + (idx + 1) + " (" + fPrev + "+" + Math.max(0, saved.bouquet.length - 2) + gPrev + ")";
+      }
+      return '<div style="display:inline-flex;gap:3px;align-items:center;">' +
+        '<button class="fgs-btn ' + (saved ? 'active' : '') + '" data-fgs-load="' + idx + '">' + loadLbl + '</button>' +
+        '<button class="fgs-btn" data-fgs-save="' + idx + '" title="Save Flowers + Vessel + Substrate + Guild + Corridor">Save</button>' +
+        '</div>';
+    }).join("");
+    var gearHtml = ["pot", "soil", "totem"].map(function (slot) {
+      var titleMap = { pot: "🪴 Vessel", soil: "🪨 Substrate", totem: "🐝 Pollinator Guild" };
+      var items = GEAR_CATALOG[slot].map(function (item) {
+        var owned = gState.unlockedGear.indexOf(item.id) !== -1;
+        var eq = gState.equippedGear[slot] === item.id;
+        var cls = eq ? "fgs-btn active" : (owned ? "fgs-btn" : "fgs-btn gold");
+        var costTxt = item.costSeeds > 0 ? (item.costDew + "💧 " + item.costSeeds + "🌱") : (item.costDew + "💧");
+        var txt = eq ? ("✓ " + item.name) : (owned ? item.name : (item.name + " (" + costTxt + ")"));
+        return '<button class="' + cls + '" data-fgs-gear="' + slot + ':' + item.id + '" title="' + item.desc + '">' + txt + '</button>';
+      }).join("");
+      var curItem = GEAR_CATALOG[slot].find(function (x) { return x.id === gState.equippedGear[slot]; });
+      return '<div style="margin-top:8px;">' +
+        '<div style="font-size:11px;font-weight:700;color:#bbf7d0;">' + titleMap[slot] + ' — <span style="font-weight:400;color:#cbd5e1;">' + (curItem ? curItem.desc : '') + '</span></div>' +
+        '<div class="fgs-row">' + items + '</div>' +
+        '</div>';
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title">' +
+      '  <span>✨ Bouquet Biophysics &amp; Studio</span>' +
+      '  <div style="display:flex;gap:5px;align-items:center;"><span class="fgs-pill">' + syn.name + '</span><button class="fgs-btn" id="fgs-open-guide">? Science</button></div>' +
+      '</div>' +
+      '<div class="fgs-help">' + syn.desc + '</div>' +
+      (window.FloraClades ? (function () {
+        var cs = window.FloraClades.getActiveCladeSummary(st && st.bouquet ? st.bouquet : []);
+        return '<div class="fgs-stage" style="margin-top:0;margin-bottom:6px;border-color:#4ade80;">' +
+          '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:11px;font-weight:800;color:#86efac;">' +
+          '<span>🧬 Taxonomic Clade: ' + cs.badge + '</span>' +
+          '<span>🏛️ ' + cs.pressedCount + ' Vouchers</span></div>' +
+          '<div style="font-size:10px;color:#cbd5e1;margin-top:2px;">' + cs.desc + '</div></div>';
+      })() : '') +
+      '<div class="fgs-stat-row">' +
+      '  <div class="fgs-stat"><div class="fgs-stat-val">⚡ ' + phys.vigor + '</div><div class="fgs-stat-lbl">VIGOR (Power)</div></div>' +
+      '  <div class="fgs-stat"><div class="fgs-stat-val">🛡️ ' + phys.hardiness + '</div><div class="fgs-stat-lbl">HARDINESS (Def)</div></div>' +
+      '  <div class="fgs-stat"><div class="fgs-stat-val">☀️ ' + phys.tropism + '</div><div class="fgs-stat-lbl">TROPISM (Agility)</div></div>' +
+      '</div>' +
+      '<div class="fgs-stage" style="margin-top:4px;margin-bottom:8px;">' +
+      '  <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:700;">' +
+      '    <span>🌤️ Conservatory Sunlight (DLI): ' + gState.dliPhotons + ' / ' + gState.dliGoal + ' mol</span>' +
+      '    <span style="color:#fde047;">🧪 Glucose: ' + gState.glucose + ' · 🍄 Spores: ' + gState.spores + '</span>' +
+      '  </div>' +
+      '  <div class="fgs-bar-bg"><div class="fgs-bar-par" style="width:' + dliPct + '%;"></div></div>' +
+      '  <div style="font-size:10px;color:#cbd5e1;">Every match in Blitz, Zen, or Campaign banks photons to synthesize Stored Glucose.</div>' +
+      '</div>' +
+      '<div style="font-size:11px;font-weight:700;color:#fef08a;">Quick Auto-Build <span style="font-weight:400;color:#cbd5e1;">(1-tap setup for any player)</span></div>' +
+      '<div class="fgs-row" style="margin-bottom:8px;">' +
+      '  <button class="fgs-btn primary" id="fgs-auto-boss">⚔️ Auto-Build: Bosses</button>' +
+      '  <button class="fgs-btn primary" id="fgs-auto-ops">🌿 Auto-Build: Ops &amp; DLI</button>' +
+      '</div>' +
+      '<div style="font-size:11px;font-weight:700;color:#fef08a;">Saved Full Loadouts <span style="font-weight:400;color:#cbd5e1;">(Flowers + Vessel + Substrate + Guild)</span></div>' +
+      '<div class="fgs-row">' + presetsHtml + '</div>' +
+      gearHtml;
+
+    var guideBtn = box.querySelector("#fgs-open-guide");
+    if (guideBtn) guideBtn.onclick = openScienceGuide;
+
+    function applyFullLoadout(bouquetIds, gearObj, corridorId, toastMsg) {
+      var cur = getRpgState();
+      if (!cur) return;
+      var validIds = getRpgFlowers().map(function (f) { return f.id; });
+      var cleaned = (bouquetIds || []).filter(function (fid) { return validIds.indexOf(fid) !== -1; }).slice(0, 5);
+      if (cleaned.length > 0) {
+        if (!Array.isArray(cur.bouquet)) cur.bouquet = [];
+        cur.bouquet.splice(0, cur.bouquet.length);
+        cleaned.forEach(function (fid) { cur.bouquet.push(fid); });
+        try { localStorage.setItem("flora_blitz_rpg_v1", JSON.stringify(cur)); } catch (e) {}
+      }
+      if (gearObj) {
+        ["pot", "soil", "totem"].forEach(function (slot) {
+          if (gearObj[slot] && gState.unlockedGear.indexOf(gearObj[slot]) !== -1) {
+            gState.equippedGear[slot] = gearObj[slot];
+          }
+        });
+      }
+      if (corridorId && window.FloraPollination && typeof window.FloraPollination.setCorridorSilent === "function") {
+        window.FloraPollination.setCorridorSilent(corridorId);
+      }
+      saveState();
+      if (window.FloraRPG && typeof window.FloraRPG.open === "function") window.FloraRPG.open();
+      refreshModalInjection(true);
+      if (toastMsg) showMiniToast(toastMsg);
+    }
+
+    function pickBestUnlocked(slot, order) {
+      for (var i = 0; i < order.length; i++) {
+        if (gState.unlockedGear.indexOf(order[i]) !== -1) return order[i];
+      }
+      return gState.equippedGear[slot];
+    }
+
+    var autoBossBtn = box.querySelector("#fgs-auto-boss");
+    if (autoBossBtn) {
+      autoBossBtn.onclick = function () {
+        var ranked = getRpgFlowers().slice().sort(function (a, b) {
+          var pa = SPECIES_PHYSICS[a.id] || { vigor: 4, hardiness: 4 };
+          var pb = SPECIES_PHYSICS[b.id] || { vigor: 4, hardiness: 4 };
+          return (pb.vigor * 1.4 + pb.hardiness) - (pa.vigor * 1.4 + pa.hardiness);
+        }).slice(0, 5).map(function (f) { return f.id; });
+        var gearPick = {
+          pot: pickBestUnlocked("pot", ["pot_porcelain", "pot_stoneware", "pot_clay"]),
+          soil: pickBestUnlocked("soil", ["soil_andisol", "soil_limestone", "soil_garden"]),
+          totem: pickBestUnlocked("totem", ["totem_sphinx", "totem_bee", "totem_none"])
+        };
+        applyFullLoadout(ranked, gearPick, "melittophily", "⚔️ Auto-Built Boss Loadout (Max Vigor & Hardiness)!");
+      };
+    }
+
+    var autoOpsBtn = box.querySelector("#fgs-auto-ops");
+    if (autoOpsBtn) {
+      autoOpsBtn.onclick = function () {
+        var ranked = getRpgFlowers().slice().sort(function (a, b) {
+          var pa = SPECIES_PHYSICS[a.id] || { tropism: 4 };
+          var pb = SPECIES_PHYSICS[b.id] || { tropism: 4 };
+          return pb.tropism - pa.tropism;
+        }).slice(0, 5).map(function (f) { return f.id; });
+        var gearPick = {
+          pot: pickBestUnlocked("pot", ["pot_porcelain", "pot_stoneware", "pot_clay"]),
+          soil: pickBestUnlocked("soil", ["soil_bark", "soil_andisol", "soil_garden"]),
+          totem: pickBestUnlocked("totem", ["totem_bee", "totem_sphinx", "totem_none"])
+        };
+        applyFullLoadout(ranked, gearPick, "sphingophily", "🌿 Auto-Built Ops & Sunlight Loadout (Max Tropism & Yield)!");
+      };
+    }
+
+    box.querySelectorAll("[data-fgs-save]").forEach(function (btn) {
+      btn.onclick = function () {
+        var idx = Number(btn.getAttribute("data-fgs-save"));
+        var cur = getRpgState();
+        if (!cur || !Array.isArray(cur.bouquet) || cur.bouquet.length === 0) {
+          showMiniToast("Equip at least 1 flower first.");
+          return;
+        }
+        if (!Array.isArray(gState.presets)) gState.presets = [null, null, null];
+        var polSt = (window.FloraPollination && window.FloraPollination.getState) ? window.FloraPollination.getState() : null;
+        gState.presets[idx] = {
+          bouquet: cur.bouquet.slice(),
+          gear: Object.assign({}, gState.equippedGear),
+          corridor: polSt ? polSt.activeCorridor : "melittophily"
+        };
+        saveState();
+        showMiniToast("Saved Full Loadout #" + (idx + 1) + " (Flowers + Gear + Corridor)!");
+        refreshModalInjection(true);
+      };
+    });
+
+    box.querySelectorAll("[data-fgs-load]").forEach(function (btn) {
+      btn.onclick = function () {
+        var idx = Number(btn.getAttribute("data-fgs-load"));
+        var saved = normalizePreset(gState.presets && gState.presets[idx]);
+        if (!saved) {
+          showMiniToast("Loadout #" + (idx + 1) + " is empty. Click Save first.");
+          return;
+        }
+        applyFullLoadout(saved.bouquet, saved.gear, saved.corridor, "Loaded Full Loadout #" + (idx + 1) + "!");
+      };
+    });
+    box.querySelectorAll("[data-fgs-gear]").forEach(function (btn) {
+      btn.onclick = function () {
+        var parts = btn.getAttribute("data-fgs-gear").split(":");
+        var slot = parts[0], gid = parts[1];
+        var item = GEAR_CATALOG[slot].find(function (x) { return x.id === gid; });
+        if (!item) return;
+        if (gState.unlockedGear.indexOf(gid) === -1) {
+          if (dew < item.costDew || seeds < item.costSeeds) {
+            showMiniToast("Need " + item.costDew + " 💧 & " + item.costSeeds + " 🌱 for " + item.name + ".");
+            return;
+          }
+          awardRpgCurrency(-item.costDew, -item.costSeeds, 0);
+          gState.unlockedGear.push(gid);
+        }
+        gState.equippedGear[slot] = gid;
+        saveState();
+        showMiniToast("Equipped " + item.name + "!");
+        refreshModalInjection(true);
+      };
+    });
+
+    return box;
+  }
+
+  function buildCampaignBoardCard() {
+    var totalStars = getTotalStars();
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-campaign-live";
+
+    var chaptersHtml = CAMPAIGN_CHAPTERS.map(function (ch) {
+      var locked = totalStars < ch.reqStars;
+      var header = '<div style="margin-top:8px;font-size:12px;font-weight:800;color:' + (locked ? '#94a3b8' : '#86efac') + ';">' +
+        ch.title + (locked ? (' 🔒 (Requires ' + ch.reqStars + '★ — You have ' + totalStars + '★)') : '') + '</div>';
+
+      if (locked) return header;
+
+      var stagesHtml = ch.stages.map(function (stg) {
+        var stars = gState.stageStars[stg.id] || 0;
+        var starStr = stars > 0 ? ("★".repeat(stars) + "☆".repeat(3 - stars)) : "☆☆☆";
+        return '<div class="fgs-stage">' +
+          '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">' +
+          '  <strong style="font-size:12px;">Stage ' + stg.num + ': ' + stg.name + ' <span style="color:#fde047;">' + starStr + '</span></strong>' +
+                    '  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;">' +
+          (stg.kind === "boss" && (gState.glucose || 0) > 0
+            ? '<label class="fgs-check-row" title="Stored plant sugar energy: starts with +50% Sun Power"><input type="checkbox" data-fgs-glu-check="' + stg.id + '" /> Use 1 Glucose (+50% Sun)</label>'
+            : '') +
+          '    <button class="fgs-btn primary" data-fgs-play="' + stg.id + '">▶ Play</button>' +
+          '  </div>' +
+          '</div>' +
+          '<div style="font-size:11px;color:#cbd5e1;margin-top:3px;">' + stg.blurb + '</div>' +
+          '<div style="font-size:10px;color:#fde047;margin-top:2px;">Reward: +' + stg.rewardDew + ' 💧 · +' + stg.rewardSeeds + ' 🌱 · +' + stg.rewardTrophies + ' 🏆</div>' +
+          '</div>';
+      }).join("");
+
+      return header + stagesHtml;
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title"><span>⚔️ Ecological Campaign</span><span class="fgs-pill">★ ' + totalStars + ' Stars · 🧪 ' + gState.glucose + ' Glucose</span></div>' +
+      '<div class="fgs-help">Play directly on the 8x8 board. Keep 💧 Turgor high (≥75%) and finish with spare turns to earn 3★ and unlock Chapter 2!</div>' +
+      chaptersHtml;
+
+          box.querySelectorAll("[data-fgs-play]").forEach(function (btn) {
+        btn.onclick = function () {
+          var sid = btn.getAttribute("data-fgs-play");
+          var chk = box.querySelector('[data-fgs-glu-check="' + sid + '"]');
+          var useGlu = !!(chk && chk.checked);
+          highlightedStageId = sid;
+          postLevelSummary = null;
+          startLiveStage(sid, useGlu);
+        };
+      });
+
+      if (postLevelSummary) {
+        var s = postLevelSummary;
+        var nextLabel = s.nextStageId
+          ? ("Continue (Level " + s.nextStageNum + ")")
+          : "Continue (Level List)";
+        var postCard = document.createElement("div");
+        postCard.className = "fgs-stage fgs-stage-hi";
+        postCard.id = "fgs-post-level-card";
+        postCard.innerHTML =
+          '<h3 class="fgs-h3">' + (s.won ? "🏆 Level " + s.num + " Complete!" : "🍂 Level " + s.num + " Ended") + '</h3>' +
+          '<div class="fgs-sub">' + s.name + ' · ' + s.reason + '</div>' +
+          (s.rewards ? '<div style="font-size:11.5px;color:#86efac;margin:4px 0;">' + s.rewards + '</div>' : '') +
+          renderIgnoreTipBlock(
+            "xp_vs_push",
+            "Repeat Level vs. Continue (Pushing Forward)",
+            "Repeating a level keeps the same difficulty to earn flower XP and resources safely. Continuing highlights the next level so you can check your team and Glucose box before pushing into tougher levels."
+          ) +
+          renderIgnoreTipBlock(
+            "glucose_plain",
+            "What Glucose Does",
+            "Glucose is your plant's stored sugar energy. Checking \"Use 1 Glucose\" on a boss level starts you with extra Sun Power so your plant skills charge faster."
+          ) +
+          '<div class="fgs-row" style="margin-top:6px;">' +
+          '  <button class="fgs-btn ' + (s.won ? "" : "primary") + '" id="fgs-repeat-level-btn" style="flex:1;">↻ Repeat Level</button>' +
+          '  <button class="fgs-btn ' + (s.won ? "primary" : "gold") + '" id="fgs-continue-level-btn" style="flex:1;">' + nextLabel + '</button>' +
+          '</div>';
+
+        var repBtn = postCard.querySelector("#fgs-repeat-level-btn");
+        if (repBtn) {
+          repBtn.onclick = function () {
+            var replayId = s.stageId;
+            postLevelSummary = null;
+            highlightedStageId = replayId;
+            startLiveStage(replayId, false);
+          };
+        }
+        var contBtn = postCard.querySelector("#fgs-continue-level-btn");
+        if (contBtn) {
+          contBtn.onclick = function () {
+            var targetNext = s.nextStageId || s.stageId;
+            postLevelSummary = null;
+            highlightedStageId = targetNext;
+            if (typeof refreshModalInjection === "function") refreshModalInjection(true);
+            var hiEl = document.querySelector(".fgs-stage-hi");
+            if (hiEl && hiEl.scrollIntoView) hiEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          };
+        }
+        postCard.querySelectorAll("[data-fgs-ignore-tip]").forEach(function (cb) {
+          cb.onchange = function () {
+            if (cb.checked) {
+              setTipIgnored(cb.getAttribute("data-fgs-ignore-tip"), true);
+              if (typeof refreshModalInjection === "function") refreshModalInjection(true);
+            }
+          };
+        });
+        box.insertBefore(postCard, box.firstChild);
+      }
+
+    return box;
+  }
+
+  function buildSmartOpsCard() {
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-smart-ops";
+    var now = Date.now();
+    var flowers = getRpgFlowers();
+    var syn = getActiveSynergy();
+    var gear = getGearModifiers();
+    var totalMult = syn.opMult * gear.opMult;
+
+    var reportHtml = gState.lastOpReport ? ('<div class="fgs-report">📬 Field Report: ' + gState.lastOpReport + '</div>') : '';
+
+    var opsHtml = SMART_OPS.map(function (op) {
+      var active = gState.smartOps[op.id];
+      var rank = gState.opRanks[op.id] || 1;
+      var estDew = Math.round(op.baseDew * 1.5 * (1 + (rank - 1) * 0.15) * totalMult);
+      var estSpores = Math.round(op.baseSpores * (1 + (rank - 1) * 0.2));
+      var rightBtn = "";
+
+      if (!active) {
+        var matchFlower = flowers.find(function (f) { return String(f.role || "").toLowerCase() === op.role; });
+        var label = matchFlower ? ("Send " + matchFlower.name + " (+50%)") : "Dispatch";
+        rightBtn = '<button class="fgs-btn primary" data-fgs-op-start="' + op.id + '">' + label + '</button>';
+      } else {
+        var remSec = Math.max(0, Math.ceil((active.endAt - now) / 1000));
+        if (remSec <= 0) {
+          rightBtn = '<button class="fgs-btn gold" data-fgs-op-claim="' + op.id + '">🎁 Claim</button>';
+        } else {
+          var hrs = Math.floor(remSec / 3600);
+          var mins = Math.floor((remSec % 3600) / 60);
+          var secs = remSec % 60;
+          var tStr = hrs > 0 ? (hrs + "h " + mins + "m") : (mins + "m " + (secs < 10 ? "0" : "") + secs + "s");
+          rightBtn = '<span class="fgs-pill">⏳ ' + tStr + '</span>';
+        }
+      }
+
+      return '<div class="fgs-stage">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">' +
+        '  <strong style="font-size:12px;">' + op.name + ' <span style="color:#86efac;">(Rank ' + rank + '/10)</span></strong>' +
+        '  ' + rightBtn +
+        '</div>' +
+        '<div style="font-size:11px;color:#cbd5e1;margin-top:2px;">' + op.blurb + '</div>' +
+        '<div style="font-size:10px;color:#fde047;margin-top:2px;">Role: ' + op.role.toUpperCase() + ' · Yield: ~' + estDew + ' 💧 · +' + estSpores + ' 🍄 Spores</div>' +
+        '</div>';
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title"><span>🌿 Horticultural Ops</span><span class="fgs-pill">🍄 ' + gState.spores + ' Spores · x' + totalMult.toFixed(2) + '</span></div>' +
+      '<div class="fgs-help">Real-time propagation, mycorrhizal inoculation, and cold stratification cycles. Spores will power your Mycorrhizal Network!</div>' +
+      reportHtml +
+      opsHtml;
+
+    box.querySelectorAll("[data-fgs-op-start]").forEach(function (btn) {
+      btn.onclick = function () {
+        var opId = btn.getAttribute("data-fgs-op-start");
+        var op = SMART_OPS.find(function (x) { return x.id === opId; });
+        if (!op) return;
+        var rank = gState.opRanks[opId] || 1;
+        var payout = Math.round(op.baseDew * 1.5 * (1 + (rank - 1) * 0.15) * totalMult);
+        var spores = Math.round(op.baseSpores * (1 + (rank - 1) * 0.2));
+        gState.smartOps[opId] = { endAt: Date.now() + op.durationSec * 1000, payoutDew: payout, payoutSpores: spores };
+        saveState();
+        showMiniToast("🌿 Started " + op.name + "!");
+        refreshModalInjection(true);
+      };
+    });
+
+    box.querySelectorAll("[data-fgs-op-claim]").forEach(function (btn) {
+      btn.onclick = function () {
+        var opId = btn.getAttribute("data-fgs-op-claim");
+        var op = SMART_OPS.find(function (x) { return x.id === opId; });
+        var active = gState.smartOps[opId];
+        if (!op || !active) return;
+        awardRpgCurrency(active.payoutDew, 3, 12);
+        gState.spores = (gState.spores || 0) + (active.payoutSpores || op.baseSpores);
+        gState.opRanks[opId] = Math.min(10, (gState.opRanks[opId] || 1) + 1);
+        gState.lastOpReport = op.vignette + " (+" + active.payoutDew + " 💧, +" + (active.payoutSpores || op.baseSpores) + " 🍄)";
+        delete gState.smartOps[opId];
+        saveState();
+        showMiniToast("🎁 Claimed +" + active.payoutDew + " 💧 & +" + (active.payoutSpores || op.baseSpores) + " Spores!");
+        refreshModalInjection(true);
+      };
+    });
+
+    return box;
+  }
+
+  function buildDossierTasksCard() {
+    var box = document.createElement("div");
+    box.className = "fgs-box";
+    box.id = "fgs-dossier-tasks";
+
+    var rowsHtml = DOSSIER_TASKS.map(function (t) {
+      var done = !!gState.dossierCompleted[t.id];
+      var pinned = gState.pinnedDossier === t.id;
+      var prog = Math.min(t.target, gState.dossierMatches[t.id] || 0);
+      var pct = Math.round((prog / t.target) * 100);
+      var btnHtml = done
+        ? '<span class="fgs-pill">🏅 Passive Active</span>'
+        : (pinned
+          ? '<span class="fgs-pill">📌 Tracking Live</span>'
+          : '<button class="fgs-btn" data-fgs-pin="' + t.id + '">📌 Pin</button>');
+
+      return '<div class="fgs-stage">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">' +
+        '  <strong style="font-size:12px;">' + t.title + '</strong>' +
+        '  ' + btnHtml +
+        '</div>' +
+        '<div style="font-size:11px;color:#cbd5e1;margin-top:2px;">Field Count: ' + prog + '/' + t.target + ' blossoms · Unlocks: <strong style="color:#fde047;">' + t.passive + '</strong></div>' +
+        '<div style="font-size:10px;color:#94a3b8;font-style:italic;margin-top:2px;">' + t.note + '</div>' +
+        '<div class="fgs-bar-bg"><div class="fgs-bar-fill" style="width:' + pct + '%;"></div></div>' +
+        '</div>';
+    }).join("");
+
+    box.innerHTML =
+      '<div class="fgs-title"><span>📖 Botanical Field Monographs</span></div>' +
+      '<div class="fgs-help">Pin a Monograph below. Every real match on the 8x8 board advances your field study toward permanent scientific passives.</div>' +
+      rowsHtml;
+
+    box.querySelectorAll("[data-fgs-pin]").forEach(function (btn) {
+      btn.onclick = function () {
+        gState.pinnedDossier = btn.getAttribute("data-fgs-pin");
+        saveState();
+        showMiniToast("📌 Pinned Field Monograph!");
+        refreshModalInjection(true);
+      };
+    });
+
+    return box;
+  }
+
+  function refreshModalInjection(forceRebuild) {
+    var body = document.getElementById("flora-rpg-body");
+    if (!body) return;
+    var activeTabBtn = document.querySelector(".frpg-tab.active");
+    if (!activeTabBtn) return;
+    var tabName = (activeTabBtn.textContent || "").trim().toLowerCase();
+
+    var wantedId = "";
+    if (tabName.indexOf("bouquet") !== -1) wantedId = "fgs-bouquet-studio";
+    else if (tabName.indexOf("campaign") !== -1) wantedId = "fgs-campaign-live";
+    else if (tabName.indexOf("ops") !== -1) wantedId = "fgs-smart-ops";
+    else if (tabName.indexOf("dossier") !== -1) wantedId = "fgs-dossier-tasks";
+
+    if (!forceRebuild && wantedId && document.getElementById(wantedId)) return;
+
+    if (bodyObserver) {
+      bodyObserver.disconnect();
+      bodyObserver.takeRecords();
+    }
+
+    try {
+      ["fgs-bouquet-studio", "fgs-pollinator-corridor", "fgs-campaign-live", "fgs-seed-vault", "fgs-smart-ops", "fgs-dossier-tasks", "fgs-voucher-cabinet", "fgs-myco-network"].forEach(function (id) {
+        var old = document.getElementById(id);
+        if (old) old.remove();
+      });
+
+      if (wantedId === "fgs-bouquet-studio") {
+        if (window.FloraPollination && typeof window.FloraPollination.buildCorridorCard === "function") {
+          var stB = getRpgState();
+          body.insertBefore(window.FloraPollination.buildCorridorCard(stB && stB.bouquet ? stB.bouquet : [], function (msg) {
+            if (msg) showMiniToast(msg);
+            refreshModalInjection(true);
+          }), body.firstChild);
+        }
+        body.insertBefore(buildBouquetStudioCard(), body.firstChild);
+      }
+      else if (wantedId === "fgs-campaign-live") {
+        if (window.FloraPollination && typeof window.FloraPollination.buildSeedVaultCard === "function") {
+          body.insertBefore(window.FloraPollination.buildSeedVaultCard(function (msg) {
+            if (msg) showMiniToast(msg);
+            refreshModalInjection(true);
+          }), body.firstChild);
+        }
+        body.insertBefore(buildCampaignBoardCard(), body.firstChild);
+      }
+      else if (wantedId === "fgs-smart-ops") {
+        if (window.FloraMycorrhiza && typeof window.FloraMycorrhiza.buildNetworkCard === "function") {
+          body.insertBefore(window.FloraMycorrhiza.buildNetworkCard(function (node, msg) {
+            if (msg) showMiniToast(msg);
+            refreshModalInjection(true);
+          }), body.firstChild);
+        }
+        body.insertBefore(buildSmartOpsCard(), body.firstChild);
+      }
+      else if (wantedId === "fgs-dossier-tasks") {
+        if (window.FloraClades && typeof window.FloraClades.buildVoucherCabinetCard === "function") {
+          body.insertBefore(window.FloraClades.buildVoucherCabinetCard(function (entry) {
+            showMiniToast("🏛️ Pressed Voucher: " + entry.name + " (" + entry.family + ")!");
+            refreshModalInjection(true);
+          }), body.firstChild);
+        }
+        body.insertBefore(buildDossierTasksCard(), body.firstChild);
+      }
+    } finally {
+      if (bodyObserver && body) bodyObserver.observe(body, { childList: true });
+    }
+  }
+
+  function boot() {
+    injectStyles();
+    window.addEventListener("flora:match", function (e) {
+      onBoardMatch(e && e.detail ? e.detail : {});
+    });
+
+    var attachObs = function () {
+      var body = document.getElementById("flora-rpg-body");
+      if (!body) {
+        setTimeout(attachObs, 250);
+        return;
+      }
+      bodyObserver = new MutationObserver(function () {
+        refreshModalInjection(false);
+      });
+      bodyObserver.observe(body, { childList: true });
+      refreshModalInjection(true);
+    };
+    attachObs();
+
+    setInterval(function () {
+      var ov = document.getElementById("flora-rpg-overlay");
+      var activeTabBtn = document.querySelector(".frpg-tab.active");
+      if (ov && ov.classList.contains("open") && activeTabBtn && activeTabBtn.textContent.toLowerCase().indexOf("ops") !== -1) {
+        refreshModalInjection(true);
+      }
+    }, 1000);
+  }
+
+  window.FloraGardenSuite = {
+    startLiveStage: startLiveStage,
+    applySkillEffect: applySkillEffect,
+    openScienceGuide: openScienceGuide,
+    getBouquetPhysics: getBouquetPhysics,
+    getState: function () { return gState; },
+    SPECIES_PHYSICS: SPECIES_PHYSICS
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
+</script>
+  <script>
+(function () {
+  var readySkills = {};
+
+  function flashBoard(color) {
+    var frame = document.getElementById("board-frame");
+    if (!frame) return;
+    var orig = frame.style.boxShadow || "";
+    frame.style.boxShadow = "0 0 0 3px " + (color || "#facc15") + ", 0 0 28px " + (color || "#facc15");
+    setTimeout(function () {
+      frame.style.boxShadow = orig;
+    }, 360);
+  }
+
+  function tryBoardClear(pattern, flowerId) {
+    var game = window.__floraGameInstance;
+    if (!game || !Array.isArray(game.board) || typeof game.executeClearSet !== "function") return 0;
+    if (game.isAnimating || game.isProcessing) return 0;
+
+    var rows = game.board.length;
+    var cols = (game.board[0] && game.board[0].length) ? game.board[0].length : 0;
+    if (rows < 4 || cols < 4) return 0;
+
+    var clearSet = new Set();
+    var rMid = Math.floor(Math.random() * (rows - 2)) + 1;
+    var cMid = Math.floor(Math.random() * (cols - 2)) + 1;
+
+    if (pattern === "cross") {
+      for (var r = Math.max(0, rMid - 1); r <= Math.min(rows - 1, rMid + 1); r++) {
+        clearSet.add(r + "," + cMid);
+      }
+      for (var c = Math.max(0, cMid - 1); c <= Math.min(cols - 1, cMid + 1); c++) {
+        clearSet.add(rMid + "," + c);
+      }
+    } else if (pattern === "row") {
+      for (var c2 = 0; c2 < cols; c2++) clearSet.add(rMid + "," + c2);
+    } else if (pattern === "col") {
+      for (var r2 = 0; r2 < rows; r2++) clearSet.add(r2 + "," + cMid);
+    } else {
+      for (var dr = -1; dr <= 0; dr++) {
+        for (var dc = -1; dc <= 0; dc++) {
+          clearSet.add((rMid + dr) + "," + (cMid + dc));
+        }
+      }
+      var r2b = (rMid + 3) % (rows - 1);
+      var c2b = (cMid + 3) % (cols - 1);
+      clearSet.add(r2b + "," + c2b);
+      clearSet.add(r2b + "," + (c2b + 1));
+    }
+
+    try {
+      game.executeClearSet(clearSet, flowerId || "sunflower");
+      return clearSet.size;
+    } catch (e) {
+      return 0;
+    }
+  }
+
+  function tryBoardConvert(targetFlowerId, count) {
+    var game = window.__floraGameInstance;
+    if (!game || !Array.isArray(game.board) || game.isAnimating || game.isProcessing) return 0;
+    var changed = 0;
+    var rows = game.board.length;
+    var cols = (game.board[0] && game.board[0].length) ? game.board[0].length : 0;
+    var tries = 0;
+    while (changed < count && tries < 60) {
+      tries += 1;
+      var r = Math.floor(Math.random() * rows);
+      var c = Math.floor(Math.random() * cols);
+      var cell = game.board[r] && game.board[r][c];
+      if (cell && cell.flowerId && cell.flowerId !== targetFlowerId) {
+        cell.flowerId = targetFlowerId;
+        changed += 1;
+      }
+    }
+    if (changed > 0 && typeof game.render === "function") {
+      try { game.render(); } catch (e) {}
+    }
+    return changed;
+  }
+
+  function applyLiveBoardSkill(flower) {
+    if (!flower) return;
+    var role = String(flower.role || "").toLowerCase();
+    var effect = {
+      flowerId: flower.id,
+      flowerName: flower.name,
+      skillName: flower.skill || "Bloom Skill",
+      role: role,
+      damage: 0,
+      cleanse: 0,
+      turgorHeal: 0,
+      shieldTurns: 0,
+      extraTurns: 0,
+      sunlightGain: 0,
+      vigorSurge: false,
+      boardTiles: 0
+    };
+
+    if (role === "solar") {
+      var pat = "cross";
+      if (flower.id === "red_poppy") pat = "row";
+      else if (flower.id === "marigold" || flower.id === "alpine_gentian") pat = "col";
+      else if (flower.id === "hibiscus" || flower.id === "bird_of_paradise") pat = "cluster";
+
+      effect.damage = Number(flower.power) || 55;
+      effect.sunlightGain = 15;
+      effect.boardTiles = tryBoardClear(pat, flower.id);
+      flashBoard(flower.color || "#facc15");
+    } else if (role === "root") {
+      effect.cleanse = (flower.id === "bluebell" || flower.id === "edelweiss" || flower.id === "bleeding_heart") ? 3 : 2;
+      effect.turgorHeal = (flower.id === "lavender" || flower.id === "edelweiss") ? 32 : 24;
+      effect.shieldTurns = 1;
+      if (flower.id === "thistle") effect.damage = 30;
+      flashBoard(flower.color || "#38bdf8");
+    } else {
+      if (flower.id === "chamomile") {
+        effect.extraTurns = 3;
+        effect.turgorHeal = 12;
+      } else if (flower.id === "jasmine") {
+        effect.vigorSurge = true;
+        effect.sunlightGain = 25;
+      } else if (flower.id === "ghost_orchid") {
+        var st = (window.FloraRPG && window.FloraRPG.getState) ? window.FloraRPG.getState() : null;
+        var lead = (st && st.bouquet && st.bouquet[0]) ? st.bouquet[0] : "sunflower";
+        effect.boardTiles = tryBoardConvert(lead, 5);
+        effect.sunlightGain = 20;
+      } else {
+        effect.extraTurns = 2;
+        effect.sunlightGain = 20;
+      }
+      flashBoard(flower.color || "#2dd4bf");
+    }
+
+    if (window.FloraGardenSuite && typeof window.FloraGardenSuite.applySkillEffect === "function") {
+      window.FloraGardenSuite.applySkillEffect(effect);
+    }
+    return effect;
+  }
+
+  function hookCastSkill() {
+    if (!window.FloraRPG || typeof window.FloraRPG.castSkill !== "function") {
+      setTimeout(hookCastSkill, 250);
+      return;
+    }
+    if (window.FloraRPG._slice5Hooked) return;
+    window.FloraRPG._slice5Hooked = true;
+
+    var origCast = window.FloraRPG.castSkill;
+    window.FloraRPG.castSkill = function (flowerId) {
+      var flowers = (typeof window.FloraRPG.getFlowers === "function") ? window.FloraRPG.getFlowers() : [];
+      var fl = flowers.find(function (x) { return x.id === flowerId; });
+      var hudSlot = document.querySelector('.fhud-slot.ready[data-cast-flower="' + flowerId + '"]');
+      var wasReady = !!hudSlot || !!readySkills[flowerId];
+
+      var res = origCast.apply(this, arguments);
+      if (fl && wasReady) {
+        readySkills[flowerId] = false;
+        applyLiveBoardSkill(fl);
+      }
+      return res;
+    };
+  }
+
+  function getReadyFlowersFromHud() {
+    var ready = [];
+    var slots = document.querySelectorAll(".fhud-slot.ready[data-cast-flower]");
+    var flowers = (window.FloraRPG && typeof window.FloraRPG.getFlowers === "function") ? window.FloraRPG.getFlowers() : [];
+    slots.forEach(function (el) {
+      var fid = el.getAttribute("data-cast-flower");
+      var fl = flowers.find(function (x) { return x.id === fid; });
+      if (fl) {
+        readySkills[fid] = true;
+        ready.push(fl);
+      }
+    });
+    return ready;
+  }
+
+  window.FloraSkills = {
+    applyLiveBoardSkill: applyLiveBoardSkill,
+    getReadyFlowers: getReadyFlowersFromHud,
+    castFromStrip: function (flowerId) {
+      readySkills[flowerId] = true;
+      if (window.FloraRPG && typeof window.FloraRPG.castSkill === "function") {
+        window.FloraRPG.castSkill(flowerId);
+      }
+    }
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", hookCastSkill);
+  } else {
+    hookCastSkill();
+  }
+})();
+</script>
+  <script>
+(function () {
+  var STORAGE_KEY = "flora_blitz_boss_board_v1";
+
+  var BOSS_LORE = {
+    frost: {
+      id: "frost",
+      title: "The Early Frost",
+      icon: "❄️",
+      cssClass: "fbb-cell-frost",
+      brief: "Clear-night freeze chills tiles every 2 moves — match flowers or cast a Root skill to thaw them."
+    },
+    aphid: {
+      id: "aphid",
+      title: "Aphid Colony",
+      icon: "🪲",
+      cssClass: "fbb-cell-aphid",
+      brief: "Sap-sucking aphids infest tiles every 2 moves — make 4+ matches or cast a Solar skill to clear them."
+    },
+    kudzu: {
+      id: "kudzu",
+      title: "Creeping Kudzu Vine",
+      icon: "🌿",
+      cssClass: "fbb-cell-kudzu",
+      brief: "Fast-growing vines shade tiles every 2 moves — match flowers or cast Root/Solar skills to cut them back."
+    }
+  };
+
+  function loadStore() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      var parsed = raw ? JSON.parse(raw) : {};
+      if (!parsed.ignoredBriefings || typeof parsed.ignoredBriefings !== "object") {
+        parsed.ignoredBriefings = {};
+      }
+      return parsed;
+    } catch (e) {
+      return { ignoredBriefings: {} };
+    }
+  }
+
+  var bStore = loadStore();
+  var activeEncounter = null;
+  var lastFinishedStageId = null;
+
+  function saveStore() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(bStore)); } catch (e) {}
+  }
+
+  function detectArchetype(stageId, label) {
+    var s = ((stageId || "") + " " + (label || "")).toLowerCase();
+    if (s.indexOf("frost") !== -1 || s.indexOf("boss_10") !== -1 || s.indexOf("c1_s5") !== -1) return BOSS_LORE.frost;
+    if (s.indexOf("aphid") !== -1 || s.indexOf("c1_s3") !== -1 || s.indexOf("pest") !== -1 || s.indexOf("mildew") !== -1) return BOSS_LORE.aphid;
+    if (s.indexOf("kudzu") !== -1 || s.indexOf("vine") !== -1 || s.indexOf("boss_20") !== -1 || s.indexOf("c1_s10") !== -1) return BOSS_LORE.kudzu;
+    return BOSS_LORE.frost;
+  }
+
+  function injectStyles() {
+    if (document.getElementById("flora-boss-board-styles")) return;
+    var s = document.createElement("style");
+    s.id = "flora-boss-board-styles";
+    s.textContent = [
+      "#fbb-grid-overlay{position:fixed;pointer-events:none;z-index:9940;display:none;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);gap:2px;box-sizing:border-box;}",
+      "#fbb-grid-overlay.open{display:grid;}",
+      ".fbb-cell{border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;transition:opacity .2s ease;}",
+      ".fbb-cell-frost{background:rgba(125,211,252,0.34);border:2px solid rgba(186,230,253,0.85);box-shadow:inset 0 0 10px rgba(56,189,248,0.55);}",
+      ".fbb-cell-aphid{background:rgba(250,204,21,0.28);border:2px solid rgba(253,224,71,0.85);box-shadow:inset 0 0 10px rgba(234,179,8,0.5);}",
+      ".fbb-cell-kudzu{background:rgba(34,197,94,0.32);border:2px solid rgba(74,222,128,0.85);box-shadow:inset 0 0 10px rgba(22,163,74,0.55);}",
+      "#fbb-pulse{position:fixed;left:50%;transform:translateX(-50%);z-index:9960;background:rgba(15,23,42,0.92);color:#fef08a;border:1px solid rgba(250,204,21,0.55);border-radius:999px;padding:5px 12px;font:700 11.5px/1.2 system-ui,sans-serif;pointer-events:none;opacity:0;transition:opacity .18s ease;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis;}",
+      "#fbb-pulse.show{opacity:1;}",
+      "#fbb-brief-banner{position:fixed;left:50%;transform:translateX(-50%);z-index:9970;width:calc(100% - 24px);max-width:440px;background:rgba(15,23,42,0.94);color:#f8fafc;border:1.5px solid #facc15;border-radius:12px;padding:8px 11px;font-family:system-ui,-apple-system,sans-serif;display:none;box-shadow:0 10px 24px rgba(0,0,0,0.45);}",
+      "#fbb-brief-banner.open{display:block;}",
+      ".fbb-b-row{display:flex;align-items:center;justify-content:space-between;gap:8px;}",
+      ".fbb-b-title{font-size:12px;font-weight:800;color:#fef08a;}",
+      ".fbb-b-copy{font-size:11.5px;color:#e2e8f0;line-height:1.35;margin:3px 0 4px;}",
+      ".fbb-check{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#cbd5e1;cursor:pointer;user-select:none;}",
+      "#fbb-finish-overlay{position:fixed;inset:0;z-index:10040;background:rgba(15,23,42,0.76);display:none;align-items:center;justify-content:center;padding:14px;font-family:system-ui,-apple-system,sans-serif;}",
+      "#fbb-finish-overlay.open{display:flex;}",
+      "#fbb-finish-card{width:100%;max-width:400px;background:#0f172a;color:#f8fafc;border:2px solid #4ade80;border-radius:16px;padding:15px;box-shadow:0 20px 50px rgba(0,0,0,0.55);}",
+      ".fbb-f-actions{display:flex;gap:8px;margin-top:10px;}",
+      ".fbb-btn{flex:1;padding:9px 10px;border:none;border-radius:10px;background:#334155;color:#fff;font:800 12.5px system-ui,sans-serif;cursor:pointer;}",
+      ".fbb-btn.primary{background:#16a34a;}",
+      ".fbb-btn.gold{background:#ca8a04;}"
+    ].join("");
+    document.head.appendChild(s);
+  }
+
+  function showPulse(text) {
+    var el = document.getElementById("fbb-pulse");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "fbb-pulse";
+      document.body.appendChild(el);
+    }
+    var canvas = document.getElementById("game-canvas");
+    if (canvas) {
+      var rect = canvas.getBoundingClientRect();
+      el.style.top = Math.max(8, Math.round(rect.top - 32)) + "px";
+    } else {
+      el.style.top = "64px";
+    }
+    el.textContent = text;
+    el.classList.add("show");
+    clearTimeout(el._t);
+    el._t = setTimeout(function () { el.classList.remove("show"); }, 1800);
+  }
+
+  function hideBriefBanner() {
+    var b = document.getElementById("fbb-brief-banner");
+    if (b) b.classList.remove("open");
+  }
+
+  function showBriefBanner(lore) {
+    if (bStore.ignoredBriefings[lore.id]) return;
+    var b = document.getElementById("fbb-brief-banner");
+    if (!b) {
+      b = document.createElement("div");
+      b.id = "fbb-brief-banner";
+      document.body.appendChild(b);
+    }
+    b.style.top = "12px";
+    b.innerHTML =
+      '<div class="fbb-b-row">' +
+      '  <span class="fbb-b-title">' + lore.icon + ' ' + lore.title + ' · Prof. Rowan</span>' +
+      '  <label class="fbb-check"><input type="checkbox" id="fbb-ignore-brief" /> Ignore tip</label>' +
+      '</div>' +
+      '<div class="fbb-b-copy">' + lore.brief + '</div>';
+    b.classList.add("open");
+
+    var cb = document.getElementById("fbb-ignore-brief");
+    if (cb) {
+      cb.onchange = function () {
+        if (cb.checked) {
+          bStore.ignoredBriefings[lore.id] = true;
+          saveStore();
+          hideBriefBanner();
+        }
+      };
+    }
+  }
+
+  function showFinishCard(stageId, lore) {
+    var ov = document.getElementById("fbb-finish-overlay");
+    if (!ov) {
+      ov = document.createElement("div");
+      ov.id = "fbb-finish-overlay";
+      document.body.appendChild(ov);
+    }
+    ov.innerHTML =
+      '<div id="fbb-finish-card">' +
+      '  <div class="fbb-b-title" style="font-size:15px;">' + lore.icon + ' Level Complete</div>' +
+      '  <div class="fbb-b-copy" style="margin-top:6px;">Repeat keeps the same difficulty to earn more flower XP & resources. Continue opens the Campaign list highlighted to the next level so you can check your team and Glucose box.</div>' +
+      '  <div class="fbb-f-actions">' +
+      '    <button class="fbb-btn" id="fbb-finish-repeat">↻ Repeat Level</button>' +
+      '    <button class="fbb-btn primary" id="fbb-finish-continue">Continue →</button>' +
+      '  </div>' +
+      '</div>';
+    ov.classList.add("open");
+
+    var rep = document.getElementById("fbb-finish-repeat");
+    if (rep) {
+      rep.onclick = function () {
+        ov.classList.remove("open");
+        if (window.FloraGardenSuite && typeof window.FloraGardenSuite.startLiveStage === "function") {
+          window.FloraGardenSuite.startLiveStage(stageId, false);
+        }
+      };
+    }
+    var cont = document.getElementById("fbb-finish-continue");
+    if (cont) {
+      cont.onclick = function () {
+        ov.classList.remove("open");
+        if (window.FloraRPG && typeof window.FloraRPG.open === "function") {
+          window.FloraRPG.open();
+          var campTab = document.querySelector('.frpg-tab[data-tab="campaign"]');
+          if (campTab) campTab.click();
+        }
+      };
+    }
+  }
+
+  function positionOverlay() {
+    var grid = document.getElementById("fbb-grid-overlay");
+    var canvas = document.getElementById("game-canvas");
+    if (!grid || !canvas || !activeEncounter) return;
+    var r = canvas.getBoundingClientRect();
+    if (r.width < 40 || r.height < 40) {
+      grid.classList.remove("open");
+      return;
+    }
+    grid.style.left = Math.round(r.left) + "px";
+    grid.style.top = Math.round(r.top) + "px";
+    grid.style.width = Math.round(r.width) + "px";
+    grid.style.height = Math.round(r.height) + "px";
+    grid.classList.add("open");
+  }
+
+  function renderGrid() {
+    var grid = document.getElementById("fbb-grid-overlay");
+    if (!grid) {
+      grid = document.createElement("div");
+      grid.id = "fbb-grid-overlay";
+      document.body.appendChild(grid);
+      window.addEventListener("resize", positionOverlay);
+      window.addEventListener("scroll", positionOverlay, true);
+    }
+    if (!activeEncounter) {
+      grid.classList.remove("open");
+      grid.innerHTML = "";
+      return;
+    }
+    var map = {};
+    for (var i = 0; i < activeEncounter.cells.length; i++) {
+      map[activeEncounter.cells[i]] = true;
+    }
+    var html = "";
+    for (var idx = 0; idx < 64; idx++) {
+      html += map[idx]
+        ? ('<div class="fbb-cell ' + activeEncounter.lore.cssClass + '">' + activeEncounter.lore.icon + '</div>')
+        : '<div class="fbb-cell"></div>';
+    }
+    grid.innerHTML = html;
+    positionOverlay();
+  }
+
+  function spawnHazards(count) {
+    if (!activeEncounter) return 0;
+    var added = 0;
+    var tries = 0;
+    while (added < count && activeEncounter.cells.length < 10 && tries < 60) {
+      tries += 1;
+      var cell = Math.floor(Math.random() * 64);
+      if (activeEncounter.cells.indexOf(cell) === -1) {
+        activeEncounter.cells.push(cell);
+        added += 1;
+      }
+    }
+    renderGrid();
+    return added;
+  }
+
+  function clearHazards(count) {
+    if (!activeEncounter || activeEncounter.cells.length === 0) return 0;
+    var removed = Math.min(count, activeEncounter.cells.length);
+    activeEncounter.cells.splice(0, removed);
+    renderGrid();
+    return removed;
+  }
+
+  function ensureLiveBoardVisible() {
+    var rpgOv = document.getElementById("flora-rpg-overlay");
+    if (rpgOv) rpgOv.classList.remove("open");
+    var finOv = document.getElementById("fbb-finish-overlay");
+    if (finOv) finOv.classList.remove("open");
+
+    if (typeof window.FloraLaunchCampaignBoard === "function") {
+      window.FloraLaunchCampaignBoard();
+    }
+  }
+
+  function startBossEncounter(stageId, label) {
+    ensureLiveBoardVisible();
+    var lore = detectArchetype(stageId, label);
+    lastFinishedStageId = null;
+    activeEncounter = {
+      stageId: stageId || lore.id,
+      lore: lore,
+      moves: 0,
+      cells: [],
+      stripSeenOpen: false
+    };
+    setTimeout(function () {
+      spawnHazards(2);
+      showBriefBanner(lore);
+      positionOverlay();
+    }, 120);
+  }
+
+  function stopBossEncounter(showSummary) {
+    var prev = activeEncounter;
+    activeEncounter = null;
+    hideBriefBanner();
+    renderGrid();
+    if (showSummary && prev && prev.stageId !== lastFinishedStageId) {
+      lastFinishedStageId = prev.stageId;
+      showFinishCard(prev.stageId, prev.lore);
+    }
+  }
+
+  function onBoardMatch(detail) {
+    if (!activeEncounter) return;
+    hideBriefBanner();
+    var qty = Math.max(1, Number(detail && detail.count) || 3);
+    activeEncounter.moves += 1;
+    var clearCount = qty >= 4 ? 2 : 1;
+    var cleared = clearHazards(clearCount);
+    var spawned = 0;
+    if (activeEncounter.moves % 2 === 0) {
+      spawned = spawnHazards(1);
+    }
+    var parts = ["Matched " + qty + "x"];
+    if (cleared > 0) parts.push("Cleared " + cleared + " " + activeEncounter.lore.icon);
+    if (spawned > 0) parts.push("+" + spawned + " " + activeEncounter.lore.icon);
+    showPulse(parts.join(" · "));
+  }
+
+  function hookSystems() {
+    injectStyles();
+
+    if (window.FloraGardenSuite && typeof window.FloraGardenSuite.startLiveStage === "function" && !window.FloraGardenSuite._fbbHooked) {
+      window.FloraGardenSuite._fbbHooked = true;
+      var origStart = window.FloraGardenSuite.startLiveStage;
+      window.FloraGardenSuite.startLiveStage = function (stageId, useGlucose) {
+        var res = origStart.apply(this, arguments);
+        startBossEncounter(stageId, stageId);
+        return res;
+      };
+    }
+
+    if (window.FloraRPG && typeof window.FloraRPG.castSkill === "function" && !window.FloraRPG._fbbHooked) {
+      window.FloraRPG._fbbHooked = true;
+      var origCast = window.FloraRPG.castSkill;
+      window.FloraRPG.castSkill = function (flowerId) {
+        var res = origCast.apply(this, arguments);
+        if (activeEncounter) {
+          var fl = window.FloraRPG.getFlowers ? window.FloraRPG.getFlowers().find(function (x) { return x.id === flowerId; }) : null;
+          var cleared = clearHazards(fl && fl.role === "Root" ? 3 : 2);
+          if (cleared > 0) {
+            showPulse((fl ? fl.skill : "Skill") + " cleared " + cleared + " " + activeEncounter.lore.icon + "!");
+          }
+        }
+        return res;
+      };
+    }
+
+    window.addEventListener("flora:match", function (e) {
+      onBoardMatch(e && e.detail ? e.detail : {});
+    });
+
+    setInterval(function () {
+      if (!activeEncounter) return;
+      var strip = document.getElementById("fgs-live-strip");
+      if (strip && strip.classList.contains("open")) {
+        activeEncounter.stripSeenOpen = true;
+        positionOverlay();
+      } else if (strip && activeEncounter.stripSeenOpen && !strip.classList.contains("open")) {
+        stopBossEncounter(true);
+      } else {
+        positionOverlay();
+      }
+    }, 450);
+  }
+
+  window.FloraBossBoard = {
+    start: startBossEncounter,
+    stop: function () { stopBossEncounter(false); },
+    getActive: function () { return activeEncounter; }
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(hookSystems, 300); });
+  } else {
+    setTimeout(hookSystems, 300);
+  }
+})();
+</script>
+  <script>
+(function () {
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+      window.navigator.standalone === true ||
+      Boolean(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+  }
+
+  function supportsFullscreen() {
+    var el = document.documentElement;
+    return Boolean(el && (el.requestFullscreen || el.webkitRequestFullscreen));
+  }
+
+  function toggleFullscreen() {
+    var doc = document;
+    var el = doc.documentElement;
+    var active = doc.fullscreenElement || doc.webkitFullscreenElement;
+    if (active) {
+      if (doc.exitFullscreen) doc.exitFullscreen().catch(function () {});
+      else if (doc.webkitExitFullscreen) doc.webkitExitFullscreen();
+    } else {
+      if (el.requestFullscreen) el.requestFullscreen().catch(function () {});
+      else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+    }
+  }
+
+  function mountButton() {
+    if (isStandalone() || !supportsFullscreen()) return;
+    if (document.getElementById("flora-fs-btn")) return;
+
+    var bar = document.getElementById("flora-rpg-bar");
+    if (!bar) {
+      setTimeout(mountButton, 400);
+      return;
+    }
+
+    var btn = document.createElement("button");
+    btn.id = "flora-fs-btn";
+    btn.type = "button";
+    btn.title = "Toggle Fullscreen";
+    btn.textContent = "⛶";
+    btn.style.cssText = "background:#1e293b;color:#cbd5e1;border:1px solid #475569;border-radius:10px;padding:8px 10px;font:700 13px/1 system-ui,sans-serif;cursor:pointer;flex-shrink:0;";
+    btn.onclick = toggleFullscreen;
+    bar.appendChild(btn);
+
+    var syncIcon = function () {
+      var active = document.fullscreenElement || document.webkitFullscreenElement;
+      btn.textContent = active ? "✕" : "⛶";
+      btn.title = active ? "Exit Fullscreen" : "Toggle Fullscreen";
+    };
+    document.addEventListener("fullscreenchange", syncIcon);
+    document.addEventListener("webkitfullscreenchange", syncIcon);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(mountButton, 350); });
+  } else {
+    setTimeout(mountButton, 350);
+  }
+})();
+</script>
+  <script>
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js").catch(function () {});
+      });
+    }
+  </script>
 </body>
 </html>
